@@ -93,7 +93,7 @@ with the **same slug**; internal links then use `/fr/…` or `/de/…`.
   moving-from-france, moving-from-germany, moving-from-usa, moving-from-uae-gulf,
   moving-from-asia, moving-from-africa, buying-property-lex-koller, lex-koller-reform-2026, holiday-homes-alps,
   best-cantons-wealthy-families, geneva-or-vaud, international-schools-switzerland,
-  health-insurance-new-residents, first-90-days-checklist, inheritance-gift-tax,
+  health-insurance-new-residents, changing-health-insurer-30-november, first-90-days-checklist, inheritance-gift-tax,
   ongoing-support-after-moving, relocation-services-switzerland, swiss-tax-residency,
   swiss-residence-timeline*, swiss-citizenship-naturalisation*, family-reunification-switzerland*,
   swiss-wealth-tax-by-canton*, how-much-wealth-to-move-to-switzerland*
