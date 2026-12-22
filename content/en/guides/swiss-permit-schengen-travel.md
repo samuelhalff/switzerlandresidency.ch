@@ -101,6 +101,6 @@ Swiss residence permits are national documents and do not grant EU residence or 
 
 ## How we help
 
-We guide families and individuals through the realities of Swiss residence, including what your permit allows in Switzerland, Schengen and the EU. Our team can clarify the rules for your situation, help you plan travel, and coordinate with trusted local partners for practical support. If you need tailored advice or support with your application, start with our [eligibility check](/en/eligibility-check/).
+Planning a move to Switzerland with your family? Start with our [eligibility check](/en/eligibility-check/). For a first discussion, note your preferred canton, when you plan to arrive and who will move with you. If you already hold a permit and only need travel information, use the practical travel tips in this guide.
 
 *This guide is general information as of 7 October 2026 and is not tax or legal advice; your own situation needs a ruling or personal advice.*

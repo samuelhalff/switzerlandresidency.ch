@@ -99,6 +99,6 @@ Les permis de séjour suisses sont des documents nationaux et ne confèrent aucu
 
 ## Comment nous vous aidons
 
-Nous accompagnons familles et particuliers dans la compréhension concrète des droits liés au permis suisse, que ce soit en Suisse, dans l’espace Schengen ou dans l’UE. Notre équipe clarifie les règles selon votre situation, vous aide à planifier vos déplacements et coordonne le soutien pratique avec des partenaires locaux de confiance. Pour un conseil personnalisé ou un accompagnement dans votre dossier, commencez par notre [test d’éligibilité](/fr/eligibility-check/).
+Vous préparez une installation en Suisse en famille ? Commencez par notre [test d’éligibilité](/fr/eligibility-check/). Pour le premier entretien, notez le canton envisagé, la période d’arrivée et les personnes qui vous accompagneront. Si vous avez déjà un permis et préparez un voyage, reportez-vous aux conseils pratiques de ce guide.
 
 *Ce guide est une information générale au 7 octobre 2026 et ne constitue pas un conseil fiscal ou juridique ; votre situation requiert un ruling ou un conseil personnalisé.*

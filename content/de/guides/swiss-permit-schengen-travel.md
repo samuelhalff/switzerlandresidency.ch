@@ -111,6 +111,6 @@ Schweizer Aufenthaltsbewilligungen sind nationale Dokumente und vermitteln keine
 
 ## Wie wir helfen
 
-Wir unterstützen Familien und Einzelpersonen dabei, die Realität der Schweizer Aufenthaltsbewilligung zu verstehen – inklusive dessen, was Ihr Ausweis in der Schweiz, im Schengen-Raum und in der EU ermöglicht (und was nicht). Wir klären die Regeln für Ihre Situation, helfen bei der Reiseplanung und koordinieren bei Bedarf mit bewährten lokalen Partnern für die praktische Umsetzung. Wenn Sie eine auf Sie zugeschnittene Einschätzung oder Unterstützung beim Vorgehen wünschen, starten Sie mit unserem [Eignungscheck](/de/eligibility-check/).
+Sie planen mit Ihrer Familie einen Umzug in die Schweiz? Beginnen Sie mit unserem [Eignungscheck](/de/eligibility-check/). Notieren Sie für das erste Gespräch den gewünschten Kanton, den geplanten Umzugstermin und wer mit Ihnen umzieht. Wenn Sie bereits eine Bewilligung haben und eine Reise planen, finden Sie die praktischen Hinweise in diesem Leitfaden.
 
 *Dieser Leitfaden ist allgemeine Information per 7. Oktober 2026 und keine Steuer- oder Rechtsberatung; Ihre persönliche Situation erfordert einen Vorbescheid oder individuelle Beratung.*
