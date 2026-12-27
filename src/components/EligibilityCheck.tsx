@@ -185,7 +185,13 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
   if (step === 0) {
     return (
       <Panel padding="lg">
-        <p className="text-lg leading-relaxed text-muted sm:text-xl">{L.intro}</p>
+        <p className="text-base leading-relaxed text-muted sm:text-xl">{L.intro}</p>
+        <div className="mt-5">
+          <Button size="lg" onClick={start}>
+            {L.start}
+          </Button>
+        </div>
+
         <div className="mt-8 grid gap-8 border-t border-line pt-6 sm:grid-cols-2">
           {[
             { heading: L.asked, items: [L.q1, L.q2, L.q3, L.q4, L.q5, L.q6].map((q) => q.title) },
@@ -200,11 +206,6 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
               </ul>
             </div>
           ))}
-        </div>
-        <div className="mt-8">
-          <Button size="lg" onClick={start}>
-            {L.start}
-          </Button>
         </div>
         <p className="mt-8 text-sm text-muted">{L.result.disclaimer}</p>
       </Panel>

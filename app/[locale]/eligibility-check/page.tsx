@@ -20,7 +20,7 @@ export default async function EligibilityCheckPage({ params }: { params: LocaleP
         intro={t(locale, "check.lead")}
         crumbs={[{ label: t(locale, "nav.eligibility"), path: "/eligibility-check/" }]}
       />
-      <Section spacing="sm" container="narrow" className="pb-24">
+      <Section spacing="none" container="narrow" className="pt-2 pb-24 sm:pt-12">
         <EligibilityCheck labels={m.check} cantonNames={m.cantonNames} contactHref={localePath(locale, "/contact/")} />
       </Section>
       <JsonLd

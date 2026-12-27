@@ -687,10 +687,10 @@
     ]
   },
   "cookies": {
-    "text": "Google Analytics mesure l’usage du site. UE/EEE et Royaume-Uni : cookies seulement si vous acceptez ; ailleurs, sauf refus. Accepter autorise aussi les cookies publicitaires Google et la personnalisation des annonces.",
+    "text": "Google Analytics mesure l’audience. UE/EEE et Royaume-Uni : cookies sur accord, ailleurs sauf refus. Accepter active aussi les cookies publicitaires Google et la personnalisation des annonces.",
     "accept": "Accepter",
     "decline": "Refuser",
-    "more": "Politique de confidentialité",
+    "more": "Confidentialité",
     "label": "Consentement aux cookies"
   },
   "notFound": {

@@ -687,10 +687,10 @@
     ]
   },
   "cookies": {
-    "text": "Google Analytics misst die Nutzung der Website. EU/EWR und Vereinigtes Königreich: Cookies nur bei Zustimmung, anderswo sofern Sie nicht ablehnen. Zustimmung erlaubt auch Google-Werbe-Cookies und personalisierte Werbung.",
+    "text": "Google Analytics misst die Nutzung. EU/EWR und Vereinigtes Königreich: Cookies bei Zustimmung, sonst sofern nicht abgelehnt. Zustimmung aktiviert auch Google-Werbe-Cookies und personalisierte Werbung.",
     "accept": "Akzeptieren",
     "decline": "Ablehnen",
-    "more": "Datenschutzerklärung",
+    "more": "Datenschutz",
     "label": "Cookie-Einwilligung"
   },
   "notFound": {
