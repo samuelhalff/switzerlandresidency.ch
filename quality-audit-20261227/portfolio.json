@@ -1,4 +1,94 @@
 {
+  "Houle": {
+    "origin": "https://houle.ai",
+    "paths": [
+      "/fr/",
+      "/fr/products/",
+      "/fr/products/ai-agents/",
+      "/fr/products/word-addin/",
+      "/fr/products/outlook-addin/",
+      "/fr/products/swiss-gpt/",
+      "/fr/products/chat-website/",
+      "/fr/services/ai-consulting/",
+      "/fr/ressources/",
+      "/fr/contact/"
+    ]
+  },
+  "Ark": {
+    "origin": "https://ark-fid.ch",
+    "paths": [
+      "/fr/",
+      "/fr/services/",
+      "/fr/services/comptabilite/",
+      "/fr/services/paie/",
+      "/fr/services/fiscalite/",
+      "/fr/services/domiciliation/",
+      "/fr/services/constitution-entreprise/",
+      "/fr/team/",
+      "/fr/ressources/",
+      "/fr/contact/"
+    ]
+  },
+  "Guide-Assurance": {
+    "origin": "https://guide-assurance.ch",
+    "paths": [
+      "/",
+      "/assurance-maladie/comparateur/",
+      "/simulateur-frontalier/",
+      "/assurance-maladie/subsides/",
+      "/lettre-resiliation/",
+      "/assurance-maladie/barometre-primes/",
+      "/assurance-maladie/caisses-maladie-chiffres/",
+      "/outils/",
+      "/guides/",
+      "/donnees/"
+    ]
+  },
+  "Ridger": {
+    "origin": "https://ridger.ch",
+    "paths": [
+      "/fr/",
+      "/fr/services/",
+      "/fr/services/reporting-consolide/",
+      "/fr/services/coordination-family-office/",
+      "/fr/services/surveillance-investissements/",
+      "/fr/services/gouvernance-succession/",
+      "/fr/platform/",
+      "/fr/approche/",
+      "/fr/advisers/",
+      "/fr/contact/"
+    ]
+  },
+  "Episto": {
+    "origin": "https://episto.ch",
+    "paths": [
+      "/fr-CH",
+      "/fr-CH/pricing",
+      "/fr-CH/vorlagen",
+      "/fr-CH/vorlagen/krankenkasse-kuendigen",
+      "/fr-CH/vorlagen/einschreiben-online",
+      "/fr-CH/vorlagen/wohnung-kuendigen",
+      "/fr-CH/vorlagen/abo-kuendigen",
+      "/fr-CH/vorlagen/mahnung-schreiben",
+      "/fr-CH/help",
+      "/fr-CH/signature-requirements"
+    ]
+  },
+  "Justeo": {
+    "origin": "https://justeo.ch",
+    "paths": [
+      "/fr/",
+      "/fr/services/",
+      "/fr/services/comptabilite/",
+      "/fr/services/salaires/",
+      "/fr/tarifs/",
+      "/fr/outils/estimation-honoraires/",
+      "/fr/contact/",
+      "/fr/guides/",
+      "/fr/guides/creer-sarl-geneve/",
+      "/fr/espace-client/"
+    ]
+  },
   "Switzerland-Residency": {
     "origin": "https://switzerlandresidency.ch",
     "paths": [
@@ -11,6 +101,21 @@
       "/fr/guides/",
       "/fr/for-advisers/",
       "/fr/about/",
+      "/fr/contact/"
+    ]
+  },
+  "Usine": {
+    "origin": "https://www.usinesportsclub.ch",
+    "paths": [
+      "/fr/",
+      "/fr/abonnements/",
+      "/fr/planning/",
+      "/fr/cours/",
+      "/fr/cours/force/",
+      "/fr/coaching/",
+      "/fr/bien-etre/",
+      "/fr/equipe/",
+      "/fr/agenda/",
       "/fr/contact/"
     ]
   }
