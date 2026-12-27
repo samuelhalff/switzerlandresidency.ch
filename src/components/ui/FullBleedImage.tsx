@@ -22,7 +22,7 @@ export default function FullBleedImage({
   const text = caption ? imageCaption(name, locale) : undefined;
   return (
     <figure className={cn("my-4", className)} data-reveal="">
-      <div className="relative h-[62vh] min-h-[360px] max-h-[760px] overflow-hidden">
+      <div className="relative h-[34vh] min-h-[220px] max-h-[760px] sm:h-[62vh] sm:min-h-[360px] overflow-hidden">
         <ImageSlot name={name} locale={locale} position={position} className="img-graded absolute inset-0" />
       </div>
       {text ? (

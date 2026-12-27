@@ -42,7 +42,7 @@ const cantonTiles: { code: "GE" | "VS" | "ZG" | "TI"; slug: string; image: Image
   { code: "TI", slug: "ticino", image: "lakeLugano" },
 ];
 
-/** The four stacked words of the statement link to the matching service. */
+/** The four words of the statement link to the matching service. */
 const statementLinks = ["residence-permit", "lump-sum-taxation", "property-search-purchase", "settling-in"];
 
 export default async function HomePage({ params }: { params: LocaleParams }) {
@@ -98,17 +98,15 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
         </Container>
       </section>
 
-      <StartingPoints locale={locale} />
-
-      {/* Statement: large light serif words against a quiet paragraph */}
-      <Section spacing="lg">
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-end lg:gap-20">
-          <ul aria-label={t(locale, "home.services.title")} className="font-serif">
+      {/* Statement: four light serif words against a quiet paragraph */}
+      <Section spacing="md">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-end lg:gap-20">
+          <ul aria-label={t(locale, "home.services.title")} className="grid grid-cols-[repeat(2,max-content)] gap-x-7 gap-y-2 font-serif sm:gap-x-12">
             {words.map((w, i) => {
               const slug = statementLinks[i];
               const href = slug && isPublished(locale, "services", slug) ? localePath(locale, `/services/${slug}/`) : undefined;
               const cls =
-                "font-light-display block text-[3.4rem] leading-[1.02] tracking-[-0.03em] sm:text-[5.5rem] lg:text-[7rem]";
+                "font-light-display block text-[2.2rem] leading-[1.1] tracking-[-0.02em] sm:text-[3.5rem] lg:text-[4rem]";
               return (
                 <li key={w} data-reveal="">
                   {href ? (
@@ -129,8 +127,6 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
         </div>
       </Section>
 
-      <FullBleedImage name={homeImages.breakOne} locale={locale} position="center 55%" />
-
       {/* Services as hairline rows */}
       <Section spacing="lg">
         <SectionHeading title={t(locale, "home.services.title")} accent={t(locale, "home.services.accent")} lead={t(locale, "home.services.intro")} />
@@ -138,6 +134,8 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
           <ServiceGrid locale={locale} />
         </div>
       </Section>
+
+      <StartingPoints locale={locale} />
 
       {/* Approach: principles as quiet text + asymmetric image pair */}
       <Section spacing="md">
@@ -197,7 +195,7 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
         </ul>
       </Section>
 
-      <FullBleedImage name={homeImages.breakTwo} locale={locale} position="center 45%" />
+      <FullBleedImage name={homeImages.photoBreak} locale={locale} position="center 45%" />
 
       {/* Latest guides: photo-led tiles */}
       {guides.length ? (

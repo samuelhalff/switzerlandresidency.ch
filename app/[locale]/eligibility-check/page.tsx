@@ -16,7 +16,8 @@ export default async function EligibilityCheckPage({ params }: { params: LocaleP
     <>
       <PageHeader
         locale={locale}
-        title={t(locale, "check.title")}
+        title={t(locale, "check.heading")}
+        intro={t(locale, "check.lead")}
         crumbs={[{ label: t(locale, "nav.eligibility"), path: "/eligibility-check/" }]}
       />
       <Section spacing="sm" container="narrow" className="pb-24">

@@ -13,7 +13,7 @@ export default function ImagePair({ wide, tall, locale }: { wide: ImageName; tal
         <figcaption className="mt-3 text-sm text-muted">{imageCaption(wide, locale)}</figcaption>
       </figure>
       <figure data-reveal="" style={{ "--reveal-delay": "120ms" } as CSSProperties}>
-        <Photo name={tall} locale={locale} aspect="aspect-[4/5] sm:aspect-[3/4]" />
+        <Photo name={tall} locale={locale} aspect="aspect-[4/3] sm:aspect-[3/4]" />
         <figcaption className="mt-3 text-sm text-muted">{imageCaption(tall, locale)}</figcaption>
       </figure>
     </div>

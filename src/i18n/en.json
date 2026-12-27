@@ -30,7 +30,7 @@
     "indicative": "Indicative only, not legal or tax advice.",
     "ctaConversation": "Arrange a private conversation",
     "ctaRoute": "Or see your indicative route in two minutes",
-    "ctaRouteShort": "Or check your route in 2 minutes"
+    "ctaRouteShort": "Or check your route in two minutes"
   },
   "languages": {
     "en": "English",
@@ -63,7 +63,7 @@
     "rights": "All rights reserved."
   },
   "home": {
-    "startingPoints": "The three decisions to prepare before you move",
+    "startingPoints": "Three guides to read before you move",
     "hero": {
       "eyebrow": "Residence · Tax · Home · Family",
       "title": "Make Switzerland your home, calmly and properly.",
@@ -73,7 +73,7 @@
       "headline": "Make Switzerland home.",
       "headlineAccent": "home",
       "lead": "Residence, tax, a house and schools, arranged discreetly and in your language.",
-      "credibility": "Geneva, with a partner law firm of 40 lawyers",
+      "credibility": "Geneva, with a partner law firm of around 40 lawyers",
       "h1": "Relocation services in Switzerland for private clients and their families"
     },
     "steps": {
@@ -363,6 +363,7 @@
   },
   "contact": {
     "title": "Contact",
+    "operatorAddress": "26 Boulevard Georges-Favon, 1204 Geneva, Switzerland",
     "description": "Talk to us about your move to Switzerland. Confidential, personal replies in English, French or German.",
     "intro": "Tell us a little about your plans. We reply personally, usually within one working day.",
     "channelsTitle": "Prefer another way?",
@@ -409,7 +410,9 @@
   },
   "check": {
     "title": "Eligibility check",
-    "description": "Answer six short questions to see your indicative route to Swiss residence and whether lump-sum taxation may be relevant. Private: your answers stay in your browser.",
+    "heading": "Check your route to Swiss residence",
+    "lead": "Your result shows an indicative permit route, whether lump-sum taxation may be relevant, cantons that may fit and points to look at before moving.",
+    "description": "Answer five or six short questions to see your indicative route to Swiss residence and whether lump-sum taxation may be relevant. Private: your answers stay in your browser.",
     "intro": "Five or six short steps depending on your situation, about two minutes. Your answers stay in your browser and nothing is sent unless you choose to.",
     "start": "Start the check",
     "next": "Continue",
