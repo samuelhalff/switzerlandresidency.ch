@@ -685,7 +685,7 @@
     ]
   },
   "cookies": {
-    "text": "Wir verwenden Google Analytics, um zu sehen, wie die Website genutzt wird. In der EU/im EWR und im Vereinigten Königreich setzt es ohne Ihre Zustimmung keine Cookies, anderswo schon, sofern Sie nicht ablehnen. Mit Ihrer Zustimmung erlauben Sie zudem Werbe-Cookies von Google und personalisierte Werbung.",
+    "text": "Google Analytics misst die Nutzung der Website. EU/EWR und Vereinigtes Königreich: Cookies nur bei Zustimmung, anderswo sofern Sie nicht ablehnen. Zustimmung erlaubt auch Google-Werbe-Cookies und personalisierte Werbung.",
     "accept": "Akzeptieren",
     "decline": "Ablehnen",
     "more": "Datenschutzerklärung",
