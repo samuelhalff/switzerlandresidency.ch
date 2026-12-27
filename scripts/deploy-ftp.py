@@ -20,7 +20,8 @@ How it works
    one can never be referenced by a live page before phase 2.
 3. Phase 2 (swap): every other changed/new file (html, txt, xml, icons, .htaccess…) is uploaded
    to `<path>.deploy-tmp` and RENAMEd (RNFR/RNTO) over the final path. The rename is atomic
-   per file on the server, so a page is never missing mid-deploy. `.htaccess` goes last.
+   per file on the server, so a page is never missing mid-deploy. Photos are swapped before
+   any referencing page; `.htaccess` goes last.
    If the server refuses RNTO onto an existing file, the target is deleted and the rename
    retried (counted as a "non-atomic swap" in the summary).
 4. The new manifest is written (tmp + rename).
@@ -168,10 +169,11 @@ def plan_deploy(
     p.unchanged = len(new_ok) - len(changed)
     p.assets = [r for r in changed if is_asset(r)]
     swaps = [r for r in changed if not is_asset(r)]
+    # Unhashed images keep tmp+rename protection but must be present before new HTML.
     # .htaccess files last, root one very last (deepest first).
     def swap_order(r: str) -> tuple:
         ht = posixpath.basename(r) == ".htaccess"
-        return (ht, -r.count("/") if ht else 0, r)
+        return (ht, 0 if r.startswith("images/") and not ht else 1, -r.count("/") if ht else 0, r)
 
     p.swaps = sorted(swaps, key=swap_order)
 
