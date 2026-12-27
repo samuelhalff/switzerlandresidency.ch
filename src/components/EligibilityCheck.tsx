@@ -185,7 +185,7 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
   if (step === 0) {
     return (
       <Panel padding="lg">
-        <p className="text-lg leading-relaxed text-muted sm:text-xl">{L.intro}</p>
+        <p className="text-base leading-relaxed text-muted sm:text-xl">{L.intro}</p>
         <div className="mt-5">
           <Button size="lg" onClick={start}>
             {L.start}
