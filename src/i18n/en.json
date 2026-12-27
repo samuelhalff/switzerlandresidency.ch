@@ -687,7 +687,7 @@
     ]
   },
   "cookies": {
-    "text": "Google Analytics measures site use. EU/EEA and UK: cookies only if you accept; elsewhere, unless you decline. Accepting also allows Google advertising cookies and ad personalisation.",
+    "text": "Google Analytics measures usage. EU/EEA and UK: cookies with consent; elsewhere unless declined. Accepting also enables Google advertising cookies and ad personalisation.",
     "accept": "Accept",
     "decline": "Decline",
     "more": "Privacy policy",
