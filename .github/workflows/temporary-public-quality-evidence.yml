@@ -2,7 +2,7 @@ name: Public site quality evidence
 on:
   push:
     branches:
-      - quality/public-evidence-20261227
+      - quality/production-recheck-swiss-20261227-post10
   workflow_dispatch:
 permissions:
   contents: read
