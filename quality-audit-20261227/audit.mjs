@@ -85,7 +85,21 @@ for (const [index,page] of result.pages.entries()) {
       const file=join(out,id+'-'+mode+'-'+i+'.json');
       try {
         const args=[page.url,'--quiet','--output=json','--output-path='+file,'--only-categories=performance,accessibility,seo','--chrome-flags=--headless=new --no-sandbox --disable-dev-shm-usage','--max-wait-for-load=45000',...BLOCK.map(b=>'--blocked-url-patterns='+b),...(mode==='desktop'?['--preset=desktop']:[])];
-        execFileSync(resolve('node_modules/.bin/lighthouse'),args,{env:{...process.env,CHROME_PATH:chromium.executablePath()},stdio:'ignore',timeout:90000});
+        const lighthouse = () => execFileSync(resolve('node_modules/.bin/lighthouse'),args,{env:{...process.env,CHROME_PATH:chromium.executablePath()},stdio:'ignore',timeout:90000});
+        try { lighthouse(); }
+        catch (error) {
+          // A NO_NAVSTART trace contains no valid site measurement. Retry it once
+          // automatically, without selecting on score, and preserve the failed trace.
+          let invalid;
+          try { invalid=JSON.parse(readFileSync(file,'utf8')); } catch {}
+          if (invalid?.runtimeError?.code !== 'NO_NAVSTART') throw error;
+          const original=file.replace(/\.json$/,'.invalid-trace.json');
+          writeFileSync(original,JSON.stringify(invalid));
+          page.traceRetries??=[];
+          page.traceRetries.push({mode,run:i,reason:invalid.runtimeError.code,original});
+          console.log('TRACE_RETRY '+JSON.stringify({path:page.path,mode,run:i,reason:invalid.runtimeError.code}));
+          persist();lighthouse();
+        }
         const r=JSON.parse(readFileSync(file,'utf8'));
         if(r.runtimeError || r.categories?.performance?.score==null) throw new Error('Lighthouse runtime failure');
         runs.push({perf:r.categories.performance.score*100,a11y:r.categories.accessibility.score*100,seo:r.categories.seo.score*100,lcp:r.audits['largest-contentful-paint'].numericValue,cls:r.audits['cumulative-layout-shift'].numericValue,tbt:r.audits['total-blocking-time'].numericValue});
