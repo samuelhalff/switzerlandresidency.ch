@@ -11,6 +11,7 @@ import { OriginGrid, ServiceGrid } from "@/components/Cards";
 import EntryCard from "@/components/EntryCard";
 import Faq from "@/components/Faq";
 import CtaBand from "@/components/CtaBand";
+import StartingPoints from "@/components/StartingPoints";
 import AccentText from "@/components/ui/AccentText";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
@@ -96,6 +97,8 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
           </div>
         </Container>
       </section>
+
+      <StartingPoints locale={locale} />
 
       {/* Statement: large light serif words against a quiet paragraph */}
       <Section spacing="lg">

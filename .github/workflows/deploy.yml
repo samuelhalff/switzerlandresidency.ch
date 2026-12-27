@@ -19,7 +19,8 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # A full 600+ file atomic FTPS swap took ~1.8 s/file; 15 min interrupted it.
+    timeout-minutes: 45
     env:
       NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://switzerlandresidency.ch' }}
       # Keep "true" until HTTPS is live (noindex + robots Disallow).
@@ -86,6 +87,8 @@ jobs:
           check "$base/en/" 200
           check "$base/fr/" 200
           check "$base/de/" 200
+          check "$base/images/responsive/hero-640.webp" 200
+          check "$base/images/responsive/hero-1200.webp" 200
           # Old hacked WordPress was deleted on 2026-10-01: neither it nor its archive may be served.
           check "$base/_archive-2026-09-30/index.php" 404
           check "$base/wp-login.php" 404
