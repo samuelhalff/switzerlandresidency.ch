@@ -5,6 +5,7 @@ import { trackEvent } from "@/lib/analytics";
 import {
   CHECK_STORAGE_KEY,
   evaluate,
+  eligibilitySteps,
   serializeAnswers,
   type Activity,
   type AgeBand,
@@ -102,6 +103,9 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
   const [step, setStep] = useState(0); // 0 = intro, 1..6 = questions, 7 = result
   const [a, setA] = useState<Draft>({ citizenships: [] });
   const [error, setError] = useState(false);
+  const steps = eligibilitySteps(a);
+  const stepIndex = steps.indexOf(step);
+  const totalSteps = steps.length;
   const headingRef = useRef<HTMLHeadingElement>(null);
   const firstRender = useRef(true);
 
@@ -152,16 +156,20 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
       return;
     }
     trackEvent(`eligibility_step_${step}`);
-    if (step === TOTAL) {
-      const r = evaluate(a as Answers);
-      trackEvent("eligibility_result", { route: r.routes.join("+"), lump_sum: r.lumpSum });
+    if (step === 4 && !steps.includes(5)) {
+      // Do not retain an answer entered earlier if the visitor changed their route.
+      setA((previous) => ({ ...previous, spending: undefined }));
     }
-    setStep(step + 1);
+    if (step === TOTAL) {
+      // Count completions without sending the visitor's inferred tax or permit profile.
+      trackEvent("eligibility_result");
+    }
+    setStep(steps[stepIndex + 1] ?? TOTAL + 1);
   };
 
   const back = () => {
     setError(false);
-    setStep(Math.max(0, step - 1));
+    setStep(steps[stepIndex - 1] ?? 0);
   };
 
   const start = () => {
@@ -189,8 +197,9 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
   }
 
   if (step > TOTAL) {
-    const result = evaluate(a as Answers);
-    return <Result L={L} result={result} answers={a as Answers} cantonNames={cantonNames} contactHref={contactHref} onRestart={restart} headingRef={headingRef} />;
+    const answers = { ...a, spending: steps.includes(5) ? a.spending : "NA" } as Answers;
+    const result = evaluate(answers);
+    return <Result L={L} result={result} answers={answers} cantonNames={cantonNames} contactHref={contactHref} onRestart={restart} headingRef={headingRef} />;
   }
 
   const titles = [L.q1.title, L.q2.title, L.q3.title, L.q4.title, L.q5.title, L.q6.title];
@@ -198,17 +207,17 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
   return (
     <Panel padding="lg">
       <div className="flex items-center justify-between gap-4 text-sm text-muted">
-        <span>{format(L.stepOf, { current: step, total: TOTAL })}</span>
+        <span>{format(L.stepOf, { current: stepIndex + 1, total: totalSteps })}</span>
       </div>
       <div
         className="mt-3 h-1 overflow-hidden rounded-full bg-subtle"
         role="progressbar"
         aria-valuemin={1}
-        aria-valuemax={TOTAL}
-        aria-valuenow={step}
-        aria-label={format(L.stepOf, { current: step, total: TOTAL })}
+        aria-valuemax={totalSteps}
+        aria-valuenow={stepIndex + 1}
+        aria-label={format(L.stepOf, { current: stepIndex + 1, total: totalSteps })}
       >
-        <div className="h-full rounded-full bg-accent transition-all" style={{ width: `${(step / TOTAL) * 100}%` }} />
+        <div className="h-full rounded-full bg-accent transition-all" style={{ width: `${((stepIndex + 1) / totalSteps) * 100}%` }} />
       </div>
 
       <h2 ref={headingRef} tabIndex={-1} className="mt-8 text-2xl focus:outline-none sm:text-3xl">

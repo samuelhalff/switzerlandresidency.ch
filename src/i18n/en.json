@@ -409,7 +409,7 @@
   "check": {
     "title": "Eligibility check",
     "description": "Answer six short questions to see your indicative route to Swiss residence and whether lump-sum taxation may be relevant. Private: your answers stay in your browser.",
-    "intro": "Six short questions, about two minutes. Your answers stay in your browser and nothing is sent unless you choose to.",
+    "intro": "Five or six short steps depending on your situation, about two minutes. Your answers stay in your browser and nothing is sent unless you choose to.",
     "start": "Start the check",
     "next": "Continue",
     "back": "Back",

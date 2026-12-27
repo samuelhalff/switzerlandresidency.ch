@@ -409,7 +409,7 @@
   "check": {
     "title": "Möglichkeiten prüfen",
     "description": "Sechs kurze Fragen zeigen Ihren möglichen Weg zum Wohnsitz in der Schweiz und ob die Pauschalbesteuerung relevant sein kann. Alles bleibt im Browser.",
-    "intro": "Sechs kurze Fragen, etwa zwei Minuten. Ihre Antworten bleiben in Ihrem Browser, und nichts wird gesendet, ausser Sie möchten es.",
+    "intro": "Fünf oder sechs kurze Schritte je nach Situation, etwa zwei Minuten. Ihre Antworten bleiben in Ihrem Browser, und nichts wird gesendet, ausser Sie möchten es.",
     "start": "Check starten",
     "next": "Weiter",
     "back": "Zurück",
