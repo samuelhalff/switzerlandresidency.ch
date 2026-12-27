@@ -147,3 +147,16 @@ export function webApplicationLd(name: string, description: string, url: string)
     provider: { "@id": ORG_ID },
   };
 }
+
+/** The /services/ hub: one ListItem per published service, in page order. */
+export function serviceListLd(services: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: services.map((s, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: { "@type": "Service", name: s.name, url: s.url, provider: { "@id": ORG_ID } },
+    })),
+  };
+}

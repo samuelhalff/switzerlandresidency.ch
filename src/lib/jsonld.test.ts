@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Entry } from "./content";
-import { articleLd, organizationLd, serviceLd } from "./jsonld";
+import { articleLd, organizationLd, serviceListLd, serviceLd } from "./jsonld";
 
 const entry: Entry = {
   collection: "guides",
@@ -45,5 +45,19 @@ describe("service vocabulary", () => {
 
   it("names relocation and destination services on the organisation", () => {
     expect(organizationLd().knowsAbout).toEqual(expect.arrayContaining(["Relocation services", "Destination services"]));
+  });
+});
+
+describe("serviceListLd", () => {
+  it("lists services in order, provided by the organisation", () => {
+    const ld = serviceListLd([
+      { name: "A", url: "https://example.ch/a/" },
+      { name: "B", url: "https://example.ch/b/" },
+    ]);
+    expect(ld.itemListElement.map((e) => [e.position, e.item.name, e.item.url])).toEqual([
+      [1, "A", "https://example.ch/a/"],
+      [2, "B", "https://example.ch/b/"],
+    ]);
+    expect(ld.itemListElement[0].item.provider).toEqual({ "@id": organizationLd()["@id"] });
   });
 });

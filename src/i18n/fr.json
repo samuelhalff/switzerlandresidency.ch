@@ -30,7 +30,7 @@
     "indicative": "À titre indicatif uniquement, sans valeur de conseil juridique ou fiscal.",
     "ctaConversation": "Organiser un entretien privé",
     "ctaRoute": "Ou découvrez votre parcours indicatif en deux minutes",
-    "ctaRouteShort": "Ou testez votre parcours en 2 minutes"
+    "ctaRouteShort": "Ou testez votre parcours en deux minutes"
   },
   "languages": {
     "en": "English",
@@ -63,7 +63,7 @@
     "rights": "Tous droits réservés."
   },
   "home": {
-    "startingPoints": "Les trois décisions à préparer avant votre installation",
+    "startingPoints": "Trois guides à lire avant votre installation",
     "hero": {
       "eyebrow": "Résidence · Fiscalité · Logement · Famille",
       "title": "Faites de la Suisse votre chez-vous, sereinement et dans les règles.",
@@ -73,7 +73,7 @@
       "headline": "Faites de la Suisse votre chez-vous.",
       "headlineAccent": "chez-vous",
       "lead": "Permis, fiscalité, maison et écoles, organisés avec discrétion et dans votre langue.",
-      "credibility": "Genève, avec une étude partenaire de 40 avocats",
+      "credibility": "Genève, avec une étude partenaire d'une quarantaine d'avocats",
       "h1": "Services de relocation en Suisse pour clients privés et leur famille"
     },
     "steps": {
@@ -363,6 +363,7 @@
   },
   "contact": {
     "title": "Contact",
+    "operatorAddress": "Boulevard Georges-Favon 26, 1204 Genève, Suisse",
     "description": "Parlez-nous de votre projet d'installation en Suisse. Réponses confidentielles et personnelles, en français, en anglais ou en allemand.",
     "intro": "Parlez-nous un peu de vos projets. Nous vous répondons personnellement, en général dans un délai d'un jour ouvrable.",
     "channelsTitle": "Vous préférez un autre moyen ?",
@@ -409,7 +410,9 @@
   },
   "check": {
     "title": "Test d'éligibilité",
-    "description": "Six questions pour connaître votre parcours indicatif vers la résidence en Suisse et savoir si le forfait fiscal peut vous concerner. Réponses privées.",
+    "heading": "Votre parcours vers la résidence en Suisse",
+    "lead": "Le résultat indique un parcours de permis possible, si le forfait fiscal peut vous concerner, les cantons qui pourraient convenir et les points à examiner avant votre installation.",
+    "description": "Cinq ou six questions pour connaître votre parcours indicatif vers la résidence en Suisse et savoir si le forfait fiscal peut vous concerner. Réponses privées.",
     "intro": "Cinq ou six étapes selon votre situation, environ deux minutes. Vos réponses restent dans votre navigateur et rien n'est envoyé sans votre accord.",
     "start": "Commencer le test",
     "next": "Continuer",

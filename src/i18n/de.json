@@ -30,7 +30,7 @@
     "indicative": "Unverbindliche Einschätzung, keine Rechts- oder Steuerberatung.",
     "ctaConversation": "Ein persönliches Gespräch vereinbaren",
     "ctaRoute": "Oder sehen Sie Ihren möglichen Weg in zwei Minuten",
-    "ctaRouteShort": "Oder Ihren Weg in 2 Minuten prüfen"
+    "ctaRouteShort": "Oder Ihren Weg in zwei Minuten prüfen"
   },
   "languages": {
     "en": "English",
@@ -63,7 +63,7 @@
     "rights": "Alle Rechte vorbehalten."
   },
   "home": {
-    "startingPoints": "Drei Entscheidungen vor Ihrem Umzug",
+    "startingPoints": "Drei Ratgeber zur Lektüre vor dem Umzug",
     "hero": {
       "eyebrow": "Aufenthalt · Steuern · Zuhause · Familie",
       "title": "Machen Sie die Schweiz zu Ihrem Zuhause – in Ruhe und mit Sorgfalt.",
@@ -73,7 +73,7 @@
       "headline": "Machen Sie die Schweiz zu Ihrem Zuhause.",
       "headlineAccent": "Zuhause",
       "lead": "Aufenthalt, Steuern, ein Zuhause und Schulen – diskret organisiert und in Ihrer Sprache.",
-      "credibility": "Genf, mit einer Partnerkanzlei von 40 Anwälten",
+      "credibility": "Genf, mit einer Partnerkanzlei mit rund 40 Anwältinnen und Anwälten",
       "h1": "Relocation Service in der Schweiz für Privatpersonen und ihre Familien"
     },
     "steps": {
@@ -363,6 +363,7 @@
   },
   "contact": {
     "title": "Kontakt",
+    "operatorAddress": "Boulevard Georges-Favon 26, 1204 Genf, Schweiz",
     "description": "Sprechen Sie mit uns über Ihren Umzug in die Schweiz. Vertraulich und persönlich, auf Deutsch, Englisch oder Französisch.",
     "intro": "Erzählen Sie uns kurz von Ihren Plänen. Wir antworten persönlich, in der Regel innerhalb eines Arbeitstags.",
     "channelsTitle": "Lieber auf anderem Weg?",
@@ -409,7 +410,9 @@
   },
   "check": {
     "title": "Möglichkeiten prüfen",
-    "description": "Sechs kurze Fragen zeigen Ihren möglichen Weg zum Wohnsitz in der Schweiz und ob die Pauschalbesteuerung relevant sein kann. Alles bleibt im Browser.",
+    "heading": "Ihr Weg zum Wohnsitz in der Schweiz",
+    "lead": "Das Ergebnis zeigt einen möglichen Bewilligungsweg, ob die Pauschalbesteuerung relevant sein kann, passende Kantone und Punkte, die vor dem Umzug zu prüfen sind.",
+    "description": "Fünf oder sechs kurze Fragen zeigen Ihren möglichen Weg zum Wohnsitz in der Schweiz und ob die Pauschalbesteuerung relevant sein kann. Alles bleibt im Browser.",
     "intro": "Fünf oder sechs kurze Schritte je nach Situation, etwa zwei Minuten. Ihre Antworten bleiben in Ihrem Browser, und nichts wird gesendet, ausser Sie möchten es.",
     "start": "Check starten",
     "next": "Weiter",

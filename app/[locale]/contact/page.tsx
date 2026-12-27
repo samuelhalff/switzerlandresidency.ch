@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { t } from "@/lib/i18n";
 import { localePath } from "@/lib/paths";
-import { whatsappUrl } from "@/lib/site";
+import { ARK_URL, whatsappUrl } from "@/lib/site";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
 import PageHeader from "@/components/PageHeader";
 import ContactFormSwitch from "@/components/ContactFormSwitch";
@@ -29,6 +29,12 @@ export default async function ContactPage({ params }: { params: LocaleParams }) 
             <ContactFormSwitch contact={contactFormProps(locale)} adviser={adviserFormProps(locale)} />
           </div>
           <aside className="space-y-10">
+            <div className="border-t border-ink pt-6">
+              <h2 className="text-[1.6rem]">
+                {t(locale, "footer.operatedBy")} <a className="link" href={`${ARK_URL}/${locale}/`}>Ark Fiduciaire SA</a>
+              </h2>
+              <address className="mt-3 not-italic text-muted">{t(locale, "contact.operatorAddress")}</address>
+            </div>
             {/* The form is the only written channel; show alternatives only when WhatsApp is configured. */}
             {whatsappUrl ? (
               <div className="border-t border-ink pt-6">

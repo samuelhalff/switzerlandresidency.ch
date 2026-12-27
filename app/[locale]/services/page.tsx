@@ -1,4 +1,8 @@
-import { t } from "@/lib/i18n";
+import { getMessages, t } from "@/lib/i18n";
+import { isPublished } from "@/lib/content";
+import { serviceListLd } from "@/lib/jsonld";
+import { absoluteUrl, localePath } from "@/lib/paths";
+import JsonLd from "@/components/JsonLd";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
 import { HubJump, HubHeading, QuoteDetails } from "@/components/DecisionDetails";
 import PageHeader from "@/components/PageHeader";
@@ -10,6 +14,9 @@ export const generateMetadata = staticMetadata("/services/", "services.title", "
 
 export default async function ServicesPage({ params }: { params: LocaleParams }) {
   const locale = await getLocale(params);
+  const services = Object.entries(getMessages(locale).services.items)
+    .filter(([slug]) => isPublished(locale, "services", slug))
+    .map(([slug, v]) => ({ name: v.title, url: absoluteUrl(localePath(locale, `/services/${slug}/`)) }));
   return (
     <>
       <PageHeader
@@ -27,6 +34,7 @@ export default async function ServicesPage({ params }: { params: LocaleParams })
         <QuoteDetails locale={locale} />
       </Section>
       <CtaBand locale={locale} />
+      <JsonLd data={serviceListLd(services)} />
     </>
   );
 }

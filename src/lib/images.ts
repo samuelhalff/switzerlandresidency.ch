@@ -49,10 +49,9 @@ export function imageCaption(name: ImageName, locale: Locale): string {
  */
 export const homeImages = {
   hero: "hero",
-  breakOne: "cityLausanne",
   pairWide: "homeLakeside",
   pairTall: "terraceLake",
-  breakTwo: "chaletInterior",
+  photoBreak: "chaletInterior",
 } satisfies Record<string, ImageName>;
 
 /** Decorative card/header imagery per content entry (falls back by collection). */
