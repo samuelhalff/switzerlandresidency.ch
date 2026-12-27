@@ -49,6 +49,7 @@ jobs:
           test -f out/en/index.html
           test -f out/404.html
           test -f out/.htaccess
+          python3 scripts/check-responsive-export.py
 
       - name: Deploy over FTPS (explicit TLS, incremental, per-file atomic swap)
         env:
