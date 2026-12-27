@@ -2,7 +2,7 @@ name: Public site quality evidence
 on:
   push:
     branches:
-      - quality/public-evidence-20261227
+      - quality/production-recheck-20261227-evening
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [Switzerland-Residency]
+        site: [Ark, Guide-Assurance, Houle, Ridger, Episto, Switzerland-Residency]
         shard: [1, 2]
     steps:
       - uses: actions/checkout@v5
