@@ -1,0 +1,17 @@
+{
+  "Switzerland-Residency": {
+    "origin": "https://switzerlandresidency.ch",
+    "paths": [
+      "/fr/",
+      "/fr/eligibility-check/",
+      "/fr/services/",
+      "/fr/how-it-works/",
+      "/fr/cantons/",
+      "/fr/moving-from/",
+      "/fr/guides/",
+      "/fr/for-advisers/",
+      "/fr/about/",
+      "/fr/contact/"
+    ]
+  }
+}
