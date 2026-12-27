@@ -491,7 +491,8 @@ h4,
     background-color: rgb(var(--subtle));
     background-image: var(--hero-fallback);
   }
-  .img-slot > img {
+  .img-slot > img,
+  .img-slot > picture > img {
     position: absolute;
     inset: 0;
     height: 100%;
@@ -544,25 +545,8 @@ body:has([data-hero-overlay]) .site-header:not([data-solid]):not([data-menu-open
   background-color: rgb(255 255 255 / 0.1);
 }
 
-/* ---------- Fade-up on scroll (armed by RevealObserver after on-screen elements are shown) ---------- */
-html.reveal-ready [data-reveal] {
-  opacity: 0;
-  transform: translateY(18px);
-  transition:
-    opacity 0.8s ease,
-    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-html.reveal-ready [data-reveal].is-visible {
-  opacity: 1;
-  transform: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  html.reveal-ready [data-reveal] {
-    opacity: 1;
-    transform: none;
-  }
-}
+/* Content remains visible after hydration. The decorative reveal hooks may be
+   retained in page markup but do not gate text, images or links. */
 
 /* ---------- FAQ accordion ---------- */
 .faq-item summary::-webkit-details-marker {
