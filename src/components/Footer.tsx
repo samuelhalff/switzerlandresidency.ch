@@ -33,7 +33,7 @@ export default function Footer({ locale }: { locale: Locale }) {
       <ul className="mt-4 space-y-2.5">
         {items.map((i) => (
           <li key={i.href}>
-            <Link href={localePath(locale, i.href)} className="underline-offset-4 transition-colors hover:text-accent hover:underline">
+            <Link prefetch={false} href={localePath(locale, i.href)} className="underline-offset-4 transition-colors hover:text-accent hover:underline">
               {i.label}
             </Link>
           </li>
