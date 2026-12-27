@@ -148,6 +148,7 @@ h4,
 
 /* The one emphasised word in a headline: Fraunces italic in the accent colour. */
 .accent-em {
+  font-family: var(--font-fraunces-italic), var(--font-fraunces), Georgia, serif;
   font-style: italic;
   font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 48;
   color: rgb(var(--em));

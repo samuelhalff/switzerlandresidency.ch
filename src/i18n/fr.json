@@ -685,7 +685,7 @@
     ]
   },
   "cookies": {
-    "text": "Nous utilisons Google Analytics pour savoir comment le site est utilisé. Dans l'UE/EEE et au Royaume-Uni, aucun cookie n'est déposé sans votre accord ; ailleurs, ils le sont sauf si vous refusez. En acceptant, vous autorisez aussi les cookies publicitaires de Google et la personnalisation des annonces.",
+    "text": "Google Analytics mesure l’usage du site. UE/EEE et Royaume-Uni : cookies seulement si vous acceptez ; ailleurs, sauf refus. Accepter autorise aussi les cookies publicitaires Google et la personnalisation des annonces.",
     "accept": "Accepter",
     "decline": "Refuser",
     "more": "Politique de confidentialité",

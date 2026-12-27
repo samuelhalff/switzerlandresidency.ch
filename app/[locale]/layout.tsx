@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import "../globals.css";
-import { fraunces, inter } from "@/lib/fonts";
+import { fraunces, frauncesItalic, inter } from "@/lib/fonts";
 import { htmlLang, isLocale, locales, t } from "@/lib/i18n";
 import { localePath } from "@/lib/paths";
 import { GA_ID, NOINDEX, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -45,7 +45,7 @@ export default async function LocaleLayout({
   if (!isLocale(locale)) notFound();
 
   return (
-    <html lang={htmlLang[locale]} className={`${fraunces.variable} ${inter.variable}`} suppressHydrationWarning>
+    <html lang={htmlLang[locale]} className={`${fraunces.variable} ${frauncesItalic.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
         {/* Applies the saved light/dark choice before first paint. */}
         <script id="theme-init" dangerouslySetInnerHTML={{ __html: themeInitScript }} />

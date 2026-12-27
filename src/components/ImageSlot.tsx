@@ -23,9 +23,11 @@ export default function ImageSlot(props: Props) {
   const basename = src.replace(/^\/images\//, "").replace(/\.webp$/, "");
   const widths = name === "hero" ? [320, 640, 900, 1200] : [320, 640, 900];
   const mobileSrcSet = widths.map((width) => `/images/responsive/${basename}-${width}.webp ${width}w`).join(", ");
+  const phoneSrcSet = [320, 640].map((width) => `/images/responsive/${basename}-${width}.webp ${width}w`).join(", ");
   const style = (position ? { "--img-pos": position } : undefined) as CSSProperties | undefined;
   const img = (alt: string) => (
     <picture>
+      {name !== "hero" ? <source media="(max-width: 480px)" type="image/webp" srcSet={phoneSrcSet} sizes={mobileSizes} /> : null}
       <source media="(max-width: 767px)" type="image/webp" srcSet={mobileSrcSet} sizes={mobileSizes} />
       <img src={src} alt={alt} decoding="async" loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} />
     </picture>

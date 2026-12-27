@@ -59,7 +59,7 @@ export function HairlineRow({
   return (
     <li className="border-b border-line" data-reveal="">
       {href ? (
-        <Link href={href} className={cn("group", row, wash)}>
+        <Link prefetch={false} href={href} className={cn("group", row, wash)}>
           {inner}
         </Link>
       ) : (

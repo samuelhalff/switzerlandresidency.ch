@@ -685,7 +685,7 @@
     ]
   },
   "cookies": {
-    "text": "We use Google Analytics to see how the site is used. In the EU/EEA and the UK it sets no cookies unless you accept; elsewhere it does unless you refuse. Accepting also allows Google advertising cookies and ad personalisation.",
+    "text": "Google Analytics measures site use. EU/EEA and UK: cookies only if you accept; elsewhere, unless you decline. Accepting also allows Google advertising cookies and ad personalisation.",
     "accept": "Accept",
     "decline": "Decline",
     "more": "Privacy policy",

@@ -50,7 +50,7 @@ export default function Tile({
   return (
     <Tag className={className} data-reveal="" style={style}>
       {href ? (
-        <Link href={href} className="group block rounded-soft">
+        <Link prefetch={false} href={href} className="group block rounded-soft">
           {body}
         </Link>
       ) : (
