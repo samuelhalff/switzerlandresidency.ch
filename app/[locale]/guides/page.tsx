@@ -1,5 +1,6 @@
 import { t } from "@/lib/i18n";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
+import { HubJump, HubHeading } from "@/components/DecisionDetails";
 import PageHeader from "@/components/PageHeader";
 import GuideIndex from "@/components/GuideIndex";
 import CtaBand from "@/components/CtaBand";
@@ -17,8 +18,11 @@ export default async function GuidesPage({ params }: { params: LocaleParams }) {
         intro={t(locale, "guides.intro")}
         image="vineyards"
         crumbs={[{ label: t(locale, "nav.guides"), path: "/guides/" }]}
-      />
-      <Section spacing="sm" className="pb-24">
+      >
+        <HubJump locale={locale} kind="guides" id="guides-list" />
+      </PageHeader>
+      <Section id="guides-list" spacing="sm" className="pb-24">
+        <HubHeading locale={locale} kind="list" id="guides-list-title" />
         <GuideIndex locale={locale} />
       </Section>
       <CtaBand locale={locale} />
