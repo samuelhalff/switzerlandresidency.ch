@@ -37,14 +37,14 @@ export default function Header({ locale }: { locale: Locale }) {
     <header className="site-header sticky top-0 z-40 text-ink">
       <HeaderScroll />
       <Container className="flex h-[72px] items-center justify-between gap-4">
-        <Link href={localePath(locale)} className="shrink-0 rounded-soft" aria-label={`Switzerland Residency — ${t(locale, "nav.home")}`}>
+        <Link prefetch={false} href={localePath(locale)} className="shrink-0 rounded-soft" aria-label={`Switzerland Residency — ${t(locale, "nav.home")}`}>
           <Logo />
         </Link>
         <nav aria-label={t(locale, "common.mainNav")} className="hidden lg:block">
           <ul className="flex items-center gap-5 whitespace-nowrap text-[0.9rem] xl:gap-7 xl:text-[0.95rem]">
             {links.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="underline-offset-[6px] transition-colors hover:underline">
+                <Link prefetch={false} href={l.href} className="underline-offset-[6px] transition-colors hover:underline">
                   {l.label}
                 </Link>
               </li>
