@@ -9,7 +9,7 @@ export default function ImagePair({ wide, tall, locale }: { wide: ImageName; tal
   return (
     <div className="grid gap-5 sm:grid-cols-3 sm:items-end sm:gap-6">
       <figure className="sm:col-span-2" data-reveal="">
-        <Photo name={wide} locale={locale} aspect="aspect-[4/3] sm:aspect-[3/2]" />
+        <Photo name={wide} locale={locale} aspect="aspect-[4/3] sm:aspect-[3/2]" sizes="(min-width: 1280px) 800px, 66vw" />
         <figcaption className="mt-3 text-sm text-muted">{imageCaption(wide, locale)}</figcaption>
       </figure>
       <figure data-reveal="" style={{ "--reveal-delay": "120ms" } as CSSProperties}>

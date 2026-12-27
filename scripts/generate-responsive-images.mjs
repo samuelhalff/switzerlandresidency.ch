@@ -16,7 +16,8 @@ let bytes = 0;
 for (const file of inputs) {
   const name = file.slice(0, -5);
   const input = path.join(source, file);
-  const widths = name === "hero" ? [320, 640, 900, 1200] : [320, 640, 900];
+  const widths = name === "hero" ? [320, 640, 900, 1024, 1200, 1600] : [320, 640, 900];
+  if (name === "home-lakeside") widths.push(1024, 1600);
   const { width: sourceWidth } = await sharp(input).metadata();
   for (const width of widths) {
     // Width descriptors must describe the actual file; never advertise an upscaled image.

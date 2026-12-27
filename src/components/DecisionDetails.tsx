@@ -68,11 +68,14 @@ export function OperatorDetails({ locale }: { locale: Locale }) {
 
 export function QuoteDetails({ locale }: { locale: Locale }) {
   const d = labels[locale];
-  const feeAnswer = getMessages(locale).home.faq.items[3]?.a;
+  const faq = getMessages(locale).home.faq.items;
+  const timingAnswer = faq[2]?.a;
+  const feeAnswer = faq[3]?.a;
   return (
     <section aria-labelledby="quote-details-title" className="mt-10 border-t border-line pt-7">
       <h2 id="quote-details-title" className="text-2xl sm:text-3xl">{d.quote}</h2>
-      <p className="mt-4 text-base leading-relaxed">{feeAnswer}</p>
+      <p className="mt-4 text-base leading-relaxed">{timingAnswer}</p>
+      <p className="mt-3 text-base leading-relaxed">{feeAnswer}</p>
       <p className="mt-3 text-base leading-relaxed text-muted">{d.quoteLead}</p>
       <Link href={localePath(locale, "/contact/")} className="link mt-4 inline-flex min-h-11 items-center">{t(locale, "common.ctaConversation")}</Link>
     </section>

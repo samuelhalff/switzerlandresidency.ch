@@ -24,6 +24,8 @@ type LinkProps = Common &
     href: string;
     /** Render a plain <a> (full page load) instead of next/link. */
     native?: boolean;
+    /** next/link only: false for below-the-fold links. */
+    prefetch?: boolean;
     /** Fire an analytics event on click (renders a small client link). */
     track?: { event: AnalyticsEvent; params?: Record<string, string> };
   };
@@ -80,7 +82,7 @@ export default function Button(props: ButtonProps) {
 
   if (props.href !== undefined) {
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    const { variant: _v, size: _s, fullWidth: _f, className: _c, arrow: _a, children: _ch, native, track, href, ...rest } = props;
+    const { variant: _v, size: _s, fullWidth: _f, className: _c, arrow: _a, children: _ch, native, track, href, prefetch, ...rest } = props;
     const inner = (
       <Inner variant={variant} arrow={arrow}>
         {children}
@@ -95,7 +97,7 @@ export default function Button(props: ButtonProps) {
     }
     const internal = href.startsWith("/") && !native;
     return internal ? (
-      <Link href={href} className={classes} {...rest}>
+      <Link href={href} prefetch={prefetch} className={classes} {...rest}>
         {inner}
       </Link>
     ) : (

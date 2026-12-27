@@ -1,7 +1,7 @@
 import type { Entry } from "./content";
 import { type Locale } from "./i18n";
 import { absoluteUrl, localePath } from "./paths";
-import { SITE_NAME, SITE_URL } from "./site";
+import { ARK_URL, SITE_NAME, SITE_URL } from "./site";
 
 const ORG_ID = `${SITE_URL}/#org`;
 const SITE_ID = `${SITE_URL}/#website`;
@@ -158,5 +158,31 @@ export function serviceListLd(services: { name: string; url: string }[]) {
       position: i + 1,
       item: { "@type": "Service", name: s.name, url: s.url, provider: { "@id": ORG_ID } },
     })),
+  };
+}
+
+/** Splits the published "street, postcode city, country" operator address (contact.operatorAddress). */
+export function postalAddressLd(published: string) {
+  const [streetAddress, place] = published.split(", ");
+  const [postalCode, ...locality] = place.split(" ");
+  return {
+    "@type": "PostalAddress",
+    streetAddress,
+    postalCode,
+    addressLocality: locality.join(" "),
+    addressCountry: "CH",
+  };
+}
+
+/** The /contact/ page, with the operating company and its published postal address. */
+export function contactPageLd(name: string, url: string, locale: Locale, address: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name,
+    url,
+    inLanguage: locale,
+    about: { "@id": ORG_ID },
+    mainEntity: { "@type": "Organization", name: "Ark Fiduciaire SA", url: ARK_URL, address: postalAddressLd(address) },
   };
 }

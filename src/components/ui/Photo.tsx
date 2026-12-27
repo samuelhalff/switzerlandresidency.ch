@@ -13,6 +13,7 @@ export default function Photo({
   zoom = false,
   priority = false,
   mobileSizes,
+  sizes,
   className,
 }: {
   name: ImageName;
@@ -23,15 +24,16 @@ export default function Photo({
   zoom?: boolean;
   priority?: boolean;
   mobileSizes?: string;
+  sizes?: string;
   className?: string;
 }) {
   const cls = cn("img-graded absolute inset-0", zoom && "zoom-media");
   return (
     <div className={cn("relative overflow-hidden", aspect, rounded && "rounded-soft", className)}>
       {locale ? (
-        <ImageSlot name={name} locale={locale} position={position} priority={priority} mobileSizes={mobileSizes} className={cls} />
+        <ImageSlot name={name} locale={locale} position={position} priority={priority} mobileSizes={mobileSizes} sizes={sizes} className={cls} />
       ) : (
-        <ImageSlot name={name} decorative position={position} priority={priority} mobileSizes={mobileSizes} className={cls} />
+        <ImageSlot name={name} decorative position={position} priority={priority} mobileSizes={mobileSizes} sizes={sizes} className={cls} />
       )}
     </div>
   );

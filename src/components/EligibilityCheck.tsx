@@ -186,6 +186,21 @@ export default function EligibilityCheck({ labels: L, cantonNames, contactHref }
     return (
       <Panel padding="lg">
         <p className="text-lg leading-relaxed text-muted sm:text-xl">{L.intro}</p>
+        <div className="mt-8 grid gap-8 border-t border-line pt-6 sm:grid-cols-2">
+          {[
+            { heading: L.asked, items: [L.q1, L.q2, L.q3, L.q4, L.q5, L.q6].map((q) => q.title) },
+            { heading: L.shown, items: [L.result.route, L.result.lumpSum, L.result.cantons, L.result.flags] },
+          ].map((list) => (
+            <div key={list.heading}>
+              <h2 className="text-xl">{list.heading}</h2>
+              <ul className="mt-3 list-disc space-y-1 pl-5 text-muted">
+                {list.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
         <div className="mt-8">
           <Button size="lg" onClick={start}>
             {L.start}

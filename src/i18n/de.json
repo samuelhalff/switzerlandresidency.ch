@@ -135,10 +135,7 @@
       "accent": "Haltung"
     },
     "guides": {
-      "title": "Neueste Ratgeber",
-      "intro": "Klare, belegte Antworten auf die Fragen, die uns Familien am häufigsten stellen.",
-      "cta": "Alle Ratgeber",
-      "accent": "Ratgeber"
+      "cta": "Alle Ratgeber"
     },
     "faq": {
       "title": "Fragen, die wir oft hören",
@@ -365,7 +362,7 @@
     "title": "Kontakt",
     "operatorAddress": "Boulevard Georges-Favon 26, 1204 Genf, Schweiz",
     "description": "Sprechen Sie mit uns über Ihren Umzug in die Schweiz. Vertraulich und persönlich, auf Deutsch, Englisch oder Französisch.",
-    "intro": "Erzählen Sie uns kurz von Ihren Plänen. Wir antworten persönlich, in der Regel innerhalb eines Arbeitstags.",
+    "intro": "Erzählen Sie uns kurz von Ihren Plänen. Wir antworten persönlich auf Deutsch, Englisch oder Französisch, in der Regel innerhalb eines Arbeitstags.",
     "channelsTitle": "Lieber auf anderem Weg?",
     "form": {
       "name": "Ihr Name",
@@ -414,6 +411,8 @@
     "lead": "Das Ergebnis zeigt einen möglichen Bewilligungsweg, ob die Pauschalbesteuerung relevant sein kann, passende Kantone und Punkte, die vor dem Umzug zu prüfen sind.",
     "description": "Fünf oder sechs kurze Fragen zeigen Ihren möglichen Weg zum Wohnsitz in der Schweiz und ob die Pauschalbesteuerung relevant sein kann. Alles bleibt im Browser.",
     "intro": "Fünf oder sechs kurze Schritte je nach Situation, etwa zwei Minuten. Ihre Antworten bleiben in Ihrem Browser, und nichts wird gesendet, ausser Sie möchten es.",
+    "asked": "Was wir fragen",
+    "shown": "Was das Ergebnis zeigt",
     "start": "Check starten",
     "next": "Weiter",
     "back": "Zurück",

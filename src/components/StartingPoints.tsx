@@ -3,6 +3,7 @@ import { getPublishedEntries } from "@/lib/content";
 import { t, type Locale } from "@/lib/i18n";
 import { localePath } from "@/lib/paths";
 import { ARK_URL } from "@/lib/site";
+import Button from "./ui/Button";
 import Section from "./ui/Section";
 import SectionHeading from "./ui/SectionHeading";
 import { formatDate } from "./EntryCard";
@@ -20,7 +21,7 @@ export default function StartingPoints({ locale }: { locale: Locale }) {
         {entries.map((guide) => (
           <li key={guide.slug} className="border-b border-line py-5">
             <h3 className="text-xl leading-snug">
-              <Link className="link" href={localePath(locale, `/guides/${guide.slug}/`)}>{guide.title}</Link>
+              <Link prefetch={false} className="link" href={localePath(locale, `/guides/${guide.slug}/`)}>{guide.title}</Link>
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-muted">{guide.description}</p>
             <p className="mt-3 text-xs text-muted">{t(locale, "common.updated")} {formatDate(guide.updated, locale)}</p>
@@ -28,10 +29,13 @@ export default function StartingPoints({ locale }: { locale: Locale }) {
           </li>
         ))}
       </ul>
+      <Button href={localePath(locale, "/guides/")} prefetch={false} variant="link" arrow className="mt-6">
+        {t(locale, "home.guides.cta")}
+      </Button>
       <p className="mt-6 text-sm text-muted">
         {t(locale, "common.indicative")}{" "}
         {t(locale, "footer.operatedBy")} <a className="link" href={`${ARK_URL}/${locale}/`}>Ark Fiduciaire SA</a>, {t(locale, "footer.operatorCity")}.{" "}
-        <Link className="link" href={localePath(locale, "/about/")}>{t(locale, "nav.about")}</Link>
+        <Link prefetch={false} className="link" href={localePath(locale, "/about/")}>{t(locale, "nav.about")}</Link>
       </p>
     </Section>
   );

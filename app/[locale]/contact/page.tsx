@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { t } from "@/lib/i18n";
-import { localePath } from "@/lib/paths";
+import { contactPageLd } from "@/lib/jsonld";
+import { absoluteUrl, localePath } from "@/lib/paths";
+import JsonLd from "@/components/JsonLd";
 import { ARK_URL, whatsappUrl } from "@/lib/site";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
 import PageHeader from "@/components/PageHeader";
@@ -57,6 +59,14 @@ export default async function ContactPage({ params }: { params: LocaleParams }) 
           </aside>
         </div>
       </Section>
+      <JsonLd
+        data={contactPageLd(
+          t(locale, "contact.title"),
+          absoluteUrl(localePath(locale, "/contact/")),
+          locale,
+          t(locale, "contact.operatorAddress"),
+        )}
+      />
     </>
   );
 }
