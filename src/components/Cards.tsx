@@ -4,7 +4,7 @@ import { localePath } from "@/lib/paths";
 import { HairlineList, HairlineRow } from "./ui/HairlineList";
 
 /** The six services from i18n as hairline rows; each links to its page once published content exists. */
-export function ServiceGrid({ locale, size = "lg" }: { locale: Locale; size?: "md" | "lg" }) {
+export function ServiceGrid({ locale, size = "lg", compact }: { locale: Locale; size?: "md" | "lg"; compact?: boolean }) {
   const items = Object.entries(getMessages(locale).services.items).map(([slug, v]) => ({ slug, ...v }));
   const extra = getPublishedEntries(locale, "services").filter((e) => !items.some((i) => i.slug === e.slug));
   return (
@@ -13,13 +13,14 @@ export function ServiceGrid({ locale, size = "lg" }: { locale: Locale; size?: "m
         <HairlineRow
           key={item.slug}
           size={size}
+          compact={compact}
           title={item.title}
           text={item.summary}
           href={isPublished(locale, "services", item.slug) ? localePath(locale, `/services/${item.slug}/`) : undefined}
         />
       ))}
       {extra.map((e) => (
-        <HairlineRow key={e.slug} size={size} title={e.title} text={e.description} href={localePath(locale, `/services/${e.slug}/`)} />
+        <HairlineRow key={e.slug} size={size} compact={compact} title={e.title} text={e.description} href={localePath(locale, `/services/${e.slug}/`)} />
       ))}
     </HairlineList>
   );

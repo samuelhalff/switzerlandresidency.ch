@@ -36,10 +36,10 @@ export default function CtaBand({
         lead={text ?? cta.band.text}
       />
       <div className="mt-10 flex flex-col items-center gap-6" data-reveal="">
-        <Button href={cta.primary.href} size="lg">
+        <Button href={cta.primary.href} prefetch={false} size="lg">
           {cta.primary.label}
         </Button>
-        <Button href={cta.secondary.href} variant="link" arrow>
+        <Button href={cta.secondary.href} prefetch={false} variant="link" arrow>
           {cta.secondary.label}
         </Button>
       </div>

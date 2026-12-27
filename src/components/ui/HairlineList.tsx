@@ -12,12 +12,15 @@ export function HairlineRow({
   text,
   href,
   size = "lg",
+  compact = false,
 }: {
   title: string;
   text?: string;
   href?: string;
   /** lg = large serif word (home, hubs); md = compact. */
   size?: "md" | "lg";
+  /** Phones: title and arrow only; the description shows from sm up. */
+  compact?: boolean;
 }) {
   const inner = (
     <>
@@ -30,7 +33,7 @@ export function HairlineRow({
         >
           {title}
         </h3>
-        {text ? <p className="mt-2 max-w-xl text-[0.98rem] text-muted sm:mt-0">{text}</p> : null}
+        {text ? <p className={cn("mt-2 max-w-xl text-[0.98rem] text-muted sm:mt-0", compact && "hidden sm:block")}>{text}</p> : null}
       </div>
       {href ? (
         // Long thin editorial arrow (echoes the logo's line mark); slides right and warms on hover.
@@ -53,7 +56,7 @@ export function HairlineRow({
   );
   // The hover wash sits exactly between the hairlines and starts where they start; the text
   // slides in a little so it never touches the edge of the wash.
-  const row = "flex items-start gap-6 py-7 sm:items-center sm:py-9";
+  const row = cn("flex items-start gap-6 py-7 sm:items-center sm:py-9", compact && "py-4");
   const wash =
     "transition-colors duration-500 hover:bg-[linear-gradient(90deg,rgb(var(--accent)/0.08),transparent_80%)]";
   return (

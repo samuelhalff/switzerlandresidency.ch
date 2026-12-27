@@ -5,7 +5,7 @@ import { t, type Locale, type TKey } from "./i18n";
  * Missing files degrade to the gradient defined by each slot, so pages never break.
  */
 export const images = {
-  hero: { src: "/images/hero.webp", altKey: "imageAlt.hero", captionKey: "imageCaption.hero" },
+  hero: { src: "/images/hero.webp", altKey: "imageAlt.hero", captionKey: "imageCaption.hero", size: [2400, 1799] },
   lakeGeneva: { src: "/images/lake-geneva.webp", altKey: "imageAlt.lakeGeneva", captionKey: "imageCaption.lakeGeneva" },
   lakeLucerne: { src: "/images/lake-lucerne.webp", altKey: "imageAlt.lakeLucerne", captionKey: "imageCaption.lakeLucerne" },
   lakeLugano: { src: "/images/lake-lugano.webp", altKey: "imageAlt.lakeLugano", captionKey: "imageCaption.lakeLugano" },
@@ -19,7 +19,7 @@ export const images = {
   cityLausanne: { src: "/images/city-lausanne.webp", altKey: "imageAlt.cityLausanne", captionKey: "imageCaption.cityLausanne" },
   familyLife: { src: "/images/family-life.webp", altKey: "imageAlt.familyLife", captionKey: "imageCaption.familyLife" },
   homeChalet: { src: "/images/home-chalet.webp", altKey: "imageAlt.homeChalet", captionKey: "imageCaption.homeChalet" },
-  homeLakeside: { src: "/images/home-lakeside.webp", altKey: "imageAlt.homeLakeside", captionKey: "imageCaption.homeLakeside" },
+  homeLakeside: { src: "/images/home-lakeside.webp", altKey: "imageAlt.homeLakeside", captionKey: "imageCaption.homeLakeside", size: [1600, 1200] },
   school: { src: "/images/school.webp", altKey: "imageAlt.school", captionKey: "imageCaption.school" },
   vineyards: { src: "/images/vineyards-lavaux.webp", altKey: "imageAlt.vineyards", captionKey: "imageCaption.vineyards" },
   terraceLake: { src: "/images/terrace-lake.webp", altKey: "imageAlt.terraceLake", captionKey: "imageCaption.terraceLake" },
@@ -29,7 +29,8 @@ export const images = {
   homeArrival: { src: "/images/home-arrival.webp", altKey: "imageAlt.homeArrival", captionKey: "imageCaption.homeArrival" },
   heroPeople: { src: "/images/hero-people.webp", altKey: "imageAlt.heroPeople", captionKey: "imageCaption.heroPeople" },
   eveningWindows: { src: "/images/evening-windows.webp", altKey: "imageAlt.eveningWindows", captionKey: "imageCaption.eveningWindows" },
-} satisfies Record<string, { src: string; altKey: TKey; captionKey: TKey }>;
+  // `size` (intrinsic pixels) also enables the 640/1024/1600w desktop candidates in ImageSlot.
+} satisfies Record<string, { src: string; altKey: TKey; captionKey: TKey; size?: [number, number] }>;
 
 export type ImageName = keyof typeof images;
 

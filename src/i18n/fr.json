@@ -135,10 +135,7 @@
       "accent": "approche"
     },
     "guides": {
-      "title": "Derniers guides",
-      "intro": "Des réponses claires et sourcées aux questions que les familles nous posent le plus souvent.",
-      "cta": "Tous les guides",
-      "accent": "guides"
+      "cta": "Tous les guides"
     },
     "faq": {
       "title": "Les questions que l'on nous pose souvent",
@@ -365,7 +362,7 @@
     "title": "Contact",
     "operatorAddress": "Boulevard Georges-Favon 26, 1204 Genève, Suisse",
     "description": "Parlez-nous de votre projet d'installation en Suisse. Réponses confidentielles et personnelles, en français, en anglais ou en allemand.",
-    "intro": "Parlez-nous un peu de vos projets. Nous vous répondons personnellement, en général dans un délai d'un jour ouvrable.",
+    "intro": "Parlez-nous un peu de vos projets. Nous vous répondons personnellement, en français, en anglais ou en allemand, en général dans un délai d'un jour ouvrable.",
     "channelsTitle": "Vous préférez un autre moyen ?",
     "form": {
       "name": "Votre nom",
@@ -414,6 +411,8 @@
     "lead": "Le résultat indique un parcours de permis possible, si le forfait fiscal peut vous concerner, les cantons qui pourraient convenir et les points à examiner avant votre installation.",
     "description": "Cinq ou six questions pour connaître votre parcours indicatif vers la résidence en Suisse et savoir si le forfait fiscal peut vous concerner. Réponses privées.",
     "intro": "Cinq ou six étapes selon votre situation, environ deux minutes. Vos réponses restent dans votre navigateur et rien n'est envoyé sans votre accord.",
+    "asked": "Ce que nous demandons",
+    "shown": "Ce que le résultat indique",
     "start": "Commencer le test",
     "next": "Continuer",
     "back": "Retour",

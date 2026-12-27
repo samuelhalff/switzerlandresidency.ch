@@ -135,10 +135,7 @@
       "accent": "approach"
     },
     "guides": {
-      "title": "Latest guides",
-      "intro": "Clear, sourced answers to the questions families ask us most.",
-      "cta": "All guides",
-      "accent": "guides"
+      "cta": "All guides"
     },
     "faq": {
       "title": "Questions we often hear",
@@ -365,7 +362,7 @@
     "title": "Contact",
     "operatorAddress": "26 Boulevard Georges-Favon, 1204 Geneva, Switzerland",
     "description": "Talk to us about your move to Switzerland. Confidential, personal replies in English, French or German.",
-    "intro": "Tell us a little about your plans. We reply personally, usually within one working day.",
+    "intro": "Tell us a little about your plans. We reply personally in English, French or German, usually within one working day.",
     "channelsTitle": "Prefer another way?",
     "form": {
       "name": "Your name",
@@ -414,6 +411,8 @@
     "lead": "Your result shows an indicative permit route, whether lump-sum taxation may be relevant, cantons that may fit and points to look at before moving.",
     "description": "Answer five or six short questions to see your indicative route to Swiss residence and whether lump-sum taxation may be relevant. Private: your answers stay in your browser.",
     "intro": "Five or six short steps depending on your situation, about two minutes. Your answers stay in your browser and nothing is sent unless you choose to.",
+    "asked": "What we ask",
+    "shown": "What your result shows",
     "start": "Start the check",
     "next": "Continue",
     "back": "Back",

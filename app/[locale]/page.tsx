@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getPublishedEntries, isPublished } from "@/lib/content";
+import { isPublished } from "@/lib/content";
 import { getMessages, t } from "@/lib/i18n";
 import { homeImages, type ImageName } from "@/lib/images";
 import { localePath } from "@/lib/paths";
@@ -8,7 +8,6 @@ import { pageMetadata } from "@/lib/seo";
 import { getLocale, type LocaleParams } from "@/lib/page";
 import ImageSlot from "@/components/ImageSlot";
 import { OriginGrid, ServiceGrid } from "@/components/Cards";
-import EntryCard from "@/components/EntryCard";
 import Faq from "@/components/Faq";
 import CtaBand from "@/components/CtaBand";
 import StartingPoints from "@/components/StartingPoints";
@@ -48,7 +47,6 @@ const statementLinks = ["residence-permit", "lump-sum-taxation", "property-searc
 export default async function HomePage({ params }: { params: LocaleParams }) {
   const locale = await getLocale(params);
   const m = getMessages(locale);
-  const guides = getPublishedEntries(locale, "guides").slice(0, 3);
   const words = t(locale, "home.hero.eyebrow")
     .split("·")
     .map((w) => w.trim())
@@ -110,7 +108,7 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
               return (
                 <li key={w} data-reveal="">
                   {href ? (
-                    <Link href={href} className={`${cls} transition-colors hover:italic hover:text-accent`}>
+                    <Link prefetch={false} href={href} className={`${cls} transition-colors hover:italic hover:text-accent`}>
                       {w}
                     </Link>
                   ) : (
@@ -131,7 +129,7 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
       <Section spacing="lg">
         <SectionHeading title={t(locale, "home.services.title")} accent={t(locale, "home.services.accent")} lead={t(locale, "home.services.intro")} />
         <div className="mt-14">
-          <ServiceGrid locale={locale} />
+          <ServiceGrid locale={locale} compact />
         </div>
       </Section>
 
@@ -157,7 +155,7 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
       <Section spacing="lg">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-20">
           <SectionHeading title={t(locale, "home.steps.title")} accent={t(locale, "home.steps.accent")} lead={t(locale, "home.steps.intro")}>
-            <Button href={localePath(locale, "/how-it-works/")} variant="link" arrow>
+            <Button href={localePath(locale, "/how-it-works/")} prefetch={false} variant="link" arrow>
               {t(locale, "home.steps.cta")}
             </Button>
           </SectionHeading>
@@ -177,7 +175,7 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
       <Section spacing="lg">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeading title={t(locale, "home.cantons.title")} accent={t(locale, "home.cantons.accent")} lead={t(locale, "home.cantons.intro")} />
-          <Button href={localePath(locale, "/cantons/")} variant="link" arrow className="mb-1">
+          <Button href={localePath(locale, "/cantons/")} prefetch={false} variant="link" arrow className="mb-1">
             {t(locale, "home.cantons.cta")}
           </Button>
         </div>
@@ -196,23 +194,6 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
       </Section>
 
       <FullBleedImage name={homeImages.photoBreak} locale={locale} position="center 45%" />
-
-      {/* Latest guides: photo-led tiles */}
-      {guides.length ? (
-        <Section spacing="lg">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading title={t(locale, "home.guides.title")} accent={t(locale, "home.guides.accent")} lead={t(locale, "home.guides.intro")} />
-            <Button href={localePath(locale, "/guides/")} variant="link" arrow className="mb-1">
-              {t(locale, "home.guides.cta")}
-            </Button>
-          </div>
-          <ul className="mt-14 grid gap-x-8 gap-y-12 sm:grid-cols-3">
-            {guides.map((g, i) => (
-              <EntryCard key={g.slug} entry={g} locale={locale} index={i} aspect="aspect-[4/3] sm:aspect-[4/5]" />
-            ))}
-          </ul>
-        </Section>
-      ) : null}
 
       {/* FAQ */}
       <Section spacing="md" container="narrow">

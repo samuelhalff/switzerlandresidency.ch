@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Entry } from "./content";
-import { articleLd, organizationLd, serviceListLd, serviceLd } from "./jsonld";
+import { t } from "./i18n";
+import { articleLd, contactPageLd, organizationLd, serviceListLd, serviceLd } from "./jsonld";
 
 const entry: Entry = {
   collection: "guides",
@@ -59,5 +60,18 @@ describe("serviceListLd", () => {
       [2, "B", "https://example.ch/b/"],
     ]);
     expect(ld.itemListElement[0].item.provider).toEqual({ "@id": organizationLd()["@id"] });
+  });
+});
+
+describe("contactPageLd", () => {
+  it("carries the published operator address in each language", () => {
+    for (const [locale, city] of [["en", "Geneva"], ["fr", "Genève"], ["de", "Genf"]] as const) {
+      const ld = contactPageLd("Contact", `https://example.ch/${locale}/contact/`, locale, t(locale, "contact.operatorAddress"));
+      expect(ld["@type"]).toBe("ContactPage");
+      expect(ld.inLanguage).toBe(locale);
+      expect(ld.mainEntity.name).toBe("Ark Fiduciaire SA");
+      expect(ld.mainEntity.address).toMatchObject({ postalCode: "1204", addressLocality: city, addressCountry: "CH" });
+      expect(ld.mainEntity.address.streetAddress).toContain("Georges-Favon");
+    }
   });
 });
