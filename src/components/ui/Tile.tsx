@@ -31,7 +31,7 @@ export default function Tile({
 }) {
   const body = compactOnMobile ? (
     <div className="grid grid-cols-[6.5rem_minmax(0,1fr)] items-start gap-4 sm:block">
-      <Photo name={image} aspect="aspect-square sm:aspect-[4/3]" zoom={!!href} />
+      <Photo name={image} aspect="aspect-square sm:aspect-[4/3]" mobileSizes="(max-width: 639px) 6.5rem, 50vw" zoom={!!href} />
       <div>
         <h3 className="text-[1.15rem] leading-snug transition-colors group-hover:text-accent sm:mt-5 sm:text-[1.5rem]">{title}</h3>
         {text ? <p className="mt-2 line-clamp-2 hidden text-[0.98rem] text-muted sm:block">{text}</p> : null}
