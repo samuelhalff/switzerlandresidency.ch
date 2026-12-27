@@ -1,6 +1,7 @@
 import { getMessages, t } from "@/lib/i18n";
 import { imageCaption } from "@/lib/images";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
+import { OperatorDetails } from "@/components/DecisionDetails";
 import PageHeader from "@/components/PageHeader";
 import CtaBand from "@/components/CtaBand";
 import Photo from "@/components/ui/Photo";
@@ -39,6 +40,7 @@ export default async function AboutPage({ params }: { params: LocaleParams }) {
             <p className="mt-10 text-base text-muted" data-reveal="">
               {t(locale, "about.partner")}
             </p>
+            <OperatorDetails locale={locale} />
           </div>
           <figure className="lg:self-start" data-reveal="">
             <Photo name="villageLane" locale={locale} aspect="aspect-[4/5]" position="center 40%" />
