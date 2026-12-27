@@ -29,7 +29,7 @@ export default function Logo({ className = "" }: { className?: string }) {
     <span className={`inline-flex items-center gap-3 ${className}`}>
       <LogoMark className="h-7 w-10 shrink-0" />
       <span className="font-sans text-[11px] font-medium uppercase leading-[1.35] tracking-[0.26em] sm:text-xs">
-        <span className="block">Switzerland</span>
+        <span className="block">Switzerland</span>{" "}
         <span className="block">Residency</span>
       </span>
     </span>

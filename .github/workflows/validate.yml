@@ -1,0 +1,35 @@
+name: Validate candidate
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_PUBLIC_SITE_URL: https://switzerlandresidency.ch
+      NEXT_PUBLIC_NOINDEX: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - name: Deploy script tests (local only)
+        run: for f in scripts/tests/test_*.py; do python3 "$f"; done
+      - run: npm run build
+      - name: Verify static export
+        run: |
+          test -f out/en/index.html
+          test -f out/fr/index.html
+          test -f out/de/index.html
+          test -f out/404.html
+          test -f out/.htaccess
+          python3 scripts/check-responsive-export.py

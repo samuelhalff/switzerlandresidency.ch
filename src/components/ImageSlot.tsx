@@ -9,6 +9,8 @@ type Props = {
   position?: string;
   /** Above-the-fold images: eager-load with a high fetch priority instead of lazy. */
   priority?: boolean;
+  /** Mobile rendered width, used by the static responsive sources. */
+  mobileSizes?: string;
 } & ({ decorative: true; locale?: Locale } | { decorative?: false; locale: Locale });
 
 /**
@@ -16,10 +18,17 @@ type Props = {
  * if the file in public/images/ is missing, the gradient shows through and nothing breaks.
  */
 export default function ImageSlot(props: Props) {
-  const { name, className = "", position, priority } = props;
+  const { name, className = "", position, priority, mobileSizes = "100vw" } = props;
+  const src = images[name].src;
+  const basename = src.replace(/^\/images\//, "").replace(/\.webp$/, "");
+  const widths = name === "hero" ? [320, 640, 900, 1200] : [320, 640, 900];
+  const mobileSrcSet = widths.map((width) => `/images/responsive/${basename}-${width}.webp ${width}w`).join(", ");
   const style = (position ? { "--img-pos": position } : undefined) as CSSProperties | undefined;
   const img = (alt: string) => (
-    <img src={images[name].src} alt={alt} decoding="async" loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} />
+    <picture>
+      <source media="(max-width: 767px)" type="image/webp" srcSet={mobileSrcSet} sizes={mobileSizes} />
+      <img src={src} alt={alt} decoding="async" loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} />
+    </picture>
   );
   if (props.decorative || !props.locale) {
     return (
