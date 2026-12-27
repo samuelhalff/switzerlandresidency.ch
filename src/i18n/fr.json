@@ -409,7 +409,7 @@
   "check": {
     "title": "Test d'éligibilité",
     "description": "Six questions pour connaître votre parcours indicatif vers la résidence en Suisse et savoir si le forfait fiscal peut vous concerner. Réponses privées.",
-    "intro": "Six questions courtes, environ deux minutes. Vos réponses restent dans votre navigateur et rien n'est envoyé sans votre accord.",
+    "intro": "Cinq ou six étapes selon votre situation, environ deux minutes. Vos réponses restent dans votre navigateur et rien n'est envoyé sans votre accord.",
     "start": "Commencer le test",
     "next": "Continuer",
     "back": "Retour",

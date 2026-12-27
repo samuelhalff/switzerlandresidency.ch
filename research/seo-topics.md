@@ -367,7 +367,7 @@ Nationalities and passports of each family member · current and previous tax re
 > **Points to look at before moving:** {origin flags}
 > **Next step:** a confidential call with an adviser to confirm your route. [Book a call] [Send my answers]
 
-**Tracking:** fire `eligibility_start`, `eligibility_step_{n}`, `eligibility_result` (with R/F codes, no personal data) and `generate_lead` on submit (GA4 key event).
+**Tracking:** fire `eligibility_start`, `eligibility_step_{n}`, `eligibility_result` (completion count only; no inferred permit or tax-profile codes) and `generate_lead` on submit (GA4 key event).
 
 ---
 

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   evaluate,
+  eligibilitySteps,
   lumpSumStatus,
   originFlags,
   permitRoutes,
@@ -206,5 +207,33 @@ describe("serializeAnswers", () => {
     expect(serializeAnswers(a({ citizenships: ["OTHER"], otherRegion: "GULF" }))).toBe(
       "citizenship=OTHER(GULF); tax_residence=UK; activity=NONE; household=SINGLE; children=N; age=UNDER_55; ch_tax_10y=NO; spending=600K_1M; region=LAKE_GENEVA; timeline=6_12M",
     );
+  });
+});
+
+describe("privacy-aware question flow", () => {
+  it("skips spending for Swiss citizenship and Swiss employment only", () => {
+    expect(eligibilitySteps({ citizenships: ["EU"] })).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(eligibilitySteps(a({ activity: "ACTIVE" }))).toEqual([1, 2, 3, 4, 6]);
+    expect(eligibilitySteps(a({ citizenships: ["CH", "OTHER"] }))).toEqual([1, 2, 3, 4, 6]);
+    expect(eligibilitySteps(a({ activity: "UNSURE" }))).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(eligibilitySteps(a({ citizenships: ["EU"], activity: "NONE" }))).toEqual([1, 2, 3, 4, 5, 6]);
+  });
+  it("omitting spending does not alter any outcome for a skipped route", () => {
+    for (const over of [
+      { citizenships: ["CH"] as Answers["citizenships"], activity: "NONE" as const },
+      { citizenships: ["EU"] as Answers["citizenships"], activity: "ACTIVE" as const },
+      { citizenships: ["OTHER"] as Answers["citizenships"], activity: "ACTIVE" as const },
+    ]) {
+      for (const region of ["LAKE_GENEVA", "ALPS", "CENTRAL", "TICINO", "ZURICH_BASEL", "OPEN"] as const) {
+        for (const spending of ["LT_300K", "300_600K", "600K_1M", "GT_1M"] as const) {
+          expect(evaluate(a({ ...over, region, spending }))).toEqual(evaluate(a({ ...over, region, spending: "NA" })));
+        }
+      }
+    }
+  });
+  it("does not serialize a previous spending answer after a route change", () => {
+    expect(serializeAnswers(a({ activity: "ACTIVE", spending: "GT_1M" }))).toContain("spending=NA;");
+    expect(serializeAnswers(a({ citizenships: ["CH"], spending: "GT_1M" }))).toContain("spending=NA;");
+    expect(serializeAnswers(a({ activity: "NONE", spending: "GT_1M" }))).toContain("spending=GT_1M;");
   });
 });

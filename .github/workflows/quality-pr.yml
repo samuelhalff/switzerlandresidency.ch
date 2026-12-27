@@ -1,0 +1,42 @@
+name: Website quality (candidate)
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_PUBLIC_SITE_URL: https://switzerlandresidency.ch
+      NEXT_PUBLIC_NOINDEX: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - name: Deployment script tests (offline)
+        run: for f in scripts/tests/test_*.py; do python3 "$f"; done
+      - run: npm run build
+      - name: Check exported pages
+        run: |
+          test -f out/en/index.html
+          test -f out/fr/eligibility-check/index.html
+          test -f out/de/eligibility-check/index.html
+          test -f out/404.html
+          test -f out/.htaccess

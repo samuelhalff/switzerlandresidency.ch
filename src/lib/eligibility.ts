@@ -34,6 +34,16 @@ export type Answers = {
   timeline: Timeline;
 };
 
+/**
+ * Spending cannot affect any outcome for Swiss citizens or applicants working
+ * in Switzerland. Keep the question for every other route, including undecided.
+ */
+export function eligibilitySteps(a: Pick<Answers, "citizenships"> & Partial<Pick<Answers, "activity">>): number[] {
+  return a.citizenships.includes("CH") || a.activity === "ACTIVE"
+    ? [1, 2, 3, 4, 6]
+    : [1, 2, 3, 4, 5, 6];
+}
+
 export type RouteCode = "R0" | "R1_NONE" | "R1_ACTIVE" | "R1_UNSURE" | "R2" | "R3" | "R4";
 export type LumpSumCode = "MAY_BE_ELIGIBLE" | "UNLIKELY" | "NOT_AVAILABLE" | "TO_ASSESS";
 export type FlagCode =
@@ -203,7 +213,7 @@ export function serializeAnswers(a: Answers): string {
     `children=${a.children ? "Y" : "N"}`,
     `age=${a.age}`,
     `ch_tax_10y=${a.chTaxLast10y}`,
-    `spending=${a.spending}`,
+    `spending=${eligibilitySteps(a).includes(5) ? a.spending : "NA"}`,
     `region=${a.region}`,
     `timeline=${a.timeline}`,
   ].join("; ");
