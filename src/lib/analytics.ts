@@ -22,5 +22,9 @@ export type AnalyticsEvent =
 
 export function trackEvent(name: AnalyticsEvent, params: Record<string, string | number | boolean> = {}): void {
   if (typeof window === "undefined" || typeof window.gtag !== "function") return;
-  window.gtag("event", name, params);
+  try {
+    window.gtag("event", name, params);
+  } catch {
+    // The forms call this after a confirmed send: an error here would show "not sent" and invite a duplicate.
+  }
 }
