@@ -5,6 +5,7 @@ import { localePath } from "@/lib/paths";
 import { cantonSlugs } from "@/lib/cantons";
 import type { CantonCode } from "@/lib/eligibility";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
+import { HubJump } from "@/components/DecisionDetails";
 import PageHeader from "@/components/PageHeader";
 import EntryCard from "@/components/EntryCard";
 import CtaBand from "@/components/CtaBand";
@@ -27,8 +28,10 @@ export default async function CantonsPage({ params }: { params: LocaleParams }) 
         intro={t(locale, "cantons.intro")}
         image="lakeGeneva"
         crumbs={[{ label: t(locale, "nav.cantons"), path: "/cantons/" }]}
-      />
-      <Section spacing="sm">
+      >
+        <HubJump locale={locale} kind="cantons" id="cantons-list" />
+      </PageHeader>
+      <Section id="cantons-list" spacing="sm">
         <SectionHeading title={t(locale, "cantons.guidesTitle")} />
         {guides.length ? (
           <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
