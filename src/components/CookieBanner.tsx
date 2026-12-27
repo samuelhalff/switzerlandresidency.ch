@@ -75,20 +75,20 @@ export default function CookieBanner({ text, accept, decline, more, label, priva
       ref={bannerRef}
       role="region"
       aria-label={label}
-      className="cookie-banner fixed inset-x-3 bottom-3 z-50 rounded-soft bg-surface px-5 py-4 shadow-[inset_0_0_0_1px_rgb(var(--line)),0_10px_30px_-12px_rgb(var(--shadow)/0.25)] sm:inset-x-6 sm:bottom-6"
+      className="cookie-banner fixed inset-x-3 bottom-3 z-50 rounded-soft bg-surface px-3 py-3 sm:px-5 sm:py-4 shadow-[inset_0_0_0_1px_rgb(var(--line)),0_10px_30px_-12px_rgb(var(--shadow)/0.25)] sm:inset-x-6 sm:bottom-6"
     >
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-ink">
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 sm:gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-sm leading-snug text-ink">
           {text}{" "}
           <a className="link" href={privacyHref}>
             {more}
           </a>
         </p>
-        <div className="flex shrink-0 items-center gap-6">
-          <Button variant="link" onClick={() => choose("denied")}>
+        <div className="flex shrink-0 items-center gap-2 sm:gap-4">
+          <Button variant="secondary" size="sm" className="flex-1 sm:flex-none" onClick={() => choose("denied")}>
             {decline}
           </Button>
-          <Button size="sm" onClick={() => choose("granted")}>
+          <Button variant="secondary" size="sm" className="flex-1 sm:flex-none" onClick={() => choose("granted")}>
             {accept}
           </Button>
         </div>
