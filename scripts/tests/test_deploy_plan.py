@@ -64,6 +64,18 @@ def test_asset_classification():
         assert not deploy.is_asset(rel), rel
 
 
+def test_photographs_swapped_before_referencing_html():
+    new = {"de/index.html": "p", "fr/index.html": "f", "images/responsive/hero-1200.webp": "h",
+           "images/photo.webp": "i", "_next/static/new.js": "j", ".htaccess": "a"}
+    p = deploy.plan_deploy(None, new)
+    assert p.assets == ["_next/static/new.js"]
+    assert p.swaps[:2] == ["images/photo.webp", "images/responsive/hero-1200.webp"]
+    assert p.swaps[-1] == ".htaccess"
+    # Resume forced swaps after a partial run in the same safe order.
+    resumed = deploy.plan_deploy(new, new, touched=new)
+    assert resumed.uploads == p.uploads
+
+
 def test_htaccess_swapped_last_deepest_first():
     new = {".htaccess": "1", "sub/.htaccess": "2", "z.html": "3", "a.html": "4", "en/index.html": "5"}
     p = deploy.plan_deploy(None, new)
