@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { CONSENT_EVENT, clearAnalyticsCookies, consentState, readConsent, writeConsent, type ConsentValue } from "@/lib/consent";
 import { forgetStoredAttribution, persistAttribution } from "@/lib/attribution";
 import Button from "./ui/Button";
+import { usePathname } from "next/navigation";
+import { capturePosthogPageview, posthogNeedsChoice, setPosthogConsent } from "@/lib/posthog";
 
 type Props = {
   text: string;
@@ -31,9 +33,15 @@ function applyChoice(value: ConsentValue) {
 export default function CookieBanner({ text, accept, decline, more, label, privacyHref }: Props) {
   const [open, setOpen] = useState(false);
   const bannerRef = useRef<HTMLDivElement>(null);
+  const pathname = usePathname();
+  useEffect(() => { capturePosthogPageview(); }, [pathname]);
+  useEffect(() => {
+    window.addEventListener("storage", capturePosthogPageview);
+    return () => window.removeEventListener("storage", capturePosthogPageview);
+  }, []);
 
   useEffect(() => {
-    if (readConsent() === null) setOpen(true);
+    if (readConsent() === null || posthogNeedsChoice(readConsent() === "granted")) setOpen(true);
     const reopen = () => setOpen(true);
     window.addEventListener(CONSENT_EVENT, reopen);
     return () => window.removeEventListener(CONSENT_EVENT, reopen);
@@ -41,6 +49,8 @@ export default function CookieBanner({ text, accept, decline, more, label, priva
 
   const choose = (value: ConsentValue) => {
     writeConsent(value);
+    setPosthogConsent(value === "granted");
+    capturePosthogPageview();
     applyChoice(value);
     setOpen(false);
   };

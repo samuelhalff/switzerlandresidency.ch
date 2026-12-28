@@ -1,3 +1,5 @@
+import { POSTHOG_ENABLED } from "@/lib/posthog";
+import { posthogCopy } from "@/lib/posthog-copy";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -65,9 +67,9 @@ export default async function LocaleLayout({
         </main>
         <Footer locale={locale} />
         <AttributionCapture />
-        {GA_ID ? (
+        {(GA_ID || POSTHOG_ENABLED) ? (
           <CookieBanner
-            text={t(locale, "cookies.text")}
+            text={t(locale, "cookies.text") + (POSTHOG_ENABLED ? " " + posthogCopy(locale).banner : "")}
             accept={t(locale, "cookies.accept")}
             decline={t(locale, "cookies.decline")}
             more={t(locale, "cookies.more")}
