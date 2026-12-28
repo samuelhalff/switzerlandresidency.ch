@@ -19,7 +19,7 @@ faq:
     a: "Oui, une résidence principale au lieu de votre domicile effectif en Suisse ne nécessite pas d’autorisation Lex Koller. Les résidences secondaires et les biens de placement sont soumis à restrictions. Un projet de réforme de 2026 obligerait les ressortissants d’États tiers à obtenir une autorisation même pour une résidence principale ; ce n’est pas encore le droit en vigueur."
 sources:
   - label: "SEM — Directives LEI (domaine des étrangers), état au 15 juin 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordonnance du DFJP relative à la procédure d’approbation (SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr"
   - label: "République et canton de Genève — Calcul fiscal suisse pour les ressortissants d’États tiers (PDF)"

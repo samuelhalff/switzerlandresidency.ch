@@ -25,11 +25,11 @@ faq:
     a: "Cela dépend de la nationalité. Les ressortissants d'un pays lié par un accord d'établissement y ont droit après 5 ans ; d'autres, dont les Britanniques, Américains et Canadiens, peuvent l'obtenir après 5 ans à la discrétion du canton ; sinon après 10 ans. Un permis C anticipé après 5 ans est possible en cas de bonne intégration."
 sources:
   - label: "SEM : directives LEI, voies des rentiers et de l'intérêt fiscal, art. 10 OASA"
-    url: "https://www.sem.admin.ch/dam/sem/fr/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-f.pdf"
+    url: "https://www.sem.admin.ch/fr/i-domaine-des-etrangers"
   - label: "Fedlex : OA-DFJP (procédure d'approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_5"
   - label: "SEM : directives sur la libre circulation des personnes (OLCP)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Canton de Zurich : pratique en matière de ruling fiscal (ZStB 106.2)"
     url: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-106-2.html"
   - label: "Canton de Genève : comment bénéficier de l'imposition d'après la dépense"

@@ -19,9 +19,9 @@ faq:
     a: "Der Kanton entscheidet nach seinem Ermessen, und das Staatssekretariat für Migration (SEM) muss der Bewilligung zustimmen. Das SEM kann sie verweigern, befristen oder mit Bedingungen verbinden."
 sources:
   - label: "SEM — Weisungen zum Freizügigkeitsabkommen (Januar 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Weisungen zum Ausländer- und Integrationsgesetz (Stand 15. Juni 2026), Ziff. 0.2.1.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Verordnung des EJPD über die dem Zustimmungsverfahren unterliegenden ausländerrechtlichen Bewilligungen (ZV-EJPD), Art. 2 und 5"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_2"
   - label: "Fedlex — Ausländer- und Integrationsgesetz (AIG), Art. 34 und 44"

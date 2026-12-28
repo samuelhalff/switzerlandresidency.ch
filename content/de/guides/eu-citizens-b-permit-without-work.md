@@ -22,9 +22,9 @@ faq:
     a: "Britische Staatsangehörige, die vor dem 1. Januar 2021 zugelassen wurden, behalten ihre erworbenen Rechte. Wer nicht unter das Abkommen über die Rechte der Bürgerinnen und Bürger fällt, untersteht heute den Regeln für Drittstaatsangehörige."
 sources:
   - label: "SEM: Weisungen VFP (Januar 2026), Ziff. 6.2 und Kap. 9"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM: Weisungen AIG (Stand 15. Juni 2026), Ziff. 0.2.1.3 und 5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex: Art. 7 KVV (Frist für die Krankenversicherung)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "AHV/IV: Merkblatt 2.03, Beiträge der Nichterwerbstätigen (1. Januar 2026)"

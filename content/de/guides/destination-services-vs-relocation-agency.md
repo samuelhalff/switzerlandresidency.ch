@@ -35,7 +35,7 @@ sources:
   - label: "Regeln zur Krankenversicherung (Art. 7 KVV)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "Anmeldepflicht Gemeinde (SEM Weisungen AIG, Art. 10 VZAE)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Regeln zur Einfuhr von Fahrzeugen und Hausrat (BAZG – Umzug)"
     url: "https://www.bazg.admin.ch/de/umzug-uebersiedlungsgut"
   - label: "Umtausch Führerausweis (Art. 42 Abs. 3bis VZV)"
@@ -48,7 +48,7 @@ Ein Umzug in die Schweiz als Familie ist ein bedeutender Schritt, und viele Fami
 | Voraussetzung              | Regel                                                                                                 |
 |---------------------------|------------------------------------------------------------------------------------------------------|
 | Krankenversicherung        | Obligatorisch innerhalb von 3 Monaten nach Anmeldung bei der Gemeinde ([Art. 7 KVV](https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7)) |
-| Anmeldung Gemeinde         | Innerhalb von 14 Tagen nach Einreise bei Aufenthalten über 3 Monate ([SEM Weisungen AIG, Art. 10 VZAE](https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf)) |
+| Anmeldung Gemeinde         | Innerhalb von 14 Tagen nach Einreise bei Aufenthalten über 3 Monate ([SEM Weisungen AIG, Art. 10 VZAE](https://www.sem.admin.ch/de/i-auslaenderbereich)) |
 | Führerausweis umtauschen   | Nach 12 Monaten Wohnsitz erforderlich ([Art. 42 Abs. 3bis VZV](https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_42)) |
 | Einfuhr von Gütern         | Hausrat und Fahrzeuge sind zollfrei, wenn sie mindestens 6 Monate genutzt wurden und als Übersiedlungsgut eingeführt werden ([BAZG – Umzug](https://www.bazg.admin.ch/de/umzug-uebersiedlungsgut)) |
 | Schule                    | Internationale Schulen gibt es in den grossen Schweizer Städten |
@@ -115,7 +115,7 @@ Manche Familien starten mit einer Relocation-Agentur für den Umzug und nutzen d
 
 Die ersten Wochen in der Schweiz beinhalten mehrere rechtliche und praktische Aufgaben. Zu den wichtigsten gehören:
 
-- **Anmeldung bei der Gemeinde** innerhalb von 14 Tagen nach Ankunft bei Aufenthalten über 3 Monate ([SEM Weisungen AIG, Art. 10 VZAE](https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf))
+- **Anmeldung bei der Gemeinde** innerhalb von 14 Tagen nach Ankunft bei Aufenthalten über 3 Monate ([SEM Weisungen AIG, Art. 10 VZAE](https://www.sem.admin.ch/de/i-auslaenderbereich))
 - **Abschluss der obligatorischen Krankenversicherung** innerhalb von 3 Monaten nach Anmeldung ([Art. 7 KVV](https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7))
 - **Einschulung der Kinder** (öffentlich oder international)
 - **Eröffnung eines Bankkontos** und Einrichtung von Versorgungsanschlüssen

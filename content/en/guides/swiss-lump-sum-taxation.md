@@ -38,7 +38,7 @@ sources:
   - label: "Canton of Uri: lump-sum taxation leaflet (1 Jan 2026)"
     url: "https://www.ur.ch/_docn/439772/14_Merkblatt_Aufwandbesteuerung_01.01.2026_1.pdf"
   - label: "SEM: directives on foreign nationals (AIG), §5.3 and §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
 ---
 
 Swiss lump-sum taxation lets foreign nationals who live in Switzerland but do not work here be taxed on their worldwide living costs instead of their income and wealth. For 2026 the federal tax base is at least **CHF 435,000**, and each canton that offers the regime sets its own minimum on top of a few fixed tests.

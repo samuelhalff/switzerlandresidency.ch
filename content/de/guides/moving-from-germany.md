@@ -20,7 +20,7 @@ faq:
     a: "Nein. Zürich hat sie per 1. Januar 2010 abgeschafft. Auch Schaffhausen, Appenzell Ausserrhoden und Basel-Stadt haben sie abgeschafft, und Basel-Landschaft lässt sie nur noch für das Zuzugsjahr zu."
 sources:
   - label: "SEM — Weisungen VFP (Personenfreizügigkeit, Januar 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Gesetze im Internet — § 6 AStG"
     url: "https://www.gesetze-im-internet.de/astg/__6.html"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"

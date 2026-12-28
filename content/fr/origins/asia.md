@@ -19,7 +19,7 @@ faq:
     a: "Oui. Les personnes sans activité lucrative qui séjournent plus de trois mois doivent s’annoncer à leur commune dans les 14 jours suivant leur arrivée et conclure l’assurance maladie obligatoire (LAMal) dans les 3 mois suivant l’annonce."
 sources:
   - label: "SEM — Directives LEI (domaine des étrangers), état au 15 juin 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordonnance du DFJP relative aux procédures d’approbation (procédure d’approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr"
   - label: "République et canton de Genève — Calcul de l’impôt suisse pour les ressortissants d’États tiers (PDF)"

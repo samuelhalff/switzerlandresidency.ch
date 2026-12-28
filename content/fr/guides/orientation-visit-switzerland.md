@@ -33,11 +33,11 @@ faq:
     a: "Vous pouvez explorer les options immobilières, mais posséder un bien en Suisse ne donne pas droit à la résidence ; les droits de séjour proviennent d’un permis, pas de l’achat."
 sources:
   - label: "SEM – FAQ sur l’entrée"
-    url: "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    url: "https://www.sem.admin.ch/en/faq-entry"
   - label: "SEM – Conditions d’identification et de visa par nationalité"
     url: "https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html"
   - label: "SEM – Directives LEI (inscription et séjours)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex – art. 7 OAMal (assurance maladie)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "BJ – Acquisition immobilière par des étrangers"
@@ -49,11 +49,11 @@ Organiser un voyage de reconnaissance en Suisse est l’une des démarches les p
 
 | Fait clé | Source |
 |---|---|
-| Les séjours jusqu’à 90 jours sur 180 ne nécessitent pas d’inscription à la commune | https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf |
-| Pour les séjours sans activité lucrative de plus de 3 mois, l’inscription à la commune est obligatoire dans les 14 jours suivant l’arrivée | https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf |
+| Les séjours jusqu’à 90 jours sur 180 ne nécessitent pas d’inscription à la commune | https://www.sem.admin.ch/de/i-auslaenderbereich |
+| Pour les séjours sans activité lucrative de plus de 3 mois, l’inscription à la commune est obligatoire dans les 14 jours suivant l’arrivée | https://www.sem.admin.ch/de/i-auslaenderbereich |
 | L’assurance maladie obligatoire doit être souscrite dans les 3 mois suivant l’inscription comme résident | https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7 |
 | Les exigences de visa pour une courte visite dépendent de la nationalité (voir la liste officielle) | https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html |
-| Un titulaire d’un permis de séjour suisse peut voyager dans d’autres États Schengen jusqu’à 90 jours sur 180 (voyage, pas droit de résidence dans l’UE) | https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html |
+| Un titulaire d’un permis de séjour suisse peut voyager dans d’autres États Schengen jusqu’à 90 jours sur 180 (voyage, pas droit de résidence dans l’UE) | https://www.sem.admin.ch/en/faq-entry |
 | Posséder un bien immobilier en Suisse ne donne pas droit à la résidence | https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland |
 
 ## Qu’est-ce qu’un voyage de reconnaissance en Suisse ?

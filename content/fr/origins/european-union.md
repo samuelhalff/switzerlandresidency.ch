@@ -19,9 +19,9 @@ faq:
     a: "Les ressortissants de l’UE/AELE qui résident effectivement et légalement en Suisse (permis B ou C) ne sont pas soumis aux restrictions de la Lex Koller et peuvent donc acheter comme des résidents suisses. Ceux qui vivent à l’étranger ont besoin d’une autorisation pour la plupart des achats d’habitations."
 sources:
   - label: "SEM — Directives concernant la libre circulation des personnes (Directives OLCP), janvier 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Directives LEI, état au 15 juin 2026 (permis C selon la nationalité)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_14"
   - label: "AFC — Circulaire 44 (imposition d’après la dépense)"

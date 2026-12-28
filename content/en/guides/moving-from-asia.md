@@ -20,7 +20,7 @@ faq:
     a: "No. Owning property in Switzerland gives no right to a residence permit, and property alone does not count as the special ties required for the retiree route."
 sources:
   - label: "SEM — Weisungen AIG (status 15 June 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "Fedlex — art. 34 AIG (C permit)"

@@ -35,7 +35,7 @@ sources:
   - label: "Règles sur l'assurance maladie en Suisse (art. 7 OAMal)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "Conditions d'inscription à la commune (SEM Weisungen LEI, art. 10 OASA)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Règles d'importation des véhicules et biens de ménage (BAZG – Umzug)"
     url: "https://www.bazg.admin.ch/de/umzug-uebersiedlungsgut"
   - label: "Échange du permis de conduire (art. 42 al. 3bis OAC)"
@@ -48,7 +48,7 @@ S'installer en Suisse en famille est une étape importante, et beaucoup recherch
 | Exigence                  | Règle                                                                                                 |
 |--------------------------|------------------------------------------------------------------------------------------------------|
 | Assurance maladie         | Obligatoire dans les 3 mois suivant l'inscription à la commune ([art. 7 OAMal](https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7)) |
-| Inscription à la commune  | À effectuer sous 14 jours après l'entrée pour un séjour de plus de 3 mois ([SEM Weisungen LEI, art. 10 OASA](https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf)) |
+| Inscription à la commune  | À effectuer sous 14 jours après l'entrée pour un séjour de plus de 3 mois ([SEM Weisungen LEI, art. 10 OASA](https://www.sem.admin.ch/de/i-auslaenderbereich)) |
 | Échange du permis de conduire | Obligatoire après 12 mois de résidence ([art. 42 al. 3bis OAC](https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_42)) |
 | Importation de biens      | Biens de ménage et véhicules exonérés de droits s'ils ont été utilisés au moins 6 mois et importés comme biens de déménagement ([BAZG – Umzug](https://www.bazg.admin.ch/de/umzug-uebersiedlungsgut)) |
 | Scolarité                 | Des écoles internationales sont disponibles dans les grandes villes suisses |
@@ -115,7 +115,7 @@ Certaines familles commencent avec une agence de relocation pour le déménageme
 
 Les premières semaines en Suisse impliquent plusieurs démarches légales et pratiques. Les tâches clés sont :
 
-- **Inscription à la commune** sous 14 jours si vous restez plus de 3 mois ([SEM Weisungen LEI, art. 10 OASA](https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf))
+- **Inscription à la commune** sous 14 jours si vous restez plus de 3 mois ([SEM Weisungen LEI, art. 10 OASA](https://www.sem.admin.ch/de/i-auslaenderbereich))
 - **Souscription à l'assurance maladie obligatoire** dans les 3 mois suivant l'inscription ([art. 7 OAMal](https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7))
 - **Inscription des enfants à l'école** (publique ou internationale)
 - **Ouverture d'un compte bancaire** et mise en place des abonnements

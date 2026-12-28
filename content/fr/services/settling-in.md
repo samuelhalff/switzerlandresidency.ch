@@ -19,7 +19,7 @@ faq:
     a: "En général, oui. Les résidents sans activité lucrative versent des cotisations AVS calculées sur leur fortune, augmentée de 20 fois leur revenu annuel sous forme de rente, jusqu’à l’âge de référence de 65 ans."
 sources:
   - label: "SEM — Directives LEI (art. 10 OASA)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordonnance sur l’assurance-maladie (OAMal), art. 7"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/fr#art_7"
   - label: "Fedlex — Ordonnance réglant l’admission à la circulation routière (OAC), art. 42"

@@ -19,9 +19,9 @@ faq:
     a: "Le canton décide selon son pouvoir d’appréciation, et le Secrétariat d’État aux migrations (SEM) doit approuver le permis. Le SEM peut le refuser, le limiter ou l’assortir de conditions."
 sources:
   - label: "SEM — Directives relatives à l’accord sur la libre circulation des personnes (janv. 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Directives LEI (état au 15 juin 2026), ch. 0.2.1.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordonnance du DFJP relative aux procédures d’approbation (OA-DFJP), art. 2 et 5"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_2"
   - label: "Fedlex — Loi fédérale sur les étrangers et l’intégration (LEI), art. 34 et 44"

@@ -20,7 +20,7 @@ faq:
     a: "Non. Zurich l’a aboli avec effet au 1er janvier 2010. Schaffhouse, Appenzell Rhodes-Extérieures et Bâle-Ville l’ont également supprimé, et Bâle-Campagne ne l’accorde que pour l’année d’arrivée."
 sources:
   - label: "SEM — Directives OLCP (libre circulation, janvier 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Gesetze im Internet — § 6 AStG"
     url: "https://www.gesetze-im-internet.de/astg/__6.html"
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"

@@ -28,7 +28,7 @@ sources:
   - label: "gov.uk — Erbschaftssteuer für langfristig im Vereinigten Königreich Ansässige"
     url: "https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident"
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Kreisschreiben Nr. 44 (Besteuerung nach dem Aufwand)"

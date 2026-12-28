@@ -31,7 +31,7 @@ sources:
   - label: "ESTV — Geltende Steuern (legal status 1 Jan 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Directives on foreign nationals (AIG)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Federal Office of Justice — Acquisition of real estate by persons abroad"
     url: "https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland"
   - label: "Canton of Zurich — official website"

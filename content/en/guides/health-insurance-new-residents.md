@@ -22,9 +22,9 @@ sources:
   - label: "Fedlex: art. 7 KVV (health insurance ordinance, SR 832.102)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "SEM: directives on the free movement of persons (VFP), §6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM: directives on foreign nationals (AIG), §3 and §5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "AHV/IV: leaflet 2.03, contributions for non-employed persons (1 January 2026)"
     url: "https://www.ahv-iv.ch/p/2.03.d"
 ---

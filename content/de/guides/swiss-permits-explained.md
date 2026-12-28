@@ -20,9 +20,9 @@ faq:
     a: "Nein. Die Pauschalbesteuerung endet mit dem Erwerb des Schweizer Bürgerrechts, nicht mit dem Ausweis C. Die Einbürgerung beendet sie für die gesamte Steuerperiode."
 sources:
   - label: "SEM: Weisungen AIG (Stand 15. Juni 2026), Ziff. 0.2.1.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM: Weisungen VFP (Januar 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex: Art. 34 AIG (Niederlassungsbewilligung)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_34"
   - label: "Fedlex: Art. 44 AIG (Familiennachzug)"

@@ -27,7 +27,7 @@ sources:
   - label: "ESTV — Geltende Steuern (Rechtsstand 1. Januar 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Weisungen AIG (Ausländerbereich)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Bundesamt für Justiz — Grundstückerwerb durch Personen im Ausland"
     url: "https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland"
   - label: "Kanton Schwyz — offizielle Website"

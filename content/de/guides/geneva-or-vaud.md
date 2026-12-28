@@ -32,7 +32,7 @@ sources:
   - label: "Kanton Waadt: Aufenthalt aus wichtigen öffentlichen Interessen"
     url: "https://www.vd.ch/population/population-etrangere/entree-et-sejour/etats-tiers/sejour-en-raison-dinterets-publics-majeurs"
   - label: "SEM: Weisungen zur Verordnung über den freien Personenverkehr (VFP), Ziff. 6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex: Art. 5 ZV-EJPD (Zustimmung des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "Fedlex: Art. 2 BewG (Ausnahme Hauptwohnung)"

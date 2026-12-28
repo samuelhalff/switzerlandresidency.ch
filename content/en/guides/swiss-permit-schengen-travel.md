@@ -33,9 +33,9 @@ faq:
     a: "Overstaying the 90 days in any 180-day period can lead to fines, entry bans, or difficulties renewing your Swiss permit. Always track your days and follow local rules."
 sources:
   - label: "SEM – FAQ on entry"
-    url: "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    url: "https://www.sem.admin.ch/en/faq-entry"
   - label: "SEM – Entering Switzerland"
-    url: "https://www.sem.admin.ch/sem/en/home/overview-einreise.html"
+    url: "https://www.sem.admin.ch/en/entry"
   - label: "European Commission – ETIAS update"
     url: "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en"
   - label: "BJ – Grundstückerwerb durch Personen im Ausland"
@@ -56,15 +56,15 @@ A Swiss residence permit (B or C) gives you the right to live in Switzerland and
 
 ## What does a Swiss residence permit allow in the Schengen area?
 
-A Swiss B or C residence permit allows you to travel to other Schengen countries for short stays—up to 90 days in any 180-day period—without needing a separate Schengen visa. This is for tourism, visiting family or friends, or short business trips, but not for taking up residence or employment in those countries. The rule is set by the Schengen Implementing Convention (art. 21) and is mirrored in Swiss migration guidance. Each entry and stay must comply with the local rules of the country you are visiting, and border officials in each state have the final say on entry ([SEM FAQ](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), v. 2026-09-30).
+A Swiss B or C residence permit allows you to travel to other Schengen countries for short stays—up to 90 days in any 180-day period—without needing a separate Schengen visa. This is for tourism, visiting family or friends, or short business trips, but not for taking up residence or employment in those countries. The rule is set by the Schengen Implementing Convention (art. 21) and is mirrored in Swiss migration guidance. Each entry and stay must comply with the local rules of the country you are visiting, and border officials in each state have the final say on entry ([SEM FAQ](https://www.sem.admin.ch/en/faq-entry), v. 2026-09-30).
 
 ## Can you live or work in the EU with a Swiss residence permit?
 
-No. A Swiss residence permit does not give you the right to live or work in any EU or EFTA country. It is a national permit, not an EU-wide right. If you wish to move to another EU state, you must apply under that country’s rules, which may include separate residence or work permits. The same applies to self-employment or remote work physically carried out in another country. Swiss authorities are clear that they can only inform about entry into Switzerland; other states decide their own rules ([SEM FAQ](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), v. 2026-09-30).
+No. A Swiss residence permit does not give you the right to live or work in any EU or EFTA country. It is a national permit, not an EU-wide right. If you wish to move to another EU state, you must apply under that country’s rules, which may include separate residence or work permits. The same applies to self-employment or remote work physically carried out in another country. Swiss authorities are clear that they can only inform about entry into Switzerland; other states decide their own rules ([SEM FAQ](https://www.sem.admin.ch/en/faq-entry), v. 2026-09-30).
 
 ## Is a Swiss residence permit the same as an EU residence permit?
 
-No, they are not the same. A Swiss residence permit is issued by Switzerland and allows you to live in Switzerland. An EU residence permit is issued by an EU member state and may grant rights to live or work in that country, and sometimes limited rights to travel or reside in other EU states. Switzerland is part of the Schengen area but not the EU, so the rights attached to its permits are more limited. EU/EFTA citizens living in Switzerland keep their own free-movement rights through their nationality, not through their Swiss permit ([SEM FAQ](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), v. 2026-09-30).
+No, they are not the same. A Swiss residence permit is issued by Switzerland and allows you to live in Switzerland. An EU residence permit is issued by an EU member state and may grant rights to live or work in that country, and sometimes limited rights to travel or reside in other EU states. Switzerland is part of the Schengen area but not the EU, so the rights attached to its permits are more limited. EU/EFTA citizens living in Switzerland keep their own free-movement rights through their nationality, not through their Swiss permit ([SEM FAQ](https://www.sem.admin.ch/en/faq-entry), v. 2026-09-30).
 
 ## Do I need a visa or ETIAS to travel in Schengen with a Swiss permit?
 

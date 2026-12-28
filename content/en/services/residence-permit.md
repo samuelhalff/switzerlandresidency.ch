@@ -19,9 +19,9 @@ faq:
     a: "The canton decides at its discretion, and the State Secretariat for Migration (SEM) must approve the permit. SEM can refuse, limit it or attach conditions."
 sources:
   - label: "SEM — Directives on the Agreement on the Free Movement of Persons (Jan 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Directives on the Foreign Nationals and Integration Act (as of 15 Jun 2026), §0.2.1.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordinance of the FDJP on approval procedures (ZV-EJPD), art. 2 and 5"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_2"
   - label: "Fedlex — Foreign Nationals and Integration Act (AIG), art. 34 and 44"

@@ -38,7 +38,7 @@ sources:
   - label: "Canton d'Uri : notice sur l'imposition d'après la dépense (1er janvier 2026)"
     url: "https://www.ur.ch/_docn/439772/14_Merkblatt_Aufwandbesteuerung_01.01.2026_1.pdf"
   - label: "SEM : directives domaine des étrangers (LEI), ch. 5.3 et 5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
 ---
 
 Le forfait fiscal suisse permet aux ressortissants étrangers qui vivent en Suisse sans y travailler d'être imposés sur leurs dépenses de train de vie dans le monde entier, plutôt que sur leur revenu et leur fortune. Pour 2026, la base de l'impôt fédéral est d'au moins **CHF 435 000**, et chaque canton qui propose le régime fixe son propre minimum, en plus de quelques critères fixes.

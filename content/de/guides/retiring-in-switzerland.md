@@ -20,9 +20,9 @@ faq:
     a: "Bei der ordentlichen Besteuerung wird das weltweite Einkommen einschliesslich ausländischer Renten besteuert. Bei der Pauschalbesteuerung bemisst sich die Steuer stattdessen nach den Lebenshaltungskosten; Renten aus schweizerischen Quellen und ausländische Einkünfte, für die Sie eine Abkommensentlastung beanspruchen, fliessen jedoch in die Kontrollrechnung ein."
 sources:
   - label: "SEM: Weisungen AIG (Stand 15. Juni 2026), Ziff. 5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM: Weisungen VFP (Januar 2026), Ziff. 6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex: Art. 2 ZV-EJPD (Zustimmung des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_2"
   - label: "Fedlex: Art. 7 KVV (Frist für die Krankenversicherung)"

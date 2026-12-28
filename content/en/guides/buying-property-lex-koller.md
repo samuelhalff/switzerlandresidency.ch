@@ -36,7 +36,7 @@ sources:
   - label: "Federal Council: consultation on Lex Koller amendments (15 April 2026)"
     url: "https://www.admin.ch/de/newnsb/4mzivVX5Ko4dpap06YtuI"
   - label: "SEM: directives on foreign nationals (AIG), §5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex: art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "Federal Council: abolition of imputed rental value (1 April 2026)"

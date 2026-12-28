@@ -19,7 +19,7 @@ faq:
     a: "Generally yes. Non-employed residents pay AHV/AVS contributions based on their wealth plus 20 times their annual pension income, until the reference age of 65."
 sources:
   - label: "SEM — Directives on the Foreign Nationals and Integration Act (art. 10 VZAE)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Health Insurance Ordinance (KVV), art. 7"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "Fedlex — Driving Licence Ordinance (VZV), art. 42"

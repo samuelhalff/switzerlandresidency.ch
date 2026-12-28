@@ -20,7 +20,7 @@ faq:
     a: "Pas une fois installé. Les ressortissants UE/AELE titulaires d’un permis B ou C et effectivement domiciliés en Suisse ne sont pas soumis à la Lex Koller et achètent aux mêmes conditions que les résidents suisses."
 sources:
   - label: "SEM — Directives OLCP (libre circulation, janvier 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_14"
   - label: "AFC — Circulaire 44 (imposition d’après la dépense)"

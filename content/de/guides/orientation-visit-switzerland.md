@@ -34,11 +34,11 @@ faq:
     a: "Sie können Immobilienoptionen prüfen, aber Eigentum in der Schweiz verleiht kein Aufenthaltsrecht; dieses entsteht nur durch das Bewilligungsverfahren, nicht durch Kauf."
 sources:
   - label: "SEM – FAQ zur Einreise"
-    url: "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    url: "https://www.sem.admin.ch/en/faq-entry"
   - label: "SEM – ID- und Visabestimmungen nach Staatsangehörigkeit"
     url: "https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html"
   - label: "SEM Weisungen AIG (Anmeldung und Aufenthalt)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex – Art. 7 KVV (Krankenversicherung)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "BJ – Immobilienkauf durch Ausländer"
@@ -50,11 +50,11 @@ Die Planung eines Orientierungsbesuchs in der Schweiz ist eine der praktischsten
 
 | Wichtigster Punkt | Quelle |
 |---|---|
-| Kurzaufenthalte bis zu 90 Tagen innerhalb von 180 Tagen erfordern keine Gemeindeanmeldung | https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf |
-| Für nicht erwerbstätige Aufenthalte über 3 Monate ist die Anmeldung bei der Gemeinde innerhalb von 14 Tagen nach Einreise erforderlich | https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf |
+| Kurzaufenthalte bis zu 90 Tagen innerhalb von 180 Tagen erfordern keine Gemeindeanmeldung | https://www.sem.admin.ch/de/i-auslaenderbereich |
+| Für nicht erwerbstätige Aufenthalte über 3 Monate ist die Anmeldung bei der Gemeinde innerhalb von 14 Tagen nach Einreise erforderlich | https://www.sem.admin.ch/de/i-auslaenderbereich |
 | Krankenversicherung ist innerhalb von 3 Monaten nach Anmeldung als Einwohner obligatorisch | https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7 |
 | Visabestimmungen für einen Kurzbesuch hängen von der Staatsangehörigkeit ab (offizielle Liste prüfen) | https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html |
-| Inhaber einer Schweizer Aufenthaltsbewilligung können bis zu 90 Tage innerhalb von 180 Tagen in anderen Schengen-Staaten reisen (Reise, keine EU-Aufenthaltsrechte) | https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html |
+| Inhaber einer Schweizer Aufenthaltsbewilligung können bis zu 90 Tage innerhalb von 180 Tagen in anderen Schengen-Staaten reisen (Reise, keine EU-Aufenthaltsrechte) | https://www.sem.admin.ch/en/faq-entry |
 | Eigentum in der Schweiz verleiht kein Aufenthaltsrecht | https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland |
 
 ## Was ist ein Orientierungsbesuch in der Schweiz?

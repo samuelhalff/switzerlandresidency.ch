@@ -30,7 +30,7 @@ sources:
   - label: "Bundesrat: Abschaffung des Eigenmietwerts (1. April 2026)"
     url: "https://www.admin.ch/de/newnsb/yGTqBPowRqyVh0zPokW-q"
   - label: "SEM: Weisungen AIG (Stand 15. Juni 2026), Ziff. 5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Ridger: Family-Office-Koordination"
     url: "https://ridger.ch/de/services/family-office-coordination/"
 ---

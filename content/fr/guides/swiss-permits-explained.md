@@ -20,9 +20,9 @@ faq:
     a: "Non. Le forfait fiscal prend fin lorsque vous devenez suisse, pas lorsque vous obtenez un permis C. La naturalisation y met fin pour toute la période fiscale concernée."
 sources:
   - label: "SEM : directives LEI (état au 15 juin 2026), ch. 0.2.1.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM : directives OLCP (janvier 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex : art. 34 LEI (autorisation d'établissement)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/fr#art_34"
   - label: "Fedlex : art. 44 LEI (regroupement familial)"

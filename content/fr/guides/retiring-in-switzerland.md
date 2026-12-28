@@ -20,9 +20,9 @@ faq:
     a: "En imposition ordinaire, le revenu mondial, rentes étrangères comprises, est imposé. Avec le forfait fiscal, l'impôt se calcule sur les dépenses, mais les rentes de source suisse et les revenus étrangers pour lesquels un dégrèvement conventionnel est demandé entrent dans le calcul de contrôle."
 sources:
   - label: "SEM : directives LEI (état au 15 juin 2026), §5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM : directives OLCP (janvier 2026), §6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex : art. 2 de l'ordonnance du DFJP sur les procédures d'approbation (approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_2"
   - label: "Fedlex : art. 7 OAMal (délai d'affiliation à l'assurance maladie)"

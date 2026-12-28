@@ -25,11 +25,11 @@ faq:
     a: "It depends on nationality. Nationals of countries with a settlement agreement have a right to a C permit after 5 years; others, including UK, US and Canadian nationals, may get it after 5 years at the canton's discretion; otherwise 10 years. An early C after 5 years is possible with good integration."
 sources:
   - label: "SEM: directives on foreign nationals (AIG), retiree and fiscal-interest routes, art. 10 VZAE"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex: ZV-EJPD (SEM approval procedure)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "SEM: directives on the free movement of persons (VFP)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Canton of Zurich: tax ruling practice (ZStB 106.2)"
     url: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-106-2.html"
   - label: "Canton of Geneva: how to apply for taxation according to expenditure"

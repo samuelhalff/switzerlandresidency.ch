@@ -22,7 +22,7 @@ faq:
     a: "Since 1 January 2021, UK nationals not covered by the Citizens' Rights Agreement fall under the ordinary third-country (AIG) rules."
 sources:
   - label: "SEM — Weisungen AIG (Stand 15 June 2026), §0.2.1.3, §1.3.1, §5.3, §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval), art. 2 and 5"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "Fedlex — AIG art. 34 (settlement permit)"

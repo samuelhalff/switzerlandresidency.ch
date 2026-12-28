@@ -42,7 +42,7 @@ sources:
   - label: "AFC — Impôts en vigueur (état au 1er janvier 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Directives LEI (état au 15 juin 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
 ---
 
 Les anciens non-doms britanniques qui regardent vers l’étranger en 2026 comparent surtout quatre destinations : la Suisse, l’Italie, les Émirats arabes unis et Monaco. Leurs logiques diffèrent profondément. L’Italie prélève un montant annuel fixe sur les revenus étrangers (300 000 € pour les arrivées en 2026), les Émirats et Monaco n’imposent pas le revenu des personnes physiques (avec une exception pour les Français à Monaco), et la Suisse vous impose sur votre train de vie selon un forfait convenu avec le canton. Quelle que soit la destination, la traîne de l’inheritance tax britannique vous suit.

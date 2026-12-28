@@ -20,9 +20,9 @@ faq:
     a: "Les véhicules et effets de ménage peuvent être importés en franchise de droits comme effets de déménagement si vous transférez votre domicile en Suisse, les avez utilisés personnellement pendant au moins six mois et continuez à les utiliser. Les véhicules importés comme effets de déménagement sont aussi exonérés de l'impôt de 4 % sur les véhicules automobiles."
 sources:
   - label: "SEM : directives domaine des étrangers (LEI), annonce selon l'art. 10 OASA"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM : directives relatives à la libre circulation des personnes (directives OLCP)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex : art. 7 OAMal (délai d'affiliation à l'assurance maladie)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/fr#art_7"
   - label: "Fedlex : art. 42 OAC (permis de conduire étrangers)"

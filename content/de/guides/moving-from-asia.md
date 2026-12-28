@@ -20,7 +20,7 @@ faq:
     a: "Nein. Wohneigentum in der Schweiz gibt keinen Anspruch auf eine Aufenthaltsbewilligung, und Eigentum allein gilt nicht als besondere Beziehung, wie sie für die Rentnerbewilligung verlangt wird."
 sources:
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmung des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "Fedlex — Art. 34 AIG (Niederlassungsbewilligung)"

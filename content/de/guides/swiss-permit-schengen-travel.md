@@ -31,9 +31,9 @@ faq:
     a: "Wenn Sie die 90 Tage innerhalb von 180 Tagen überschreiten, drohen Bussen, Einreiseverbote oder Schwierigkeiten bei der Verlängerung Ihrer Schweizer Bewilligung. Zählen Sie Ihre Tage konsequent und halten Sie die lokalen Regeln ein."
 sources:
   - label: "SEM – FAQ zur Einreise"
-    url: "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    url: "https://www.sem.admin.ch/en/faq-entry"
   - label: "SEM – Einreise in die Schweiz"
-    url: "https://www.sem.admin.ch/sem/en/home/overview-einreise.html"
+    url: "https://www.sem.admin.ch/en/entry"
   - label: "Europäische Kommission – ETIAS-Update"
     url: "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en"
   - label: "BJ – Grundstückerwerb durch Personen im Ausland"
@@ -56,19 +56,19 @@ Eine Schweizer Aufenthaltsbewilligung (Ausweis B oder C) gibt Ihnen das Recht, i
 
 Ein Schweizer Ausweis B oder C erlaubt Ihnen Kurzaufenthalte in anderen Schengen-Staaten – bis zu 90 Tage innerhalb von 180 Tagen –, ohne dass Sie dafür ein separates Schengen-Visum brauchen. Das gilt für Tourismus, Besuche bei Familie oder Freunden sowie kurze Geschäftsreisen, aber nicht dafür, in einem anderen Land Wohnsitz zu nehmen oder dort eine Erwerbstätigkeit aufzunehmen.
 
-Die Grundlage findet sich im Schengener Durchführungsübereinkommen (Art. 21) und wird in der Schweizer Migrationspraxis entsprechend aufgegriffen. Jede Einreise und jeder Aufenthalt muss zudem den lokalen Vorschriften des besuchten Staats entsprechen; die Grenzbehörden des jeweiligen Landes entscheiden letztlich über die Einreise ([SEM FAQ](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), Stand 2026-09-30).
+Die Grundlage findet sich im Schengener Durchführungsübereinkommen (Art. 21) und wird in der Schweizer Migrationspraxis entsprechend aufgegriffen. Jede Einreise und jeder Aufenthalt muss zudem den lokalen Vorschriften des besuchten Staats entsprechen; die Grenzbehörden des jeweiligen Landes entscheiden letztlich über die Einreise ([SEM FAQ](https://www.sem.admin.ch/en/faq-entry), Stand 2026-09-30).
 
 ## Kann man mit Schweizer Bewilligung in der EU leben oder arbeiten?
 
 Nein. Eine Schweizer Aufenthaltsbewilligung gibt Ihnen kein Recht, in einem EU- oder EFTA-Staat zu wohnen oder zu arbeiten. Es handelt sich um eine nationale Bewilligung – nicht um ein EU-weites Aufenthaltsrecht.
 
-Wenn Sie in einen anderen EU-Staat umziehen möchten, müssen Sie sich nach den Regeln dieses Landes bewilligen lassen; je nach Staat kann dies separate Aufenthalts- oder Arbeitsbewilligungen voraussetzen. Dasselbe gilt für Selbständigkeit oder Remote Work, sofern die Arbeit physisch in einem anderen Land ausgeübt wird. Schweizer Behörden weisen zudem darauf hin, dass sie nur zur Einreise in die Schweiz informieren können; andere Staaten legen ihre eigenen Regeln fest ([SEM FAQ](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), Stand 2026-09-30).
+Wenn Sie in einen anderen EU-Staat umziehen möchten, müssen Sie sich nach den Regeln dieses Landes bewilligen lassen; je nach Staat kann dies separate Aufenthalts- oder Arbeitsbewilligungen voraussetzen. Dasselbe gilt für Selbständigkeit oder Remote Work, sofern die Arbeit physisch in einem anderen Land ausgeübt wird. Schweizer Behörden weisen zudem darauf hin, dass sie nur zur Einreise in die Schweiz informieren können; andere Staaten legen ihre eigenen Regeln fest ([SEM FAQ](https://www.sem.admin.ch/en/faq-entry), Stand 2026-09-30).
 
 ## Ist eine Schweizer Aufenthaltsbewilligung das Gleiche wie eine EU-Aufenthaltsbewilligung?
 
 Nein, das ist nicht dasselbe. Eine Schweizer Aufenthaltsbewilligung wird von der Schweiz ausgestellt und berechtigt zum Leben in der Schweiz. Eine EU-Aufenthaltsbewilligung wird von einem EU-Mitgliedstaat ausgestellt und kann Rechte zum Leben und Arbeiten in diesem Staat vermitteln – teils auch mit begrenzten Rechten für andere EU-Staaten.
 
-Die Schweiz gehört zum Schengen-Raum, aber nicht zur EU. Entsprechend sind die Rechte, die an Schweizer Ausweise geknüpft sind, im EU-Kontext klar begrenzt. EU/EFTA-Staatsangehörige, die in der Schweiz leben, haben ihre Freizügigkeitsrechte aufgrund ihrer Nationalität – nicht aufgrund der Schweizer Bewilligung ([SEM FAQ](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), Stand 2026-09-30).
+Die Schweiz gehört zum Schengen-Raum, aber nicht zur EU. Entsprechend sind die Rechte, die an Schweizer Ausweise geknüpft sind, im EU-Kontext klar begrenzt. EU/EFTA-Staatsangehörige, die in der Schweiz leben, haben ihre Freizügigkeitsrechte aufgrund ihrer Nationalität – nicht aufgrund der Schweizer Bewilligung ([SEM FAQ](https://www.sem.admin.ch/en/faq-entry), Stand 2026-09-30).
 
 ## Brauche ich ein Visum oder ETIAS für Schengen-Reisen mit Schweizer Bewilligung?
 

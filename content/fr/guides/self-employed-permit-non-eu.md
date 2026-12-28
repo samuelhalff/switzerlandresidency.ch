@@ -35,7 +35,7 @@ sources:
   - label: "LEI (Loi fédérale sur les étrangers et l’intégration) — art. 19"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_19"
   - label: "Directives SEM LEI chap. 4 — activité indépendante (§4.7.2)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-kap4-d.pdf.download.pdf/weisungen-aig-kap4-d.pdf"
+    url: "https://www.sem.admin.ch/de/4-aufenthalt-mit-erwerbstaetigkeit"
   - label: "Communiqué DFJP — quotas 2026 (B et L)"
     url: "https://www.ejpd.admin.ch/de/newnsb/7HwBjdg5HpBA"
   - label: "OASA (Ordonnance sur l’admission, le séjour et l’activité lucrative) — art. 62 (renouvellement)"

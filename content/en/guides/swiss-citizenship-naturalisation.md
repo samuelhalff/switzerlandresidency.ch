@@ -35,7 +35,7 @@ sources:
   - label: "Fedlex — VZAE art. 62 (language level for an early C permit)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/759/de#art_62"
   - label: "SEM — Weisungen AIG (Stand 15 June 2026), §0.2.1.3 and §3.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — DBG art. 14 (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Circular No. 44 (lump-sum taxation), §2.2 and §2.4"

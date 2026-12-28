@@ -29,7 +29,7 @@ sources:
   - label: "AFC — Les impôts en vigueur (état au 1er janvier 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-fr.pdf"
   - label: "SEM — Directives LEI (domaine des étrangers)"
-    url: "https://www.sem.admin.ch/dam/sem/fr/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-f.pdf"
+    url: "https://www.sem.admin.ch/fr/i-domaine-des-etrangers"
   - label: "Office fédéral de la justice — Acquisition d’immeubles par des personnes à l’étranger"
     url: "https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland"
   - label: "Canton du Tessin — site officiel"

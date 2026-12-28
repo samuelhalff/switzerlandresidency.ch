@@ -35,11 +35,11 @@ faq:
     a: "You can explore property options, but owning property in Switzerland does not confer a right to reside; residence rights come from a permit process, not from purchase."
 sources:
   - label: "SEM – FAQ on entry"
-    url: "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    url: "https://www.sem.admin.ch/en/faq-entry"
   - label: "SEM – ID and visa provisions by nationality"
     url: "https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html"
   - label: "SEM Weisungen AIG (registration and stays)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex – art. 7 KVV (health insurance)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "BJ – Property purchase by foreigners"
@@ -51,11 +51,11 @@ Planning an orientation visit Switzerland trip is one of the most practical ways
 
 | Key fact | Source |
 |---|---|
-| Short stays of up to 90 days within 180 days do not require commune registration | https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf |
-| For non-employed stays over 3 months, commune registration is required within 14 days of entry | https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf |
+| Short stays of up to 90 days within 180 days do not require commune registration | https://www.sem.admin.ch/de/i-auslaenderbereich |
+| For non-employed stays over 3 months, commune registration is required within 14 days of entry | https://www.sem.admin.ch/de/i-auslaenderbereich |
 | Health insurance is compulsory within 3 months of registering as a resident | https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7 |
 | Visa requirements for a short visit depend on nationality (check the official list) | https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html |
-| A Swiss residence permit holder may travel in other Schengen states for up to 90 days in any 180-day period (travel, not EU residence rights) | https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html |
+| A Swiss residence permit holder may travel in other Schengen states for up to 90 days in any 180-day period (travel, not EU residence rights) | https://www.sem.admin.ch/en/faq-entry |
 | Owning property in Switzerland does not confer a right to reside | https://www.bj.admin.ch/de/grundstueckerwerb-durch-personen-im-ausland |
 
 ## What is an orientation visit to Switzerland?

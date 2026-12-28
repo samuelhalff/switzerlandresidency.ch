@@ -158,7 +158,8 @@ How a run works (`scripts/ai-article.mjs`):
 1. **Topic** — from `content/backlog.json`: the highest-priority (`1` first, then file order) item
    with `status: "todo"` whose slug is not yet in `content/en/guides/`. It never picks the same
    category as the previous generated guide (tracked in `history`) unless only that category is
-   left. A `slug` input bypasses priority and diversity.
+   left. After failed runs in a row it moves on through the five best candidates, so a refused topic
+   never blocks the queue. A `slug` input bypasses priority and diversity.
 2. **Keywords and trends** (best effort, never fails the run) — autocomplete for the backlog
    keywords and question forms in en-GB/US/AE/SG, fr-CH/FR/BE, de-CH/DE/AT, plus Google "trending
    now" for CH/GB/FR/DE/AE. Candidates become a primary and 5–10 secondary keywords per language.

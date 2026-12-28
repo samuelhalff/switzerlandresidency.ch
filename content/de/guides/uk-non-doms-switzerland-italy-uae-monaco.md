@@ -42,7 +42,7 @@ sources:
   - label: "ESTV — Geltende Steuern (Rechtsstand 1. Januar 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
 ---
 
 Frühere britische Non-Doms, die sich 2026 im Ausland umsehen, vergleichen meist vier Orte: die Schweiz, Italien, die VAE und Monaco. Sie funktionieren sehr unterschiedlich. Italien erhebt einen festen Jahresbetrag auf ausländische Einkünfte (EUR 300'000 für Zuzüge ab 2026), die VAE und Monaco erheben keine Einkommenssteuer für Privatpersonen (mit einer Ausnahme für französische Staatsangehörige in Monaco), und die Schweiz besteuert Sie im Rahmen einer mit dem Kanton vereinbarten Pauschalbesteuerung nach Ihrem Lebensaufwand. Wofür Sie sich auch entscheiden: Die Nachwirkung der britischen Erbschaftssteuer reist mit.

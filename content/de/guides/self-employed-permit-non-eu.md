@@ -35,7 +35,7 @@ sources:
   - label: "AIG (Bundesgesetz über die Ausländerinnen und Ausländer und die Integration) — Art. 19"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_19"
   - label: "SEM Weisungen AIG Kap. 4 — Selbständigkeit (§4.7.2)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-kap4-d.pdf.download.pdf/weisungen-aig-kap4-d.pdf"
+    url: "https://www.sem.admin.ch/de/4-aufenthalt-mit-erwerbstaetigkeit"
   - label: "EJPD Medienmitteilung — Quoten 2026 (B und L)"
     url: "https://www.ejpd.admin.ch/de/newnsb/7HwBjdg5HpBA"
   - label: "VZAE (Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit) — Art. 62 (Verlängerungsgründe)"

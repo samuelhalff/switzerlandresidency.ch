@@ -30,7 +30,7 @@ sources:
   - label: "Conseil fédéral : suppression de la valeur locative (1er avril 2026)"
     url: "https://www.admin.ch/de/newnsb/yGTqBPowRqyVh0zPokW-q"
   - label: "SEM : directives LEI (état au 15 juin 2026), §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Ridger : coordination de family office"
     url: "https://ridger.ch/fr/services/family-office-coordination/"
 ---

@@ -39,7 +39,7 @@ sources:
   - label: "gov.uk — Erbschaftssteuer für langjährig im Vereinigten Königreich Ansässige"
     url: "https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident"
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmungsverfahren SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "EJPD — Kontingente 2026 für Drittstaaten und Vereinigtes Königreich (19. November 2025)"

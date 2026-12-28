@@ -30,7 +30,7 @@ sources:
   - label: "Federal Council — Abolition of imputed rental value (1 April 2026)"
     url: "https://www.admin.ch/de/newnsb/yGTqBPowRqyVh0zPokW-q"
   - label: "SEM — Weisungen AIG (as of 15 June 2026), §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Ridger — Family office coordination"
     url: "https://ridger.ch/en/services/family-office-coordination/"
 ---

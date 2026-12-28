@@ -36,7 +36,7 @@ sources:
   - label: "Swiss health insurance rules (art. 7 KVV)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "Commune registration requirements (SEM Weisungen AIG, art. 10 VZAE)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Vehicle and household goods import rules (BAZG – Umzug)"
     url: "https://www.bazg.admin.ch/de/umzug-uebersiedlungsgut"
   - label: "Driving licence exchange (art. 42 para. 3bis VZV)"
@@ -49,7 +49,7 @@ Moving to Switzerland as a family is a significant step, and many families seek 
 | Requirement                | Rule                                                                                                 |
 |---------------------------|------------------------------------------------------------------------------------------------------|
 | Health insurance           | Compulsory within 3 months of commune registration ([art. 7 KVV](https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7)) |
-| Commune registration       | Must be completed within 14 days of entry for stays over 3 months ([SEM Weisungen AIG, art. 10 VZAE](https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf)) |
+| Commune registration       | Must be completed within 14 days of entry for stays over 3 months ([SEM Weisungen AIG, art. 10 VZAE](https://www.sem.admin.ch/de/i-auslaenderbereich)) |
 | Driving licence exchange   | Required after 12 months' residence ([art. 42 para. 3bis VZV](https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_42)) |
 | Importing goods            | Household goods and vehicles are duty-free if used for at least 6 months and imported as relocation goods ([BAZG – Umzug](https://www.bazg.admin.ch/de/umzug-uebersiedlungsgut)) |
 | Schooling                  | International schools are available in major Swiss cities |
@@ -116,7 +116,7 @@ Some families start with a relocation agency for the move and continue with dest
 
 The first weeks in Switzerland involve several legal and practical steps. Key tasks include:
 
-- **Registering with the commune** within 14 days of arrival if you plan to stay over 3 months ([SEM Weisungen AIG, art. 10 VZAE](https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf))
+- **Registering with the commune** within 14 days of arrival if you plan to stay over 3 months ([SEM Weisungen AIG, art. 10 VZAE](https://www.sem.admin.ch/de/i-auslaenderbereich))
 - **Arranging compulsory health insurance** within 3 months of registration ([art. 7 KVV](https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7))
 - **Enrolling children in school** (public or international)
 - **Opening a bank account** and setting up utilities

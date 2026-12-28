@@ -20,9 +20,9 @@ faq:
     a: "No. Lump-sum taxation ends when you become Swiss, not when you get a C permit. Naturalisation ends it for the whole tax period."
 sources:
   - label: "SEM — Weisungen AIG (Stand 15 June 2026), §0.2.1.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM — Weisungen VFP (January 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — AIG art. 34 (settlement permit)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_34"
   - label: "Fedlex — AIG art. 44 (family reunification)"

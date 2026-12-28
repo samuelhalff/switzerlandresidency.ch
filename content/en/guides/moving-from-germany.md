@@ -20,7 +20,7 @@ faq:
     a: "No. Zurich abolished it with effect from 1 January 2010. Schaffhausen, Appenzell Ausserrhoden and Basel-Stadt have also abolished it, and Basel-Landschaft allows it only for the arrival year."
 sources:
   - label: "SEM — Weisungen VFP (free movement, January 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Gesetze im Internet — § 6 AStG"
     url: "https://www.gesetze-im-internet.de/astg/__6.html"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"

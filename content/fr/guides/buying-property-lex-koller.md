@@ -36,7 +36,7 @@ sources:
   - label: "Conseil fédéral : consultation sur la révision de la Lex Koller (15 avril 2026)"
     url: "https://www.admin.ch/fr/newnsb/4mzivVX5Ko4dpap06YtuI"
   - label: "SEM : directives domaine des étrangers (LEI), ch. 5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex : art. 14 LIFD (imposition d'après la dépense)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_14"
   - label: "Conseil fédéral : suppression de la valeur locative (1er avril 2026)"

@@ -25,9 +25,9 @@ faq:
     a: "Non. Le droit suisse ne prévoit aucun permis de séjour fondé sur un montant d'investissement, et l'achat d'un bien immobilier ne donne aucun droit de vivre en Suisse."
 sources:
   - label: "SEM — Directives OLCP (janvier 2026), §6.2 (UE/AELE sans activité lucrative)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Directives LEI (état au 15 juin 2026), §5.3 et §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Loi fédérale sur les étrangers et l'intégration (LEI)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/fr"
   - label: "Fedlex — OA-DFJP art. 5 (approbation du SEM)"

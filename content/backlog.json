@@ -282,9 +282,9 @@
       },
       "intent": "informational",
       "priority": 1,
-      "status": "todo",
+      "status": "skipped",
       "source": "legal audit 2026-09",
-      "notes": "Adviser brief. Must not duplicate switzerland-golden-visa (client guide): focus on screening a client, the fiscal-interest and 55+ routes and what to tell the client. Never describe the fiscal-interest route as residency by investment.",
+      "notes": "Skipped 2026-12-28: refused by the guardrails at every run for weeks, and close to the published guide switzerland-golden-visa. Adviser brief. Must not duplicate switzerland-golden-visa (client guide): focus on screening a client, the fiscal-interest and 55+ routes and what to tell the client. Never describe the fiscal-interest route as residency by investment.",
       "researchedKeywords": {
         "date": "2026-09-30",
         "perLocale": {

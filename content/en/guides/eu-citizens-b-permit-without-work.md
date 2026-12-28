@@ -22,9 +22,9 @@ faq:
     a: "UK nationals admitted before 1 January 2021 keep their acquired rights. Those not covered by the Citizens' Rights Agreement now follow the third-country rules."
 sources:
   - label: "SEM — Weisungen VFP (January 2026), §6.2 and ch. 9"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Weisungen AIG (Stand 15 June 2026), §0.2.1.3 and §5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — KVV art. 7 (health insurance deadline)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "AHV/IV — Leaflet 2.03, contributions for non-employed persons (1 Jan 2026)"

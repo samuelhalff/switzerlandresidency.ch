@@ -31,7 +31,7 @@ faq:
     a: "Inheritance and gift taxes are cantonal. A surviving spouse is exempt in every canton and direct descendants in most. In Geneva these exemptions do not apply if the deceased or donor was taxed on a lump sum in one of the last three final assessments."
 sources:
   - label: "SEM — Directives on free movement (VFP, January 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "Fedlex — art. 3 DBG (tax domicile and stay)"
