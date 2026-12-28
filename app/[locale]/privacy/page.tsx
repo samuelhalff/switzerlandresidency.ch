@@ -1,3 +1,5 @@
+import { POSTHOG_ENABLED } from "@/lib/posthog";
+import { posthogCopy } from "@/lib/posthog-copy";
 import { getMessages, t } from "@/lib/i18n";
 import { GA_ID } from "@/lib/site";
 import { getLocale, staticMetadata, type LocaleParams } from "@/lib/page";
@@ -9,7 +11,7 @@ import CookieSettingsButton from "@/components/CookieSettingsButton";
 export const generateMetadata = staticMetadata("/privacy/", "privacy.title", "privacy.description");
 
 /** Bump when the policy text changes. */
-const UPDATED = "2026-10-26";
+const UPDATED = POSTHOG_ENABLED ? "2026-12-28" : "2026-10-26";
 
 export default async function PrivacyPage({ params }: { params: LocaleParams }) {
   const locale = await getLocale(params);
@@ -26,7 +28,8 @@ export default async function PrivacyPage({ params }: { params: LocaleParams }) 
       </PageHeader>
       <Section spacing="sm" container="narrow" className="pb-24">
         <LegalText sections={getMessages(locale).privacy.sections} />
-        {GA_ID ? (
+        {POSTHOG_ENABLED && <p className="mt-8">{posthogCopy(locale).policy}</p>}
+        {(GA_ID || POSTHOG_ENABLED) ? (
           <div className="mt-8">
             <CookieSettingsButton variant="button" label={t(locale, "footer.cookieSettings")} />
           </div>
