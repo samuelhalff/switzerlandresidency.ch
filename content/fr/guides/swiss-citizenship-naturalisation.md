@@ -35,7 +35,7 @@ sources:
   - label: "Fedlex — OASA art. 62 (niveau de langue pour un permis C anticipé)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/759/fr#art_62"
   - label: "SEM — Directives LEI (état au 15 juin 2026), §0.2.1.3 et §3.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — LIFD art. 14 (imposition d'après la dépense)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_14"
   - label: "AFC — Circulaire n° 44 (imposition d'après la dépense), §2.2 et §2.4"

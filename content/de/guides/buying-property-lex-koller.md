@@ -36,7 +36,7 @@ sources:
   - label: "Bundesrat: Vernehmlassung zur Änderung der Lex Koller (15. April 2026)"
     url: "https://www.admin.ch/de/newnsb/4mzivVX5Ko4dpap06YtuI"
   - label: "SEM: Weisungen Ausländerbereich (AIG), Ziff. 5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex: Art. 14 DBG (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "Bundesrat: Abschaffung des Eigenmietwerts (1. April 2026)"

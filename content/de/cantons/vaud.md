@@ -29,7 +29,7 @@ sources:
   - label: "ESTV — Geltende Steuern (Rechtsstand 1. Januar 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Weisungen AIG (Ausländerbereich)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Art. 11 BewG (Kontingente für Ferienwohnungen)"
     url: "https://www.fedlex.admin.ch/eli/cc/1984/1148_1148_1148/de#art_11"
   - label: "Kanton Waadt — offizielle Website"

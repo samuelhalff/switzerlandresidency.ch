@@ -36,7 +36,7 @@ sources:
   - label: "AIG (Federal Act on Foreign Nationals and Integration) — art. 19"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_19"
   - label: "SEM Weisungen AIG Kap. 4 — self-employment (§4.7.2)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-kap4-d.pdf.download.pdf/weisungen-aig-kap4-d.pdf"
+    url: "https://www.sem.admin.ch/de/4-aufenthalt-mit-erwerbstaetigkeit"
   - label: "EJPD press release — 2026 quotas (B and L)"
     url: "https://www.ejpd.admin.ch/de/newnsb/7HwBjdg5HpBA"
   - label: "VZAE (Ordinance on Admission, Period of Stay and Employment) — art. 62 (renewal grounds)"

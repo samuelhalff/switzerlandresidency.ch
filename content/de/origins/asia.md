@@ -19,7 +19,7 @@ faq:
     a: "Ja. Nichterwerbstätige, die länger als drei Monate bleiben, müssen sich innerhalb von 14 Tagen nach der Einreise bei ihrer Gemeinde anmelden und innerhalb von 3 Monaten nach der Anmeldung die obligatorische Krankenversicherung (KVG) abschliessen."
 sources:
   - label: "SEM — Weisungen zum Ausländerbereich (AIG), Stand 15. Juni 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmungsverfahren des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "Republik und Kanton Genf — Steuerberechnung für Drittstaatsangehörige (PDF)"

@@ -19,7 +19,7 @@ faq:
     a: "Ja. Kanada gehört zu den sieben Abkommensstaaten (mit Belgien, Deutschland, Italien, Norwegen, Österreich und den USA), bei denen Abkommensvorteile voraussetzen, dass alle Einkünfte aus diesem Staat in der Schweiz wie bei der ordentlichen Besteuerung erfasst werden."
 sources:
   - label: "SEM — Weisungen zum Ausländerbereich (AIG), Stand 15. Juni 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmungsverfahren des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"

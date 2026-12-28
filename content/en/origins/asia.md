@@ -19,7 +19,7 @@ faq:
     a: "Yes. Non-employed people staying more than three months must register with their commune within 14 days of entry, and take out Swiss basic health insurance within 3 months of registering."
 sources:
   - label: "SEM — Directives on foreign nationals (AIG), status 15 June 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval procedure)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "République et canton de Genève — Swiss tax calculation for third-country nationals (PDF)"

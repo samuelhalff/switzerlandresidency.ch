@@ -19,9 +19,9 @@ faq:
     a: "EU/EFTA-Angehörige, die tatsächlich und rechtmässig in der Schweiz wohnen (Ausweis B oder C), unterstehen nicht den Beschränkungen der Lex Koller und können wie Personen mit Schweizer Wohnsitz kaufen. Wer im Ausland lebt, braucht für die meisten Wohnimmobilien eine Bewilligung."
 sources:
   - label: "SEM — Weisungen zur Personenfreizügigkeit (VFP), Januar 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Weisungen AIG, Stand 15. Juni 2026 (Ausweis C nach Staatsangehörigkeit)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Kreisschreiben Nr. 44 (Besteuerung nach dem Aufwand)"

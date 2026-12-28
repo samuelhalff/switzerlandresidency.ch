@@ -22,9 +22,9 @@ faq:
     a: "Les ressortissants britanniques admis avant le 1er janvier 2021 conservent leurs droits acquis. Ceux qui ne sont pas couverts par l'accord sur les droits des citoyens relèvent désormais des règles applicables aux États tiers."
 sources:
   - label: "SEM : directives OLCP (janvier 2026), §6.2 et ch. 9"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM : directives LEI (état au 15 juin 2026), §0.2.1.3 et §5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex : art. 7 OAMal (délai d'affiliation à l'assurance maladie)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/fr#art_7"
   - label: "AVS/AI : mémento 2.03, cotisations des personnes sans activité lucrative (1er janvier 2026)"

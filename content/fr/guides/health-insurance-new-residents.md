@@ -22,9 +22,9 @@ sources:
   - label: "Fedlex : art. 7 OAMal (ordonnance sur l'assurance-maladie, RS 832.102)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/fr#art_7"
   - label: "SEM : directives relatives à la libre circulation des personnes (directives OLCP), ch. 6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM : directives domaine des étrangers (LEI), ch. 3 et 5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "AVS/AI : mémento 2.03, cotisations des personnes sans activité lucrative (1er janvier 2026)"
     url: "https://www.ahv-iv.ch/p/2.03.f"
 ---

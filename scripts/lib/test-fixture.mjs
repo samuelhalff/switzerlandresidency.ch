@@ -87,7 +87,7 @@ export function fixtureArticle(locale, slug = "swiss-tax-residency", { fillerRep
       sources: [
         { label: `${L.source} ESTV`, url: "https://www.estv.admin.ch/dam/de/sd-web/pl0PXAcAAxJq/dbst-ks-2018-1-044-d-de.pdf" },
         { label: `${L.source} Fedlex`, url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14" },
-        { label: `${L.source} SEM`, url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf" },
+        { label: `${L.source} SEM`, url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen" },
       ],
     },
     body,

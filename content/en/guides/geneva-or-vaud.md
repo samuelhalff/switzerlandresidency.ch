@@ -32,7 +32,7 @@ sources:
   - label: "Canton of Vaud: residence for important public interests"
     url: "https://www.vd.ch/population/population-etrangere/entree-et-sejour/etats-tiers/sejour-en-raison-dinterets-publics-majeurs"
   - label: "SEM: directives on the free movement of persons (VFP), §6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex: art. 5 ZV-EJPD (SEM approval)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "Fedlex: art. 2 BewG (main residence exception)"

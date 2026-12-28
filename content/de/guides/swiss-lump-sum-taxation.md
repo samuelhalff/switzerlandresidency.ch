@@ -38,7 +38,7 @@ sources:
   - label: "Kanton Uri: Merkblatt Aufwandbesteuerung (1. Januar 2026)"
     url: "https://www.ur.ch/_docn/439772/14_Merkblatt_Aufwandbesteuerung_01.01.2026_1.pdf"
   - label: "SEM: Weisungen AIG (Ausländerbereich), Ziff. 5.3 und 5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
 ---
 
 Mit der Pauschalbesteuerung – amtlich Besteuerung nach dem Aufwand – werden ausländische Staatsangehörige, die in der Schweiz wohnen, hier aber nicht arbeiten, auf ihren weltweiten Lebenshaltungskosten statt auf Einkommen und Vermögen besteuert. Für 2026 beträgt die Bemessungsgrundlage beim Bund mindestens **CHF 435'000**; jeder Kanton, der das Modell anbietet, legt zusätzlich zu einigen festen Kriterien sein eigenes Minimum fest.

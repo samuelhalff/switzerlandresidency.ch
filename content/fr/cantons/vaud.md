@@ -29,7 +29,7 @@ sources:
   - label: "AFC — Les impôts en vigueur (état au 1er janvier 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-fr.pdf"
   - label: "SEM — Directives LEI (domaine des étrangers)"
-    url: "https://www.sem.admin.ch/dam/sem/fr/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-f.pdf"
+    url: "https://www.sem.admin.ch/fr/i-domaine-des-etrangers"
   - label: "Fedlex — Art. 11 LFAIE (contingents de logements de vacances)"
     url: "https://www.fedlex.admin.ch/eli/cc/1984/1148_1148_1148/fr#art_11"
   - label: "Canton de Vaud — site officiel"

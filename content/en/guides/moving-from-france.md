@@ -20,7 +20,7 @@ faq:
     a: "Not once you live here. EU/EFTA nationals with a B or C permit and an actual Swiss domicile are not subject to Lex Koller and can buy like Swiss residents."
 sources:
   - label: "SEM — Weisungen VFP (free movement, January 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Circular 44 (lump-sum taxation)"

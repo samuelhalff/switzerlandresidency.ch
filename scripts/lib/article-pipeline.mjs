@@ -49,9 +49,11 @@ export function lastGeneratedCategory(backlog) {
  * - otherwise: status "todo", slug not already in content/en/guides, sorted by priority (1 first)
  *   then backlog order; never the same category as the last generated article unless every
  *   remaining candidate shares it (then the rule is relaxed and the reason says so).
+ * - failures: consecutive failed runs so far. Each one moves on to the next of the five best
+ *   candidates, so a topic the guardrails keep refusing never blocks the queue.
  * @returns {{ item: object, reason: string } | null}
  */
-export function pickTopic(backlog, { existingSlugs = new Set(), lastCategory = null, slugOverride = null } = {}) {
+export function pickTopic(backlog, { existingSlugs = new Set(), lastCategory = null, slugOverride = null, failures = 0 } = {}) {
   const items = backlog.items ?? [];
   if (slugOverride) {
     const item = items.find((i) => i.slug === slugOverride);
@@ -67,7 +69,11 @@ export function pickTopic(backlog, { existingSlugs = new Set(), lastCategory = n
         (Number(a.item.priority) || PRIORITY_DEFAULT) - (Number(b.item.priority) || PRIORITY_DEFAULT) || a.index - b.index,
     );
   if (!candidates.length) return null;
-  const diverse = candidates.find(({ item }) => !lastCategory || item.category !== lastCategory);
+  const others = candidates.filter(({ item }) => !lastCategory || item.category !== lastCategory);
+  const pool = (others.length ? others : candidates).slice(0, 5);
+  const turn = Number.isInteger(failures) && failures > 0 ? failures % pool.length : 0;
+  if (turn) return { item: pool[turn].item, reason: `candidate ${turn + 1} of ${pool.length} after ${failures} failed run(s) in a row` };
+  const diverse = others[0];
   if (diverse) {
     const top = candidates[0];
     const reason =

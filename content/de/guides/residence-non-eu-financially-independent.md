@@ -22,7 +22,7 @@ faq:
     a: "Seit dem 1. Januar 2021 fallen britische Staatsangehörige, die nicht unter das Abkommen über die Rechte der Bürgerinnen und Bürger fallen, unter die ordentlichen Regeln für Drittstaatsangehörige (AIG)."
 sources:
   - label: "SEM: Weisungen AIG (Stand 15. Juni 2026), Ziff. 0.2.1.3, 1.3.1, 5.3, 5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex: ZV-EJPD (Zustimmung des SEM), Art. 2 und 5"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "Fedlex: Art. 34 AIG (Niederlassungsbewilligung)"

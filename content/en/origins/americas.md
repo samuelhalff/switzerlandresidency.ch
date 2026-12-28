@@ -19,7 +19,7 @@ faq:
     a: "Yes. Canada is one of the seven treaty states (with Belgium, Germany, Italy, Norway, Austria and the USA) where treaty benefits require all income from that state to be taxed in Switzerland as under ordinary taxation."
 sources:
   - label: "SEM — Directives on foreign nationals (AIG), status 15 June 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval procedure)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"

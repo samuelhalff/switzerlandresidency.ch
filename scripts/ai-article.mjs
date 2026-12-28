@@ -500,7 +500,7 @@ async function main() {
   if (backlogErrors.length) throw new Error(`content/backlog.json is invalid:\n- ${backlogErrors.join("\n- ")}`);
 
   const existing = existingGuideSlugs(ROOT);
-  const picked = pickTopic(backlog, { existingSlugs: existing, lastCategory: lastGeneratedCategory(backlog), slugOverride });
+  const picked = pickTopic(backlog, { existingSlugs: existing, lastCategory: lastGeneratedCategory(backlog), slugOverride, failures: Number(process.env.AI_ARTICLE_FAILURES) || 0 });
   if (!picked) {
     log("ℹ️  Backlog has no todo topics left — nothing to do.");
     writeOutput({ generated: "false" });

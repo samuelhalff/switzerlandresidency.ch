@@ -35,7 +35,7 @@ sources:
   - label: "Fedlex — VZAE Art. 62 (Sprachniveau für die vorzeitige Niederlassung)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/759/de#art_62"
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026), §0.2.1.3 und §3.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — DBG Art. 14 (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Kreisschreiben Nr. 44 (Besteuerung nach dem Aufwand), §2.2 und §2.4"

@@ -19,9 +19,9 @@ faq:
     a: "EU/EFTA nationals who are actually and lawfully resident in Switzerland (B or C permit) are not subject to the Lex Koller restrictions, so they can buy like Swiss residents. Those living abroad need a permit for most residential purchases."
 sources:
   - label: "SEM — Directives on the free movement of persons (VFP), January 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Directives on foreign nationals (AIG), status 15 June 2026 (C permit by nationality)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Circular 44 (lump-sum taxation)"

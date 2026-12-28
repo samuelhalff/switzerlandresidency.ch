@@ -19,7 +19,7 @@ faq:
     a: "Ja, ein Hauptwohnsitz am tatsächlichen Wohnsitz in der Schweiz braucht keine Bewilligung nach Lex Koller. Ferienwohnungen und Renditeliegenschaften sind eingeschränkt. Ein Reformvorschlag von 2026 würde von Nicht-EU-Angehörigen selbst für den Hauptwohnsitz eine Bewilligung verlangen; geltendes Recht ist das noch nicht."
 sources:
   - label: "SEM — Weisungen zum Ausländerbereich (AIG), Stand 15. Juni 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmungsverfahren des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "Republik und Kanton Genf — Steuerberechnung für Drittstaatsangehörige (PDF)"

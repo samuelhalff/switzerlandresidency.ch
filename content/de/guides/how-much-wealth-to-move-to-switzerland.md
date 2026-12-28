@@ -25,9 +25,9 @@ faq:
     a: "Nein. Das Schweizer Recht kennt keine Aufenthaltsbewilligung aufgrund eines Investitionsbetrags, und der Kauf einer Liegenschaft gibt kein Recht, in der Schweiz zu wohnen."
 sources:
   - label: "SEM — Weisungen VFP (Januar 2026), §6.2 (Nichterwerbstätige aus EU/EFTA)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026), §5.3 und §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ausländer- und Integrationsgesetz (AIG)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de"
   - label: "Fedlex — ZV-EJPD Art. 5 (Zustimmung des SEM)"

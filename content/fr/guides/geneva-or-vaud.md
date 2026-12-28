@@ -32,7 +32,7 @@ sources:
   - label: "Canton de Vaud : séjour en raison d'intérêts publics majeurs"
     url: "https://www.vd.ch/population/population-etrangere/entree-et-sejour/etats-tiers/sejour-en-raison-dinterets-publics-majeurs"
   - label: "SEM : directives relatives à la libre circulation des personnes (directives OLCP), ch. 6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex : art. 5 de l'ordonnance du DFJP (approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_5"
   - label: "Fedlex : art. 2 LFAIE (exception pour la résidence principale)"

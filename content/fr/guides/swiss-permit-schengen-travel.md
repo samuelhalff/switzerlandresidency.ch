@@ -31,9 +31,9 @@ faq:
     a: "Dépasser la limite des 90 jours sur 180 peut entraîner des amendes, une interdiction d’entrée ou des difficultés pour renouveler votre permis suisse. Il est essentiel de bien compter vos jours et de respecter les règles locales."
 sources:
   - label: "SEM – FAQ sur l’entrée"
-    url: "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    url: "https://www.sem.admin.ch/en/faq-entry"
   - label: "SEM – Entrer en Suisse"
-    url: "https://www.sem.admin.ch/sem/en/home/overview-einreise.html"
+    url: "https://www.sem.admin.ch/en/entry"
   - label: "Commission européenne – Mise à jour ETIAS"
     url: "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en"
   - label: "BJ – Acquisition immobilière par des personnes à l’étranger"
@@ -54,15 +54,15 @@ Un permis de séjour suisse (B ou C) vous donne le droit de vivre en Suisse et, 
 
 ## Que permet un permis de séjour Suisse dans l’espace Schengen ?
 
-Un permis de séjour suisse B ou C vous autorise à voyager dans les autres pays Schengen pour de courts séjours — jusqu’à 90 jours sur toute période de 180 jours — sans avoir besoin d’un visa Schengen séparé. Cela concerne le tourisme, la visite à la famille ou aux amis, ou des déplacements professionnels de courte durée, mais pas l’installation ou l’exercice d’une activité lucrative dans ces pays. Cette règle découle de la Convention d’application de Schengen (art. 21) et figure dans les directives suisses en matière de migration. Chaque entrée et séjour doivent respecter les règles locales du pays visité, et les agents de frontière de chaque État ont le dernier mot sur l’entrée ([SEM – FAQ sur l’entrée](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), v. 2026-09-30).
+Un permis de séjour suisse B ou C vous autorise à voyager dans les autres pays Schengen pour de courts séjours — jusqu’à 90 jours sur toute période de 180 jours — sans avoir besoin d’un visa Schengen séparé. Cela concerne le tourisme, la visite à la famille ou aux amis, ou des déplacements professionnels de courte durée, mais pas l’installation ou l’exercice d’une activité lucrative dans ces pays. Cette règle découle de la Convention d’application de Schengen (art. 21) et figure dans les directives suisses en matière de migration. Chaque entrée et séjour doivent respecter les règles locales du pays visité, et les agents de frontière de chaque État ont le dernier mot sur l’entrée ([SEM – FAQ sur l’entrée](https://www.sem.admin.ch/en/faq-entry), v. 2026-09-30).
 
 ## Peut-on vivre ou travailler dans l’UE avec un permis Suisse ?
 
-Non. Un permis de séjour suisse ne donne aucun droit de résidence ou de travail dans un pays de l’UE ou de l’AELE. Il s’agit d’un permis national, sans effet au niveau européen. Si vous souhaitez vous installer dans un autre État de l’UE, vous devrez déposer une demande selon les règles de ce pays, ce qui peut inclure un permis de séjour ou de travail distinct. Il en va de même pour une activité indépendante ou du télétravail physiquement exercé dans un autre pays. Les autorités suisses précisent qu’elles n’informent que sur l’entrée en Suisse ; chaque État fixe ses propres règles ([SEM – FAQ sur l’entrée](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), v. 2026-09-30).
+Non. Un permis de séjour suisse ne donne aucun droit de résidence ou de travail dans un pays de l’UE ou de l’AELE. Il s’agit d’un permis national, sans effet au niveau européen. Si vous souhaitez vous installer dans un autre État de l’UE, vous devrez déposer une demande selon les règles de ce pays, ce qui peut inclure un permis de séjour ou de travail distinct. Il en va de même pour une activité indépendante ou du télétravail physiquement exercé dans un autre pays. Les autorités suisses précisent qu’elles n’informent que sur l’entrée en Suisse ; chaque État fixe ses propres règles ([SEM – FAQ sur l’entrée](https://www.sem.admin.ch/en/faq-entry), v. 2026-09-30).
 
 ## Un permis Suisse est-il équivalent à un permis de séjour européen ?
 
-Non, ces deux documents sont différents. Un permis de séjour suisse est délivré par la Suisse et vous permet d’y vivre. Un permis de séjour de l’UE est délivré par un État membre de l’UE et peut donner des droits de résidence ou de travail dans ce pays, parfois avec des droits limités de voyager ou de résider dans d’autres États de l’UE. La Suisse fait partie de l’espace Schengen mais pas de l’UE, donc les droits liés à ses permis sont plus restreints. Les citoyens UE/AELE vivant en Suisse conservent leurs droits de libre circulation grâce à leur nationalité, et non à leur permis suisse ([SEM – FAQ sur l’entrée](https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html), v. 2026-09-30).
+Non, ces deux documents sont différents. Un permis de séjour suisse est délivré par la Suisse et vous permet d’y vivre. Un permis de séjour de l’UE est délivré par un État membre de l’UE et peut donner des droits de résidence ou de travail dans ce pays, parfois avec des droits limités de voyager ou de résider dans d’autres États de l’UE. La Suisse fait partie de l’espace Schengen mais pas de l’UE, donc les droits liés à ses permis sont plus restreints. Les citoyens UE/AELE vivant en Suisse conservent leurs droits de libre circulation grâce à leur nationalité, et non à leur permis suisse ([SEM – FAQ sur l’entrée](https://www.sem.admin.ch/en/faq-entry), v. 2026-09-30).
 
 ## Faut-il un visa ou ETIAS pour voyager en Schengen avec un permis Suisse ?
 

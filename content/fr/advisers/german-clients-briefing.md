@@ -30,7 +30,7 @@ faq:
     a: "Schwytz et Obwald ne prélèvent ni droits de succession ni droits de donation. Lucerne ne connaît pas d’impôt sur les donations, mais réintègre celles faites dans les cinq ans précédant le décès. Le conjoint est exonéré dans tous les cantons, les descendants directs dans la plupart."
 sources:
   - label: "SEM — Directives OLCP (libre circulation, janvier 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_14"
   - label: "Fedlex — art. 3 LIFD (domicile et séjour fiscaux)"

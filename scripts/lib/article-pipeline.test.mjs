@@ -378,3 +378,16 @@ describe("keyword stuffing guardrails", () => {
     expect(errors).toMatch(/talks about searches\/keywords/);
   });
 });
+
+describe("pickTopic after failed runs", () => {
+  const items = ["a", "b", "c", "d", "e", "f"].map((slug) => ({ slug, status: "todo", priority: 1, category: "x" }));
+  it("moves on to another topic after each failure, within the five best", () => {
+    const picks = [0, 1, 2, 3, 4, 5].map((failures) => pickTopic({ items }, { failures }).item.slug);
+    expect(picks).toEqual(["a", "b", "c", "d", "e", "a"]);
+  });
+  it("keeps the category rule and never leaves the list", () => {
+    const mixed = [{ ...items[0], category: "y" }, ...items.slice(1, 3)];
+    expect(pickTopic({ items: mixed }, { failures: 7, lastCategory: "x" }).item.slug).toBe("a");
+    expect(pickTopic({ items: [] }, { failures: 3 })).toBeNull();
+  });
+});

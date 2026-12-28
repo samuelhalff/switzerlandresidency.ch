@@ -32,7 +32,7 @@ sources:
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "SEM — Weisungen AIG (status 15 June 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_2"
   - label: "ESTV — Geltende Steuern (legal status 1 January 2026)"

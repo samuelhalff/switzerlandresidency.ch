@@ -31,7 +31,7 @@ faq:
     a: "Schwyz and Obwalden levy neither inheritance nor gift tax. Lucerne has no gift tax but adds back gifts made in the five years before death. Spouses are exempt in every canton, direct descendants in most."
 sources:
   - label: "SEM — Directives on free movement (VFP, January 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "Fedlex — art. 3 DBG (tax domicile and stay)"

@@ -30,7 +30,7 @@ faq:
     a: "Erbschafts- und Schenkungssteuern sind kantonal. Der überlebende Ehegatte ist in allen Kantonen befreit, direkte Nachkommen in den meisten. In Genf entfallen diese Befreiungen, wenn die verstorbene oder schenkende Person in einer der letzten drei rechtskräftigen Veranlagungen pauschal besteuert wurde."
 sources:
   - label: "SEM — Weisungen VFP (Personenfreizügigkeit, Januar 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "Fedlex — Art. 3 DBG (steuerrechtlicher Wohnsitz und Aufenthalt)"

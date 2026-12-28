@@ -33,7 +33,7 @@ sources:
   - label: "Fedlex — Art. 6 LRS (plafond des résidences secondaires)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/886/fr#art_6"
   - label: "SEM — Directives LEI (domaine des étrangers)"
-    url: "https://www.sem.admin.ch/dam/sem/fr/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-f.pdf"
+    url: "https://www.sem.admin.ch/fr/i-domaine-des-etrangers"
   - label: "Canton des Grisons — site officiel"
     url: "https://www.gr.ch/"
   - label: "Graubünden Ferien (tourisme des Grisons)"

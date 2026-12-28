@@ -33,7 +33,7 @@ sources:
   - label: "Fedlex — Art. 6 ZWG (second-home cap)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/886/de#art_6"
   - label: "SEM — Directives on foreign nationals (AIG)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Canton of Valais — official website"
     url: "https://www.vs.ch/"
   - label: "Valais/Wallis Promotion"

@@ -20,9 +20,9 @@ faq:
     a: "Under ordinary taxation, worldwide income including foreign pensions is taxed. Under lump-sum taxation, tax is based on living costs instead, but Swiss-source pensions and foreign income for which treaty relief is claimed enter the control calculation."
 sources:
   - label: "SEM — Weisungen AIG (Stand 15 June 2026), §5.3"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM — Weisungen VFP (January 2026), §6.2"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — ZV-EJPD art. 2 (SEM approval)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_2"
   - label: "Fedlex — KVV art. 7 (health insurance deadline)"

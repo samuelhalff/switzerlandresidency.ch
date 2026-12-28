@@ -25,9 +25,9 @@ faq:
     a: "No. Swiss law has no residence permit based on an investment amount, and buying property gives no right to live in Switzerland."
 sources:
   - label: "SEM — Weisungen VFP (January 2026), §6.2 (EU/EFTA non-employed)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "SEM — Weisungen AIG (Stand 15 June 2026), §5.3 and §5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf.download.pdf/weisungen-aig-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Foreign Nationals and Integration Act (AIG)"
     url: "https://www.fedlex.admin.ch/eli/cc/2007/758/de"
   - label: "Fedlex — ZV-EJPD art. 5 (SEM approval)"

@@ -39,7 +39,7 @@ sources:
   - label: "gov.uk — Inheritance tax pour les résidents britanniques de longue durée"
     url: "https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident"
   - label: "SEM — Directives LEI (état au 15 juin 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — OA-DFJP (procédure d'approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "DFJP — Contingents 2026 pour les États tiers et le Royaume-Uni (19 novembre 2025)"

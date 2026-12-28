@@ -29,7 +29,7 @@ sources:
   - label: "ESTV — Geltende Steuern (legal status 1 Jan 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Directives on foreign nationals (AIG)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Art. 11 BewG (holiday-home quotas)"
     url: "https://www.fedlex.admin.ch/eli/cc/1984/1148_1148_1148/de#art_11"
   - label: "Canton of Vaud — official website"

@@ -19,7 +19,7 @@ faq:
     a: "The TRF applies to designated pre-6 April 2025 foreign income and gains of former remittance-basis users, at 12% for 2025-26 and 2026-27 and 15% for 2027-28. Whether it helps in your case depends on your UK residence in those years, so take UK advice before you move."
 sources:
   - label: "SEM — Directives on foreign nationals (AIG), status 15 June 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval procedure)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"

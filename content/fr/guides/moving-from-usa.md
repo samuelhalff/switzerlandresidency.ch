@@ -32,7 +32,7 @@ sources:
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_14"
   - label: "SEM — Directives LEI (état au 15 juin 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ordonnance du DFJP relative aux procédures d’approbation (approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_2"
   - label: "AFC — Impôts en vigueur (état au 1er janvier 2026)"

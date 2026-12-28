@@ -19,7 +19,7 @@ faq:
     a: "Die TRF gilt für bezeichnete ausländische Einkünfte und Gewinne aus der Zeit vor dem 6. April 2025 von früheren Nutzern der Remittance Basis, zu 12 % in den Jahren 2025-26 und 2026-27 und zu 15 % im Jahr 2027-28. Ob sie Ihnen nützt, hängt von Ihrer britischen Ansässigkeit in diesen Jahren ab. Holen Sie deshalb vor dem Umzug britischen Rat ein."
 sources:
   - label: "SEM — Weisungen zum Ausländerbereich (AIG), Stand 15. Juni 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmungsverfahren des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"

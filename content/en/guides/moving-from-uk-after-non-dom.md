@@ -28,7 +28,7 @@ sources:
   - label: "gov.uk — Inheritance tax if you're a long-term UK resident"
     url: "https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident"
   - label: "SEM — Weisungen AIG (status 15 June 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — art. 14 DBG (lump-sum taxation)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Circular 44 (lump-sum taxation)"

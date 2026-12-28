@@ -33,7 +33,7 @@ sources:
   - label: "Fedlex — Art. 6 ZWG (Zweitwohnungsanteil)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/886/de#art_6"
   - label: "SEM — Weisungen AIG (Ausländerbereich)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Kanton Wallis — offizielle Website"
     url: "https://www.vs.ch/"
   - label: "Valais/Wallis Promotion"

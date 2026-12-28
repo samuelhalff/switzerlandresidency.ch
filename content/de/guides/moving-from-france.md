@@ -20,7 +20,7 @@ faq:
     a: "Nicht, sobald Sie hier wohnen. EU/EFTA-Staatsangehörige mit Ausweis B oder C und tatsächlichem Wohnsitz in der Schweiz unterstehen nicht der Lex Koller und können wie Schweizer Einwohner kaufen."
 sources:
   - label: "SEM — Weisungen VFP (Personenfreizügigkeit, Januar 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "ESTV — Kreisschreiben Nr. 44 (Besteuerung nach dem Aufwand)"

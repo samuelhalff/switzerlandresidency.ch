@@ -20,7 +20,7 @@ faq:
     a: "Non. La propriété d’un bien immobilier en Suisse ne donne aucun droit à un permis de séjour, et elle ne suffit pas à elle seule à établir les attaches étroites exigées pour le permis de rentier."
 sources:
   - label: "SEM — Directives LEI (état au 15 juin 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ordonnance du DFJP relative aux procédures d’approbation (approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_5"
   - label: "Fedlex — art. 34 LEI (permis C)"

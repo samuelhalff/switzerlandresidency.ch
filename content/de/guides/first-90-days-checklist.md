@@ -20,9 +20,9 @@ faq:
     a: "Fahrzeuge und Hausrat können als Übersiedlungsgut zollfrei eingeführt werden, wenn Sie Ihren Wohnsitz in die Schweiz verlegen, die Gegenstände mindestens sechs Monate selbst benutzt haben und weiter benutzen. Übersiedlungsfahrzeuge sind zudem von der Automobilsteuer von 4 % befreit."
 sources:
   - label: "SEM: Weisungen Ausländerbereich (AIG), Anmeldung nach Art. 10 VZAE"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "SEM: Weisungen zur Verordnung über den freien Personenverkehr (VFP)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Fedlex: Art. 7 KVV (Frist für die Krankenversicherung)"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "Fedlex: Art. 42 VZV (ausländische Führerausweise)"

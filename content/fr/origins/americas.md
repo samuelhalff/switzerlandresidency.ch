@@ -19,7 +19,7 @@ faq:
     a: "Oui. Le Canada fait partie des sept États conventionnels (avec la Belgique, l’Allemagne, l’Italie, la Norvège, l’Autriche et les États-Unis) pour lesquels les avantages de la convention supposent que tous les revenus provenant de cet État soient imposés en Suisse comme en imposition ordinaire."
 sources:
   - label: "SEM — Directives LEI (domaine des étrangers), état au 15 juin 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordonnance du DFJP relative aux procédures d’approbation (procédure d’approbation du SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr"
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"

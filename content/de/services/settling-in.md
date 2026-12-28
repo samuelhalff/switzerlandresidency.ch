@@ -19,7 +19,7 @@ faq:
     a: "In der Regel ja. Nichterwerbstätige mit Wohnsitz in der Schweiz zahlen AHV-Beiträge auf Grundlage ihres Vermögens zuzüglich des 20-fachen jährlichen Renteneinkommens, bis zum Referenzalter 65."
 sources:
   - label: "SEM — Weisungen zum Ausländer- und Integrationsgesetz (Art. 10 VZAE)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Verordnung über die Krankenversicherung (KVV), Art. 7"
     url: "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_7"
   - label: "Fedlex — Verkehrszulassungsverordnung (VZV), Art. 42"

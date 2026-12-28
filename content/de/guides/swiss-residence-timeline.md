@@ -25,11 +25,11 @@ faq:
     a: "Das hängt von der Staatsangehörigkeit ab. Angehörige von Staaten mit Niederlassungsvereinbarung haben nach 5 Jahren Anspruch; andere, darunter britische, US- und kanadische Staatsangehörige, können sie nach 5 Jahren nach Ermessen des Kantons erhalten; sonst nach 10 Jahren. Bei guter Integration ist eine vorzeitige Erteilung nach 5 Jahren möglich."
 sources:
   - label: "SEM: Weisungen AIG, Rentner- und Fiskalinteressen-Route, Art. 10 VZAE"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex: ZV-EJPD (Zustimmungsverfahren des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "SEM: Weisungen zur Verordnung über den freien Personenverkehr (VFP)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/weisungen-fza-d.pdf.download.pdf/weisungen-fza-d.pdf"
+    url: "https://www.sem.admin.ch/de/ii-freizuegigkeitsabkommen"
   - label: "Kanton Zürich: Steuerbuch, Steuerruling (ZStB 106.2)"
     url: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-106-2.html"
   - label: "Kanton Genf: Antrag auf Besteuerung nach dem Aufwand"

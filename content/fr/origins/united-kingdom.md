@@ -19,7 +19,7 @@ faq:
     a: "Le TRF s’applique aux revenus et gains étrangers désignés, antérieurs au 6 avril 2025, des anciens bénéficiaires de la remittance basis, au taux de 12 % pour 2025-26 et 2026-27 et de 15 % pour 2027-28. Son intérêt dans votre cas dépend de votre résidence britannique au cours de ces années ; prenez donc conseil au Royaume-Uni avant de partir."
 sources:
   - label: "SEM — Directives LEI (domaine des étrangers), état au 15 juin 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — Ordonnance du DFJP relative à la procédure d’approbation (SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr"
   - label: "Fedlex — art. 14 LIFD (imposition d’après la dépense)"

@@ -19,7 +19,7 @@ faq:
     a: "Yes, a main residence at your actual Swiss domicile needs no Lex Koller permit. Holiday homes and investment property are restricted. A 2026 reform proposal would require non-EU nationals to obtain a permit even for a main residence; it is not law yet."
 sources:
   - label: "SEM — Directives on foreign nationals (AIG), status 15 June 2026"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval procedure)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de"
   - label: "République et canton de Genève — Swiss tax calculation for third-country nationals (PDF)"

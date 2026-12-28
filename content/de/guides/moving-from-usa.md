@@ -32,7 +32,7 @@ sources:
   - label: "Fedlex — Art. 14 DBG (Besteuerung nach dem Aufwand)"
     url: "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_14"
   - label: "SEM — Weisungen AIG (Stand 15. Juni 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (Zustimmung des SEM)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_2"
   - label: "ESTV — Geltende Steuern (Rechtsstand 1. Januar 2026)"

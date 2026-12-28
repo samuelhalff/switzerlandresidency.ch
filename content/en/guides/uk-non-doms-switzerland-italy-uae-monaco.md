@@ -42,7 +42,7 @@ sources:
   - label: "ESTV — Geltende Steuern (legal status 1 January 2026)"
     url: "https://www.estv2.admin.ch/stp/ds/c-geltende-steuern-de.pdf"
   - label: "SEM — Weisungen AIG (status 15 June 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
 ---
 
 Former UK non-doms looking abroad in 2026 mostly compare four places: Switzerland, Italy, the UAE and Monaco. They work very differently. Italy charges a fixed annual amount on foreign income (€300,000 for 2026 arrivals), the UAE and Monaco levy no personal income tax (with an exception for French nationals in Monaco), and Switzerland taxes you on your living costs under a lump-sum regime agreed with the canton. Whichever you choose, the UK inheritance tax tail travels with you.

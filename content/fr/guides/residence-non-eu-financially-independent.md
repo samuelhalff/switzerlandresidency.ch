@@ -22,7 +22,7 @@ faq:
     a: "Depuis le 1er janvier 2021, les ressortissants britanniques qui ne sont pas couverts par l'accord sur les droits acquis des citoyens relèvent des règles ordinaires applicables aux États tiers (LEI)."
 sources:
   - label: "SEM : directives LEI (état au 15 juin 2026), ch. 0.2.1.3, 1.3.1, 5.3 et 5.5"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex : ordonnance du DFJP sur la procédure d'approbation (SEM), art. 2 et 5"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/fr#art_5"
   - label: "Fedlex : art. 34 LEI (autorisation d'établissement)"

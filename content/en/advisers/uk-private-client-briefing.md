@@ -39,7 +39,7 @@ sources:
   - label: "gov.uk — Inheritance tax if you're a long-term UK resident"
     url: "https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident"
   - label: "SEM — Weisungen AIG (status 15 June 2026)"
-    url: "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aug-d.pdf"
+    url: "https://www.sem.admin.ch/de/i-auslaenderbereich"
   - label: "Fedlex — ZV-EJPD (SEM approval procedure)"
     url: "https://www.fedlex.admin.ch/eli/cc/2015/518/de#art_5"
   - label: "EJPD — 2026 quotas for third-country and UK nationals (19 November 2025)"
