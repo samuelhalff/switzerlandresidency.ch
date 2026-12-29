@@ -800,16 +800,24 @@ const clauseAfter = (after) => after.split(/[.,:;!?|]|(?<![\p{L}])(?:et|und|oder
  */
 export function isGuaranteePromise(sentence) {
   const s = String(sentence).replace(/créances garanties par (des )?(hypothèques?|gages?)/giu, "");
+  // A Markdown FAQ can put the question and its answer on the same line.
+  // Check each independently: an affirmative claim in the answer is still rejected.
+  const faq = s.match(/^(?:[-*]\s+)?(?:\*\*|__)(.+?\?)(?:\*\*|__)\s+(.+)$/u);
+  if (faq) return isGuaranteePromise(faq[1]) || isGuaranteePromise(faq[2]);
   const matches = [...s.matchAll(GUARANTEE_WORD)];
   if (!matches.length) return false;
   const promise = GUARANTEE_PROMISE.exec(s);
-  if (promise && !GUARANTEE_NEG_AFTER.test(s.slice(promise.index + promise[0].length, promise.index + promise[0].length + 20))) return true;
+  // Explicitly denying the expectation of an outcome is not promising it.
+  const negatedExpectation = promise && /^guaranteed /iu.test(promise[0]) &&
+    /\b(?:not|never) expect (?:an? )?$/iu.test(s.slice(0, promise.index));
+  if (promise && !negatedExpectation && !GUARANTEE_NEG_AFTER.test(s.slice(promise.index + promise[0].length, promise.index + promise[0].length + 20))) return true;
   const isQuestion = /\?[\s*_|)»"”]*$/u.test(s.trim());
   if (isQuestion) return false;
   return matches.some((m) => {
     const before = s.slice(Math.max(0, m.index - 40), m.index);
     const after = s.slice(m.index + m[0].length, m.index + m[0].length + 60);
-    const negBefore = GUARANTEE_NEG_BEFORE.test(before) && !GUARANTEE_NOT_ONLY.test(before);
+    const negBefore = (GUARANTEE_NEG_BEFORE.test(before) && !GUARANTEE_NOT_ONLY.test(before)) ||
+      (negatedExpectation && m.index === promise.index);
     const verb = /^garanti(?:t|ssent|ert|eren)$/iu.test(m[0]);
     return !negBefore && !GUARANTEE_NEG_AFTER.test(after) && !(verb && GUARANTEE_NEG_LATER.test(clauseAfter(after)));
   });
@@ -940,7 +948,9 @@ const isProper = (words, i, locale) =>
 export function isQueryShaped(keyword, locale = "en") {
   const w = kwWords(keyword);
   const fn = FUNCTION[locale] ?? FUNCTION.en;
-  return w.some((t, i) => i > 0 && isProper(w, i, locale) && !fn.has(w[i - 1]));
+  // In English questions, the subject can naturally follow an auxiliary (e.g. "Does Switzerland …").
+  const questionAuxiliary = locale === "en" && /^(?:do|does|did|can|could|will|would|is|are|has|have|should)$/.test(w[0] ?? "");
+  return w.some((t, i) => i > 0 && isProper(w, i, locale) && !fn.has(w[i - 1]) && !(i === 1 && questionAuxiliary));
 }
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

@@ -186,6 +186,8 @@ describe("content rules", () => {
     ["Le permis est garanti.", "guarantee"],
     ["Die Bewilligung ist garantiert.", "guarantee"],
     ["Guaranteed approval within weeks.", "guarantee"],
+    ["Clients should expect a guaranteed outcome.", "guarantee"],
+    ["- **Does Switzerland publish a checklist that guarantees approval?** Yes, we guarantee approval.", "guarantee"],
     ["We can guarantee your B permit.", "guarantee"],
     ["Nous garantissons l'obtention du permis.", "guarantee"],
     ["Wir garantieren Ihre Aufenthaltsbewilligung.", "guarantee"],
@@ -223,6 +225,8 @@ describe("content rules", () => {
     "There is no guarantee that the canton will agree.",
     "A ruling is not a guarantee of residence.",
     "We cannot guarantee the outcome; the canton decides.",
+    "Clients should not expect a guaranteed outcome.",
+    "- **Does Switzerland publish a checklist that guarantees approval?** No; the legal structure leaves room for discretion.",
     "## La création d'une société garantit-elle un permis de séjour ?",
     "La création d'une société ne garantit pas un permis de séjour.",
     "Le permis n'est pas garanti.",
@@ -319,6 +323,10 @@ describe("keyword stuffing guardrails", () => {
     expect(isQueryShaped("self employed permit switzerland non eu", "en")).toBe(true);
     expect(isQueryShaped("work permit switzerland non eu", "en")).toBe(true);
     expect(isQueryShaped("moving to geneva with children", "en")).toBe(false);
+    expect(isQueryShaped("does switzerland have a golden visa", "en")).toBe(false);
+    expect(rawKeywordIssues("Does Switzerland have a golden visa programme?", ["does switzerland have a golden visa"], "en")).toEqual([]);
+    expect(rawKeywordIssues("does switzerland have a golden visa", ["does switzerland have a golden visa"], "en")).toHaveLength(1);
+    expect(rawKeywordIssues("“Does Switzerland have a golden visa”", ["does switzerland have a golden visa"], "en")).toHaveLength(1);
     expect(isQueryShaped("aufenthaltsbewilligung schweiz als deutscher", "de")).toBe(true);
     expect(isQueryShaped("selbständig in der schweiz als drittstaatsangehöriger", "de")).toBe(false);
     expect(isQueryShaped("permis indépendant suisse hors ue", "fr")).toBe(false);
