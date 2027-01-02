@@ -323,6 +323,8 @@ describe("keyword stuffing guardrails", () => {
     expect(isQueryShaped("self employed permit switzerland non eu", "en")).toBe(true);
     expect(isQueryShaped("work permit switzerland non eu", "en")).toBe(true);
     expect(isQueryShaped("moving to geneva with children", "en")).toBe(false);
+    expect(rawKeywordIssues("## Is Zug a good place to live for families?", ["is zug a good place to live"], "en")).toEqual([]);
+    expect(rawKeywordIssues("“Zug tax for new residents”", ["zug tax for new residents"], "en")).toHaveLength(1);
     expect(isQueryShaped("does switzerland have a golden visa", "en")).toBe(false);
     expect(rawKeywordIssues("Does Switzerland have a golden visa programme?", ["does switzerland have a golden visa"], "en")).toEqual([]);
     expect(rawKeywordIssues("does switzerland have a golden visa", ["does switzerland have a golden visa"], "en")).toHaveLength(1);

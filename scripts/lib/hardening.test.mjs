@@ -25,6 +25,7 @@ import {
   unverifiedOnlyNumbers,
   ungroundedNumbers,
 } from "./article-pipeline.mjs";
+import { contentGuideForPrompt, repairFeedback } from "./article-repair.mjs";
 import { fixtureArticle } from "./test-fixture.mjs";
 import { htmlToText, normalizeForMatch, verifyResearchFact, verifyResearchFacts } from "./research-verify.mjs";
 import { UNTRUSTED_NOTICE, sanitizeUntrusted, untrustedBlock } from "./untrusted.mjs";
@@ -112,6 +113,27 @@ describe("fact grounding (all numbers, value + unit)", () => {
 
   it("does not read the English modal 'may' as a month", () => {
     expect(numberMentions("Children under 18 may join.", "en").map((x) => x.kind)).toEqual(["number"]);
+  });
+
+  it("keeps the partner anonymous and omits the unsourced headcount in the actual writing prompt", () => {
+    const guide = fs.readFileSync(path.join(ROOT, "docs/CONTENT-GUIDE.md"), "utf8");
+    const prompt = contentGuideForPrompt(guide);
+    expect(prompt).not.toMatch(/\b40\s+lawyers\b/i);
+    expect(prompt).toContain("partner law firm in Geneva");
+    expect(prompt).toMatch(/never\s+named and never linked/);
+    expect(prompt).not.toContain("## Allowed internal URLs");
+  });
+
+  it("still blocks a partner headcount and gives the retry actionable, bounded context", () => {
+    const en = fixtureArticle("en");
+    en.body += "\nWe work with a partner law firm of around 40 lawyers in Geneva.";
+    const errors = checkArticleSet({ en }, { factIndex: INDEX }).filter((error) => error.startsWith("en:"));
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toContain('40 (num, "40")');
+    expect(errors[0]).toContain("40 lawyers in Geneva");
+    const feedback = repairFeedback({ errors, previous: {}, requirements: "HARD LIMITS" });
+    expect(feedback).toContain("Remove the unsupported claim");
+    expect(feedback).toContain("Omit partner headcounts");
   });
 
   it("checkArticleSet grounds every locale, not only currency figures", () => {

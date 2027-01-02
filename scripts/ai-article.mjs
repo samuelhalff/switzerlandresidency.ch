@@ -66,6 +66,7 @@ import { checkUrl } from "./lib/url-check.mjs";
 import {
   alignSourcesToEn,
   cleanSources,
+  contentGuideForPrompt,
   expectedLinks,
   factBaseUrls,
   fitMetaFields,
@@ -112,11 +113,6 @@ function readDoc(rel) {
   return fs.readFileSync(path.join(ROOT, rel), "utf8");
 }
 
-/** CONTENT-GUIDE.md without its static URL list (the live list is generated from content files). */
-function contentGuideForPrompt() {
-  return readDoc("docs/CONTENT-GUIDE.md").replace(/## Allowed internal URLs[\s\S]*?(?=\n## )/, "");
-}
-
 function rankLinks(links, item) {
   const topic = new Set(tokens(`${item.title} ${(item.keywords?.en ?? []).join(" ")} ${item.category}`));
   return links
@@ -140,7 +136,7 @@ function hardRules(item) {
 - Audience: ${adviser ? "professional advisers (lawyers, tax advisers, wealth managers, relocation partners) briefing a client; peer-to-peer, precise, 'your client'" : "private individuals and families; warm, calm, reassuring"}. British spelling, sentence-case headings, short paragraphs, no exclamation marks.
 - Facts: every legal/tax figure, threshold, date or rule must come from the FACT BASE below (legal-facts.md excerpts or verified evidence quotes). Every number you write — amounts, percentages, multipliers, durations (days/months/years), counts, deadlines and effective dates — must appear in the fact base with the same value AND unit ("30 days" is not supported by "30 years"). Only article/paragraph/SR numbers and the dates of the cited acts are exempt. If a fact is not in the fact base, do not state it (say "the canton decides" / "varies by canton; confirm in a ruling").
 - Digits: write every legal threshold, duration, multiplier and count as digits ("7× the rent", "3 months", "10 years"), never in words ("seven times", "three months").
-- Never: prices, fees, costs or rates of any service, and no "starting at"/"per hour" amounts; promising outcomes ("we guarantee", "guaranteed approval", "the permit is guaranteed") — prefer unambiguous wording without the word guarantee in questions or denials ("Does company formation confer a right to a permit?", "approval remains discretionary"); email addresses; the word UNVERIFIED; invented statistics; testimonials, reviews, star ratings, client counts ("200 families helped") or years of experience; links to ark-fid.ch or ridger.ch.
+- Never: prices, fees, costs or rates of any service, and no "starting at"/"per hour" amounts; promising outcomes ("we guarantee", "guaranteed approval", "the permit is guaranteed") — prefer unambiguous wording without the word guarantee in questions or denials ("Does company formation confer a right to a permit?", "approval remains discretionary"); email addresses; the word UNVERIFIED; invented statistics; partner headcounts (even approximate or spelled out); testimonials, reviews, star ratings, client counts ("200 families helped") or years of experience; links to ark-fid.ch or ridger.ch.
 - Legal audit: never present "183 days" as a Swiss residence test (Swiss rule: domicile, or a stay of 30 days with gainful activity / 90 days without); never "5× rent" (the federal test is 7× rent or rental value); never "residency by investment" (Switzerland has no such programme); CHF 435,000 is the federal minimum tax BASE, never "a minimum tax"; never write "no inheritance tax"/"no wealth tax" without qualifying it (federal level, a named canton, spouses/descendants).
 - Proposals must be labelled as proposals. Not advice: end with the disclaimer line.
 - Commercial search terms: where the topic touches the move itself (relocation, settling in, cities, family logistics), use the terms people search for naturally in the title, H2s and FAQ: "relocation services", "relocation agency", "destination services", "moving to <city>". Never stuff keywords.
@@ -314,7 +310,7 @@ async function draftEnglish(item, ctx, cfg, outline) {
 ${UNTRUSTED_NOTICE}
 
 CONTENT GUIDE (house rules):
-${contentGuideForPrompt()}
+${contentGuideForPrompt(readDoc("docs/CONTENT-GUIDE.md"))}
 
 ${hardRules(item)}
 
