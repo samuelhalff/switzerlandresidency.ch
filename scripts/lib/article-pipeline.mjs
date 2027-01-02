@@ -11,6 +11,7 @@ import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
 import { classifySource } from "./source-policy.mjs";
+import { sanitizeUntrusted } from "./untrusted.mjs";
 import { startsWithLowercase } from "./title-case.mjs";
 
 export const LOCALES = ["en", "fr", "de"];
@@ -572,11 +573,15 @@ const STRICT_UNITS = new Set(["money", "percent", "times", "day", "week", "month
  *   ("30 days" is not grounded by "30 years").
  * - Anything else must at least appear as a value in the fact base.
  * @param {{ values: Set<string>, pairs: Set<string>, dates: Set<string> }} index from buildFactIndex
- * @returns {{ raw: string, value: string, unit: string }[]}
+ * @returns {{ raw: string, value: string, unit: string, context: string }[]}
  */
 export function ungroundedNumbers(text, locale, index, { asOf = null } = {}) {
   const asOfDate = asOf ? String(asOf).slice(0, 10) : null;
   const out = [];
+  const report = (m, unit) => {
+    const context = sanitizeUntrusted(`${m.before.slice(-36)}${m.raw}${m.after.slice(0, 36)}`, 90);
+    out.push({ raw: m.raw, value: m.value, unit, context });
+  };
   for (const m of numberMentions(text, locale)) {
     if (m.kind === "citation") continue;
     if (m.kind === "date") {
@@ -585,17 +590,17 @@ export function ungroundedNumbers(text, locale, index, { asOf = null } = {}) {
       if (asOfDate && (asOfDate === m.value || asOfDate.slice(0, 7) === m.value)) continue;
       const [, mo, d] = m.value.split("-");
       if (asOfDate && AS_OF_BEFORE.test(m.before) && asOfDate.slice(5) === `${mo}-${d ?? ""}`.replace(/-$/, "")) continue;
-      out.push({ raw: m.raw, value: m.value, unit: "date" });
+      report(m, "date");
       continue;
     }
     if (/^(?:18|19|20)\d\d$/.test(m.value) && m.unit === "num") {
       if (index.values.has(m.value) || STATUTE_YEAR_AFTER.test(m.after) || SOURCE_DATE_BEFORE.test(m.before)) continue;
       if (asOfDate && asOfDate.startsWith(m.value) && AS_OF_BEFORE.test(m.before)) continue;
-      out.push({ raw: m.raw, value: m.value, unit: "year-date" });
+      report(m, "year-date");
       continue;
     }
     if (STRICT_UNITS.has(m.unit) ? index.pairs.has(`${m.unit}:${m.value}`) : index.values.has(m.value)) continue;
-    out.push({ raw: m.raw, value: m.value, unit: m.unit });
+    report(m, m.unit);
   }
   return out;
 }
@@ -800,16 +805,24 @@ const clauseAfter = (after) => after.split(/[.,:;!?|]|(?<![\p{L}])(?:et|und|oder
  */
 export function isGuaranteePromise(sentence) {
   const s = String(sentence).replace(/créances garanties par (des )?(hypothèques?|gages?)/giu, "");
+  // A Markdown FAQ can put the question and its answer on the same line.
+  // Check each independently: an affirmative claim in the answer is still rejected.
+  const faq = s.match(/^(?:[-*]\s+)?(?:\*\*|__)(.+?\?)(?:\*\*|__)\s+(.+)$/u);
+  if (faq) return isGuaranteePromise(faq[1]) || isGuaranteePromise(faq[2]);
   const matches = [...s.matchAll(GUARANTEE_WORD)];
   if (!matches.length) return false;
   const promise = GUARANTEE_PROMISE.exec(s);
-  if (promise && !GUARANTEE_NEG_AFTER.test(s.slice(promise.index + promise[0].length, promise.index + promise[0].length + 20))) return true;
+  // Explicitly denying the expectation of an outcome is not promising it.
+  const negatedExpectation = promise && /^guaranteed /iu.test(promise[0]) &&
+    /\b(?:not|never) expect (?:an? )?$/iu.test(s.slice(0, promise.index));
+  if (promise && !negatedExpectation && !GUARANTEE_NEG_AFTER.test(s.slice(promise.index + promise[0].length, promise.index + promise[0].length + 20))) return true;
   const isQuestion = /\?[\s*_|)»"”]*$/u.test(s.trim());
   if (isQuestion) return false;
   return matches.some((m) => {
     const before = s.slice(Math.max(0, m.index - 40), m.index);
     const after = s.slice(m.index + m[0].length, m.index + m[0].length + 60);
-    const negBefore = GUARANTEE_NEG_BEFORE.test(before) && !GUARANTEE_NOT_ONLY.test(before);
+    const negBefore = (GUARANTEE_NEG_BEFORE.test(before) && !GUARANTEE_NOT_ONLY.test(before)) ||
+      (negatedExpectation && m.index === promise.index);
     const verb = /^garanti(?:t|ssent|ert|eren)$/iu.test(m[0]);
     return !negBefore && !GUARANTEE_NEG_AFTER.test(after) && !(verb && GUARANTEE_NEG_LATER.test(clauseAfter(after)));
   });
@@ -940,7 +953,9 @@ const isProper = (words, i, locale) =>
 export function isQueryShaped(keyword, locale = "en") {
   const w = kwWords(keyword);
   const fn = FUNCTION[locale] ?? FUNCTION.en;
-  return w.some((t, i) => i > 0 && isProper(w, i, locale) && !fn.has(w[i - 1]));
+  // In English questions, the subject can naturally follow an auxiliary (e.g. "Does Switzerland …").
+  const questionAuxiliary = locale === "en" && /^(?:do|does|did|can|could|will|would|is|are|has|have|should)$/.test(w[0] ?? "");
+  return w.some((t, i) => i > 0 && isProper(w, i, locale) && !fn.has(w[i - 1]) && !(i === 1 && questionAuxiliary));
 }
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -1176,7 +1191,7 @@ export function checkArticleSet(articles, { factsCorpus = "", factIndex = null, 
       const seen = new Set();
       const list = bad
         .filter((b) => !seen.has(`${b.unit}:${b.value}`) && seen.add(`${b.unit}:${b.value}`))
-        .map((b) => `${b.value} (${b.unit}, "${b.raw}")`);
+        .map((b) => `${b.value} (${b.unit}, "${b.raw}") near ${JSON.stringify(b.context)}`);
       if (list.length) errors.push(`${l}: numbers not found in legal-facts or verified research (value and unit must match): ${list.join(", ")}`);
     }
   }

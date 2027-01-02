@@ -339,6 +339,16 @@ export async function repairLinks({ locale, body, expected, call, log = () => {}
 // ---------------------------------------------------------------------------
 
 /**
+ * Automated guides use the live URL list. Partner headcounts in the house style
+ * examples are not sourced facts and must not be copied into every draft.
+ */
+export function contentGuideForPrompt(guide) {
+  return guide
+    .replace(/## Allowed internal URLs[\s\S]*?(?=\n## )/, "")
+    .replace(/\s+of\s+around\s+\d+\s+lawyers\b/gi, "");
+}
+
+/**
  * Exact limits for every draft/translation prompt (and repeated with the errors on retries).
  * @param {{ locale: string, primary?: string, words: [number, number], sourceUrls?: string[],
  *   parity?: { h2: number, faq: number, sources: string[], links: string[] } }} o
@@ -373,8 +383,14 @@ export function measure(article) {
 }
 
 export function repairFeedback({ errors, requirements, previous, measured, what = "DRAFT" }) {
+  const numericAdvice = errors.some((error) => error.includes("numbers not found in legal-facts"))
+    ? what === "TRANSLATION"
+      ? "Restore the exact value and unit in the English source. Do not invent, round or spell out a replacement."
+      : "Remove the unsupported claim or replace it with a fact explicitly sourced in the fact base. Do not guess, round or spell out a replacement. Omit partner headcounts."
+    : "";
   return `YOUR PREVIOUS ${what} FAILED THESE CHECKS — fix every one and return the FULL corrected JSON (all fields, the whole body):
 ${errors.map((e) => `- ${e}`).join("\n")}
+${numericAdvice}
 ${measured ? `\n${measured}` : ""}
 
 ${requirements}
