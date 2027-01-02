@@ -68,7 +68,9 @@ When comparing basic offers, families usually look at:
 - **the model**, for example whether you first see a family doctor or can go directly to a specialist
 - **the deductible** you agree to pay yourself each year before the insurer contributes
 
-We do not quote premiums, because they depend on where you live, your age, the model and the deductible, and they change every year. Your insurer or a broker can give current figures.
+Premiums change each year and vary with your address, age, insurance model and deductible. Use [Priminfo, the federal premium calculator](https://www.priminfo.admin.ch/fr/praemien) (in French, German or Italian) to compare offers for the place you’re moving to. Keep the deductible and accident cover the same when comparing plans.
+
+If you’re moving to French-speaking Switzerland, [Guide Assurance’s comparison tool](https://guide-assurance.ch/en/health-insurance/compare/) is available in English and lets you check premiums for several family members at once. Its publisher, West Bay SA, shares a board member with the company that runs Switzerland Residency.
 
 ### Supplementary insurance
 

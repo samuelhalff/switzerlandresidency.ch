@@ -68,7 +68,9 @@ Pour comparer les offres de base, les familles regardent en général :
 - **le modèle**, par exemple si vous consultez d'abord un médecin de famille ou pouvez vous rendre directement chez un spécialiste
 - **la franchise**, c'est-à-dire le montant que vous acceptez de payer vous-même chaque année avant que l'assureur ne participe
 
-Nous n'indiquons pas de primes, car elles dépendent du lieu de domicile, de l'âge, du modèle et de la franchise, et changent chaque année. Votre assureur ou un courtier peut vous donner les montants actuels.
+Les primes changent chaque année et varient selon le lieu de domicile, l’âge, le modèle et la franchise. Sur [Priminfo, le calculateur de l’Office fédéral de la santé publique](https://www.priminfo.admin.ch/fr/praemien), comparez les offres pour votre future commune de domicile en gardant la même franchise et la même couverture accidents.
+
+Vous vous installez en Suisse romande ? Le [comparateur de Guide Assurance](https://guide-assurance.ch/assurance-maladie/comparateur/) affiche aussi les primes pour plusieurs membres de la famille en une seule recherche. Son éditeur, West Bay SA, et la société qui exploite Switzerland Residency ont un administrateur en commun.
 
 ### L'assurance complémentaire
 
