@@ -68,7 +68,9 @@ Beim Vergleich der Grundversicherung achten Familien meist auf:
 - **das Versicherungsmodell**, zum Beispiel ob Sie zuerst zur Hausärztin oder zum Hausarzt gehen oder direkt eine Fachärztin oder einen Facharzt aufsuchen können
 - **die Franchise**, also den Betrag, den Sie jedes Jahr selbst tragen, bevor der Versicherer sich beteiligt
 
-Prämien nennen wir nicht, denn sie hängen von Wohnort, Alter, Modell und Franchise ab und ändern jedes Jahr. Aktuelle Zahlen erhalten Sie beim Versicherer oder bei einem Broker.
+Die Prämien ändern sich jedes Jahr und hängen vom Wohnort, vom Alter, vom Versicherungsmodell und von der Franchise ab. Mit [Priminfo, dem Prämienrechner des Bundes](https://www.priminfo.admin.ch/de/praemien), können Sie die Angebote für Ihre künftige Wohngemeinde vergleichen. Wählen Sie dafür jeweils dieselbe Franchise und dieselbe Unfalldeckung.
+
+Wenn Sie in die Romandie ziehen, können Sie mit dem [Prämienvergleich von Guide Assurance auf Französisch](https://guide-assurance.ch/assurance-maladie/comparateur/) die Prämien für mehrere Familienmitglieder gleichzeitig abfragen. Die Herausgeberin West Bay SA und die Betreiberin von Switzerland Residency haben ein gemeinsames Verwaltungsratsmitglied.
 
 ### Zusatzversicherung
 
